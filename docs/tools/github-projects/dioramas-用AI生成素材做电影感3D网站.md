@@ -82,6 +82,8 @@ public/models/     optimized GLBs     docs/   engine guide, briefs, media
 - **同属"用 AI 生成素材做出成品"，分工不同**：[qwen-image-local：在 8 GB 显卡上本地跑 Qwen-Image 的桌面工具](qwen-image-local-在8GB显卡上本地跑Qwen-Image的桌面工具.md)——那篇**产出图像本身**（本地跑权重、文生图 / 编辑），本篇把生成的 3D 素材**组装成 3D 网站**。可对照"**素材生成**"与"**素材组装**"。
 - **同属"用 AI 素材做 3D 感视觉"，驱动方式不同**：[anatomy：做机器等距解剖插图的 Agent 技能](anatomy-做机器等距解剖插图的Agent技能.md)——那篇是**代码生成的等距技术插图**（偏工程化几何与自检），本篇是**AI 素材组装成的电影感 3D 网站**（偏观感驱动）。可对照"**结构驱动**"与"**观感驱动**"。
 
+- **同属"面向人 + Agent 的前端 / 设计工具"，一侧是素材、一侧是系统**：[astryx：Meta 内部长出的可定制设计系统](astryx-面向Agent的可定制开源设计系统.md)——那篇是**可定制的设计系统**（React 19 + StyleX、主题靠 CSS 变量、主张人和 Agent 用同一套工具），本篇是**用 AI 生成素材做 3D 网站**。可对照"**提供设计底座**"与"**生成视觉成品**"。
+
 ## 参考来源
 
 - 仓库主页与 README（5,167 字符 / 99 行，核验日期 2026-11-13）：https://github.com/blendi-remade/dioramas

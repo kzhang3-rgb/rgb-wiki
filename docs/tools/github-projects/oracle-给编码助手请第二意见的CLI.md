@@ -108,6 +108,8 @@ oracle \
 - **同为"挂在编码助手上、请外部能力帮忙"的 CLI**：[codex-security](codex-security-OpenAI的开源安全扫描CLI与SDK.md)——那是 OpenAI 的 AI 代码安全扫描（CLI / SDK / GitHub Action，云端按次计费），本篇是把"第二意见"的 CLI 接进编码助手；一个解决"这个方案对不对"、一个解决"代码有没有漏洞"。
 - **同为"让第二个模型 / 多个 Agent 参与编码流程"，形态不同**：[agent-orchestrator：编排编码 Agent 编队的桌面与移动工作台](agent-orchestrator-编排编码Agent编队的桌面与移动工作台.md)——本篇是**单独的"请第二意见"旁路 CLI**，那篇是**把评审 Agent 嵌进工作流**（评审 Agent 先读 PR，失败 CI / 评审意见 / 冲突自动回到 owning worker）；可对照"旁路复核"与"内建评审环节"。
 
+- **同为"给编码助手加一道外部审查"，时点不同**：[improve：用最强模型审计代码库、为廉价模型写执行计划的 Agent 技能](improve-用最强模型审计代码库并为廉价模型写计划.md)——本篇是**遇到方案时请第二个模型出"第二意见"**（旁路 CLI），那篇是**定期用最强模型审计整个代码库、产出计划再派廉价模型执行**（严格只读、只写 `plans/`）。可对照"**临时复核**"与"**例行审计 + 派活**"。
+
 ## 参考来源
 
 - 仓库主页：<https://github.com/steipete/oracle>

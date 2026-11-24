@@ -81,6 +81,8 @@
 - **同属"给 AI 用的浏览器自动化"，层次不同**：[moli：为 AI Agent 打造的 Rust 无头浏览器](moli-为AI-Agent打造的Rust无头浏览器.md)——本篇是**驱动浏览器完成任务的 Python 库**（Agent 层，写代码对着 CDP 执行）；moli 是**被驱动的独立无头浏览器内核**（执行层，Rust 自建、按需布局），可对照"**Agent 编排**"与"**内核 / 运行时**"。
 - **本篇 `mode='ultrafast'` 的前身就是这个实验仓库**：[Jev Ultrafast：让浏览器 Agent"选择"而非"生成"的索引化动作空间](jev-ultrafast-让浏览器Agent选择而非生成的索引化动作空间.md)——那是 Browser Use × TypeSafe 的**原始实现**（索引化元素表 + 一次往返同时给"操作 + 目标"，仅 `TYPE_TEXT` 才调小 LLM），后被吸收为本篇的 `ultrafast` 模式。**要"用"看本篇；要读"它从哪来、怎么设计的"看那篇。**
 
+- **同属"给 AI Agent 的浏览器自动化"，形态不同**：[agent-browser：Vercel 出的、给 AI Agent 用的原生 Rust 浏览器自动化 CLI](agent-browser-给AI-Agent用的浏览器自动化CLI.md)——那是 **Rust 写的 CLI + daemon**（`snapshot` 给元素引用、可接管真实 Chrome、也能以 `mcp` 子命令再包一层），本篇是 **Python 库 + REPL 写代码驱动**。可对照"**CLI 工具化**"与"**库 / 代码化**"两条路。
+
 ## 参考来源
 
 - 仓库主页与 README（18,479 字符 / 291 行，核验日期 2026-11-13）：https://github.com/browser-use/browser-use

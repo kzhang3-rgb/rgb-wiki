@@ -102,6 +102,8 @@ mnemos daemon uninstall --hours --write
 
 - **同为"给编码 / Agent 补长期记忆"，记忆宿主相反**：[memorax-code：给 AI 编程助手加一层跨会话记忆的插件](memorax-code-给AI编程助手加跨会话记忆的插件.md)——本篇是**可本地 / 自托管、记忆自持**的 MCP 记忆服务器；那篇把**一套记忆层接九种编码助手**，但**记忆抽取与检索放在厂商闭源云**。可对照"**自持记忆**"与"**云端托管记忆**"两种边界。
 
+- **同为"给 AI 助手接的 MCP 服务器"，一个管记忆、一个管执行**：[ha-mcp：让 AI 助手配置与自动化 Home Assistant 的 MCP 服务器](ha-mcp-让AI助手配置与自动化HomeAssistant的MCP服务器.md)——本篇把**长期记忆**做成 MCP 服务，那篇把**智能家居平台的操作能力**暴露成 89 个工具；可对照"**给 Agent 记忆**"与"**给 Agent 手脚**"。
+
 ## 参考来源
 
 - 项目仓库与 README：<https://github.com/Riley-Coyote/mnemos-mcp>

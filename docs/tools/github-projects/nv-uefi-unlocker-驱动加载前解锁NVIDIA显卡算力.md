@@ -67,7 +67,10 @@ README 还为"让 Agent 代做"提供了 `AGENTS.deploy.md`——可以直接把
 ## 相关笔记
 
 - 索引位置：[GitHub 项目收藏](README.md)。
+- **同一机制，落到具体型号的可复核记录**：[rtx4060-laptop-tensor-unlock：在 Windows 引导前解锁 RTX 4060 Laptop 的张量算力](rtx4060-laptop-tensor-unlock-引导前解锁RTX4060Laptop张量算力.md)——那是把本项目的机制**移植到 RTX 4060 Laptop（`10de:28a0`，AD107）**，并给出针对该型号的实测（FP16→FP32 累加 10.78 → 49.74 TFLOPS）与"散热才是当前瓶颈"的结论。本篇是"通用工具 + 兼容性矩阵"，那篇是"单机单 VBIOS 的移植案例"，可对照工具与案例两种颗粒度。
 - **这台工具解锁的算力，正好是本地生图的燃料**：[nvzhuang：拍片哥女装 AI 服装参考图集](nvzhuang-拍片哥女装AI服装参考图集.md)——那边的 ComfyUI 本地模式（Qwen-Image-Edit / MiniMax H3）是否跑得动、跑多快，直接吃这台显卡的可用张量吞吐；一处讲"显卡还能不能更快"，一处讲"本地生图怎么搭"。
+
+- **同属"在 UEFI / 驱动加载前介入硬件、并以可回滚为前提"**：[phoenix-hackintosh-toolkit：机械革命翼龙 15 Pro 的黑苹果调优笔记](phoenix-hackintosh-toolkit-机械革命翼龙15pro的黑苹果调优笔记.md)——本篇是从 U 盘 EFI 在驱动加载前改 NVIDIA 显卡的算力策略、断电复原；那篇是 OpenCore + 自研 kext 把 AMD 笔记本上的 macOS 功耗与风扇从 SMU / EC 层打通（同机器也含 NVIDIA 独显，但独显未驱动）。两者都在 UEFI / EFI 层动手、都强调可回滚，可对照"一次性解锁"与"长期可用"两种取向。
 
 ## 参考来源
 

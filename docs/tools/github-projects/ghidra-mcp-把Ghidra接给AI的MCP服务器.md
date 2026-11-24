@@ -82,6 +82,8 @@ Windows 写作 `"command": "C:\\Users\\<you>\\.local\\bin\\bridge-mcp-ghidra.exe
 - **同为"把逆向能力接给 Agent"，接的深度不同**：[REA：用 Agent 把软件从行为逆向到原生二进制](rea-用Agent逆向软件行为与原生二进制.md)——那篇自带本地 MCP，把 Ghidra 当作众多 provider 之一（还含 IDA / Kuna / Hopper 与大量内置静态解析）；本篇只服务 Ghidra 一个宿主。可对照"**单工具深接**"与"**多引擎总闸**"。
 - **路线对照（MCP 的替代方案）**：[IDA-NO-MCP：把 IDA 反编译结果导出成源码文件交给 AI 的免 MCP 工具](IDA-NO-MCP-把IDA反编译结果导出成源码交给AI的工具.md)——那是**反 MCP** 思路：不做实时工具调用，而是把 IDA 反编译结果**一次性导出成源码工作区**（含 `AGENTS.md` 导航上下文）让 AI IDE 自己去索引；本篇是把 Ghidra **实时接成 MCP**（自述 219 个工具）。可对照"**实时工具调用**"与"**一次性导出 + IDE 索引**"两种交付形态，以及各自对宿主（Ghidra vs IDA）与平台构建的依赖。
 
+- **同为"把某类宿主接成 MCP 服务器"，领域不同**：[ha-mcp：让 AI 助手配置与自动化 Home Assistant 的 MCP 服务器](ha-mcp-让AI助手配置与自动化HomeAssistant的MCP服务器.md)——本篇把**逆向工具 Ghidra** 接给 AI，那篇把**智能家居平台 Home Assistant** 接给 AI（89 个 `ha_*` 工具、带只读模式与三档接入）。可对照同一 MCP 交付形态在不同域里的工具设计。
+
 ## 参考来源
 
 - 项目仓库与 README（默认分支 `dev`）：https://github.com/bethington/ghidra-mcp

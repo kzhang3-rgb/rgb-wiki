@@ -99,6 +99,8 @@
 - **同为"看短剧的客户端"，覆盖面差异大**：[guoapp：Flutter 写的多端短剧 / 影视聚合客户端](guoapp-多端短剧影视聚合客户端.md)——那是**Flutter 多端（Android / Windows / Android TV / iOS）+ 多站源**（红果、韩小圈、鬼片、青空……）的聚合客户端，且**一个仓库两个编译版本（红果鉴 / 真果鉴）**；本篇是围绕**单一平台（红果）**的桌面客户端。可对照"**单站深做**"与"**多端多源聚合**"两条路，也别忽略 guoapp **无许可证、源码来自他人、自创建后无新提交**这三个风险点。
 - **同为"短剧客户端"，端与许可不同**：[HGhubX：从 HGhub 分叉出的跨平台短剧客户端](HGhubX-从HGhub分叉出的跨平台短剧客户端.md)——那是 **Tauri 2 跨平台短剧客户端**（含 iOS；PolyForm Noncommercial、禁商用；是 `Minireel/HGhub` 的 fork）；本篇是**围绕红果单一平台的 Electron 桌面客户端**（GPL-3.0，含下载 / NAS 落库 / 弹幕归档）。可对照"跨平台 + 播放"与"单一平台 + 下载归档"两种侧重及许可状态。
 
+- **同名同题材、维护方与形态不同**：[hongguo-desktop-releases：红果短剧电脑版的发行与反馈仓库](hongguo-desktop-releases-红果短剧电脑版发行与反馈仓库.md)——那是**无源码、无许可证的发行仓库**（只发 Windows / Mac / TV 安装包与更新包，Windows 包未配置发布者代码签名）；本篇是 **GPL-3.0 的 Electron 源码项目**（源码可见、含下载与 NAS 落库）。同名不同源，可对照"**开源可审计**"与"**闭源二进制分发**"，也提醒"红果短剧桌面版"这个名字下不止一个项目。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/jackotom/hongguo-drama

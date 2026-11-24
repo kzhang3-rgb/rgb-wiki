@@ -86,6 +86,10 @@ tailwind.config.js / .prettierrc / .gitignore
 - **它就是本篇的直接上游**：[public-apis：人工策展的免费 API 清单](public-apis-人工策展的免费API清单.md)——那一份是**仓库本体**（巨型 Markdown 清单 + CI 校验），本篇是**把那份清单搬到网页上的展示壳**，且**数据也不取自上游仓库、而取自第三方服务 `api.publicapis.org`**。两篇对照可看"**原始清单**"与"**展示层**"的分离，以及"数据到底放哪"的三种选择。
 - **同属"围绕免费资源的轻量站点 / 工具"**可对照：[everything-ai-coding：聚合编程 AI 扩展资源的索引与一键安装库](everything-ai-coding-聚合编程AI扩展资源的索引与一键安装库.md)——那是**多上游采集 + LLM 评分 + 一键安装**的重型流水线，本篇是**零后端 + 运行时拉取的轻量前端**，两者是"聚合"这条路上的两个极端。
 
+- **同属"前端 / 设计方向的开源项目"，形态不同**：[astryx：Meta 内部长出的可定制设计系统](astryx-面向Agent的可定制开源设计系统.md)——本篇是**零后端的轻量展示站点**，那篇是**可定制的设计系统**（React 19 + StyleX，主题靠 CSS 变量，主张人和 Agent 用同一套工具）。可对照"**用现成组件搭页面**"与"**提供组件底座**"。
+
+- **同属"给 Web 开发者的资源"，粒度不同**：[modern-web-guidance-src：把「现代 Web 最佳实践」装进编码 Agent 的源仓库](modern-web-guidance-让编码Agent跟上最新Web最佳实践.md)——本篇是**一份可浏览的 API 清单站点**，那篇是**官方维护、面向编码 Agent 的现代 Web 最佳实践**（252 篇 `guide.md` + 离线嵌入 + BM25 检索）。可对照"**清单展示**"与"**实践指导**"。
+
 ## 参考来源
 
 - 仓库主页与 README（1,508 字符，核验日期 2026-11-13）：https://github.com/Free-APIs/Free-APIs.github.io

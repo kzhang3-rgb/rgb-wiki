@@ -72,9 +72,12 @@
 ## 相关笔记
 
 - 索引位置：[GitHub 项目收藏](README.md)。
+- **同为"iOS 设备端改系统行为"，一个改配置一个改定位**：[iap2loc：跨平台 iOS 虚拟定位客户端](iap2loc-跨平台iOS虚拟定位客户端.md)——那是经 **iAP2 协议**向 iOS 设备下发 NMEA 数据、把**定位**改成任意坐标（单点 / 路径 / GPX）；本篇是改 **MobileGestalt 设备配置缓存**（Region Code / 能力标志）。两者都绕开 iOS 的某种限制、都需在自有或获授权设备上使用，可对照"改位置"与"改配置"两种深度（**iap2loc 属敏感工具，本站只记元数据与结构、不作背书**）。
 - **同为"改设备地区识别以绕地区限制"，平台相对**：[Nrfr：免 Root 修改 SIM 卡国家码](Nrfr-免Root修改SIM卡国家码.md)——那是 **Android** 侧改 SIM / 运营商国家码（为 TikTok、Samsung Health 等按地区限制的服务）；本篇是 **iOS** 侧改 MobileGestalt 的 **Region Code / Sales Region**（为 Apple Intelligence）。两者都是"**改设备识别层**"的绕行手段，可对照平台差异与风险提示的写法。
 - **同为"iOS 设备端工具"，方向不同**：[fairplay-decrypt：离线解密 App Store IPA 的 FairPlay 工具](fairplay-decrypt-离线解密App-Store-IPA的FairPlay工具.md)——那篇是 iOS 侧**解密 IPA**（移除 DRM 保护）；本篇是 iOS 侧**改设备配置**。两者都涉及**绕过 Apple 的某种限制**，使用前都需确认授权与合法性边界。
 - **同为"免 root 的移动端特殊改动"**：[MapAdKiller：高德百度腾讯地图去广告 LSPosed 模块](MapAdKiller-高德百度腾讯地图去广告LSPosed模块.md)——那是 **Android** 侧改宿主机应用行为（含免 root 重签名路线）；本篇是 **iOS** 侧侧载改系统配置。可对照两端"**改系统 / 改应用**"与"**免 root 路径**"的取舍。
+
+- **同属"改设备层配置 / 固件，让官方不支持的能力出现"**：[phoenix-hackintosh-toolkit：机械革命翼龙 15 Pro 的黑苹果调优笔记](phoenix-hackintosh-toolkit-机械革命翼龙15pro的黑苹果调优笔记.md)——那篇改的是 **macOS 侧的 EC / SMU / OpenCore 配置**（让非苹果笔记本多出功耗控制、Wi-Fi、声卡等能力）；本篇改的是 **iOS 的 MobileGestalt 能力标志与 Region Code**。两者都自陈"标志置位 ≠ 功能可用"以及改坏设备的风险，可对照"改缓存标志"与"改硬件寄存器"两种深度。
 
 ## 参考来源
 

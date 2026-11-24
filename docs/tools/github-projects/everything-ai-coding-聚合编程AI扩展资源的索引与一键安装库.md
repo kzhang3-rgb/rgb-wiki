@@ -101,6 +101,10 @@
 - **同属"Agent Skill 的聚合与索引"**：[qiaomu-seo：覆盖 Google、Bing 与 AI 搜索的 SEO 技能](qiaomu-seo-覆盖Google与Bing及AI搜索的SEO技能.md)——本篇是**技能 / 扩展的索引与一键安装入口**，那篇是**可直接装入的一个具体技能**。可对照"**资源目录**"与"**单体技能**"。
 - **同属"分发给多种 Agent 的技能 / 资源库"，粒度不同**：[learn-from-materials：把 PDF 与书变成可测验学习网页的技能](learn-from-materials-把PDF与书变成可测验学习网页的技能.md)——本篇是**资源索引 + 一键安装**（跨上游聚合、评分、分发），那篇是**单一但完整的 Skill**。可对照"**目录 / 分发层**"与"**单体技能**"。
 
+- **同属"跨多种 Agent 分发的技能资源"，粒度不同**：[agent-skills：给 AI 编码 Agent 的生产级工程技能集](agent-skills-给AI编码Agent的生产级工程技能集.md)——本篇是**聚合上游 + 评分 + 一键安装的索引库**，那篇是**一套自成体系的工程技能集**（26 个 `skills/<name>/SKILL.md`，按生命周期分类）。可对照"**分发层**"与"**单体技能库**"。
+
+- **同为"把最佳实践喂给编码 Agent"，载体不同**：[modern-web-guidance-src：把「现代 Web 最佳实践」装进编码 Agent 的源仓库](modern-web-guidance-让编码Agent跟上最新Web最佳实践.md)——本篇是**生态资源的聚合与安装**，那篇是**官方维护的 Web 最佳实践技能**（`guides/` 指南 + 离线嵌入 + BM25 检索）。可对照"**聚合别人的**"与"**自己产出的**"。
+
 ## 参考来源
 
 - 项目仓库与 README（英文）：https://github.com/zgsm-ai/everything-ai-coding

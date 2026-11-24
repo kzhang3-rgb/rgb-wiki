@@ -109,6 +109,8 @@ SDK 会拿官方的 [MCP conformance test suite](https://github.com/modelcontext
 - 同属 AI 助手生态的笔记：[deepseek-harness](deepseek-harness-DeepSeek开源Agent框架.md)（Agent 框架）、[dsh-plugins-store](dsh-plugins-store-DSH插件市场.md)（插件市场）、[openclaw](openclaw-自托管个人AI助手.md)（自托管助手）。
 - 涉及 MCP 接入的实践笔记：[AiToEarn](AiToEarn-AI内容变现与多平台发布.md)、[xiaozhi-esp32](xiaozhi-esp32-基于MCP的ESP32语音聊天机器人.md)（把 MCP 用在硬件设备端的固件项目，可对照"服务端 SDK / 服务器"与"设备端 MCP"两种形态）。
 
+- **同属"Java 生态的开源项目"，用途不同**：[TheAlgorithms/Java：用 Java 实现全部经典算法的教学仓库](TheAlgorithms-Java-用Java实现全部经典算法的教学仓库.md)——本篇是 **MCP 官方 Java SDK**，那篇是**用 Java 实现全部经典算法的教学仓库**（Maven + Java 21、Checkstyle / SpotBugs / PMD / JaCoCo）。可对照"**官方库**"与"**教学 / 算法实现库**"。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/modelcontextprotocol/java-sdk

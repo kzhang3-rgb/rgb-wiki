@@ -86,6 +86,8 @@
 - **同为"从零训练中文小 GPT"的教学教具**：[GPT_teacher：3.37M 中文小 GPT 的从零训练教具](GPT_teacher-3.37M-cn-从零训练中文小GPT.md)——那是 3.37M、CPU 45 分钟、带"Transformer 透视镜"的课堂教具；本篇是配套商业书的完整实现。可对照"极低门槛的可观测教具"与"体系化教材代码"的取舍。
 - **同属教材 / 系统方向，与本篇接续**：[cs249r_book：哈佛 ML Systems 开源教材四卷与配套工具](cs249r_book-ML-Systems开源教材四卷与配套工具.md)——本篇讲**模型本身**（并给出可运行实现），那篇讲"**模型之外**"的机器学习系统（硬件 / 编译 / 推理 / 服务 / 边缘 / 运维）；其中的 `TinyTorch`（从零写 ML 框架）与本篇的"从零"取向可对照。
 
+- **同属"拆开 / 构造 transformer 内部"的另一条路**：[qwenputer：把一台 32 位 RISC-V 计算机编译进语言模型权重](qwenputer-把一台32位RISC-V计算机编译进语言模型权重.md)——那篇也触及 **Gated DeltaNet**，但用途相反：本篇是"从零写出来、要训练"，那篇是"拿 Qwen3.5 现成的 Gated DeltaNet 状态当 RAM、靠编译器而非训练往权重里插一台计算机"。可对照"训练得到权重"与"编译得到权重"两种路径。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/rasbt/LLMs-from-scratch

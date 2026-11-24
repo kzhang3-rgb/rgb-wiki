@@ -77,6 +77,8 @@ VS Code / GitHub Copilot 用 `F1` 选 **MCP: Open User Configuration**，在 `se
 - **同为 GDB/调试生态**：[pwndbg：为 GDB 与 LLDB 打造的调试与逆向插件](pwndbg-为GDB与LLDB打造的调试与逆向插件.md)——那是 GDB/LLDB 侧的调试增强插件；本篇把 WinDbg/CDB/KD 接给 AI，一个在 Linux 调试栈、一个在 Windows 调试栈。
 - 索引位置：[GitHub 项目收藏](README.md)。
 
+- **同为"把某类宿主接成 MCP 服务器"，领域不同**：[ha-mcp：让 AI 助手配置与自动化 Home Assistant 的 MCP 服务器](ha-mcp-让AI助手配置与自动化HomeAssistant的MCP服务器.md)——本篇把 **WinDbg** 接给 AI，那篇把 **Home Assistant** 接给 AI；两者都在验证"把既有软件的能力包成 MCP 工具"这条通用做法。
+
 ## 参考来源
 
 - 项目仓库与 README（默认分支 `develop`）：https://github.com/svnscha/mcp-windbg

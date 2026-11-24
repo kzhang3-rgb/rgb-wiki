@@ -92,6 +92,9 @@ heretic Qwen/Qwen3-4B-Instruct-2507   # 换成想处理的模型
 - 同为"在本地处理模型权重/小模型"方向：[kev](kev-一次前向输出概率的小模型.md)。
 - **把"提示词层面"与"权重层面"都讲一遍的中文长文**：[theAIMythbook：AI 迷思录](theAIMythbook-AI迷思录.md)——其 AI 安全篇含安全对齐、越狱与"自动化越狱"（遗传算法 / 梯度下降法）；另有 [PromptJailbreakManual](PromptJailbreakManual-Prompt越狱手册.md) 专注 Prompt 侧。可对照三条路径的记录方式。
 
+- **同在权重层面动手术，方向相反**：[qwenputer：把一台 32 位 RISC-V 计算机编译进语言模型权重](qwenputer-把一台32位RISC-V计算机编译进语言模型权重.md)——本篇是从权重里**减掉**安全对齐（方向性消融），那篇是往权重里**加上**一个编译得到的计算电路；一个做减法、一个做加法，都不依赖提示词技巧，可对照"改写权重"的两种目标与风险写法。
+- **和"读残差流"而不是改权重形成一对**：[潜在内省：模型能察觉自己上下文里被注入过概念](../../papers/潜在内省-模型能察觉自己上下文里被注入过概念.md)——那是一篇论文，用 steering vector 注入概念、再用 logit lens 从残差流里**读出**检测信号；本篇的 `--plot-residuals` / `--print-residual-geometry` 同样落在残差表示上，只是在做**改写**。一个读、一个写，可对照同一层级内部表示的两种用法。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/p-e-w/heretic

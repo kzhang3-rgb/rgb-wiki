@@ -73,6 +73,8 @@
 - **都是"把 PC 游戏搬进安卓"，但产品形态与合规姿态相反**：[DroidDeck：把 SteamOS 体验搬到安卓](DroidDeck-把SteamOS体验搬到安卓.md)——那篇要装**整套独立 Linux 运行时**（游戏模式 + 完整 KDE 桌面 + 商店 + Steam VR），首页自称"**无遥测 / 无专有组件**"、只从 Releases 分发；本篇是**聚焦"跑已购游戏 + 云存档 + 自动应用社区配置"的客户端**，**默认开启 PostHog 遥测**、`THIRD_PARTY_NOTICES` 坦承**捆绑专有组件**、并有 ko-fi 付费层。两者同为 **GPL-3.0**，正好对照"**把体验做全**"与"**把合规写清**"两种取舍。
 - **同属"安卓与桌面体验互搬"，方向与本篇相反**：[Android DEX：把安卓应用搬进桌面窗口的闭源镜像工具](Android-Dex-把安卓应用投到桌面的闭源镜像工具.md)——本篇是**把 PC 游戏搬进安卓**，那篇是**把安卓应用投到桌面**（闭源专有、ADB + scrcpy）；一个方向是"桌面 → 安卓"，一个是"安卓 → 桌面"，可对照两种互搬在**许可与可审计性**上的差别。
 
+- **同属"让官方不支持的软硬件组合跑起来"**：[phoenix-hackintosh-toolkit：机械革命翼龙 15 Pro 的黑苹果调优笔记](phoenix-hackintosh-toolkit-机械革命翼龙15pro的黑苹果调优笔记.md)——那篇靠 OpenCore + 自研 kext / SSDT 把 macOS 搬进 AMD 笔记本（并在 README 里逐项标出"无解 / 已回滚"）；本篇靠 Wine / Proton + Box64 / FEX 把 Windows 游戏搬进安卓。共同点是都得坦白"哪些还不行"，可对照兼容层与内核扩展两种不同层级的做法。
+
 ## 参考来源
 
 - 仓库主页：<https://github.com/utkarshdalal/GameNative>

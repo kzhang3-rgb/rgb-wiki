@@ -97,6 +97,8 @@ python scripts/fair_search_benchmark.py --episodes 3 --seeds 7 11 19 \
 - **同为"给 Agent 做实验 / 复现"的资料**：[agentic-rl-lab：用 PyTRIO 复现 LLM / Agent 强化学习算法的中文实验手册](agentic-rl-lab-复现LLMAgent的强化学习算法实验手册.md)——那是把 GRPO / DAPO / GSPO 等 RL 算法做成能跑的实验手册；本篇用"网格约束 + 失败记忆 + 门槛"来研究 Agent 的搜索策略改进。可对照"**算法实验手册**"与"**Agent 实验骨架**"两种组织方式。
 - **同为"把仿真 / Agent 接到外部系统、并如实标注未验证部分"**：[stonkfly：果蝇连接组交易实验](stonkfly-果蝇连接组交易实验.md)——那篇用真实果蝇连接组仿真驱动加密货币实验，最值得记的是**诚实的未验证声明写法**；本篇同样是"实验性质、不声称可用"，且 README 专门区分"看起来在学习"与"确实在学习"。可对照两者**如何划定"已验证 / 未验证"的边界**。
 
+- **同为"LLM 用在金融场景"，自我评价的尺度不同**：[daily_stock_analysis：LLM 驱动的多市场股票智能分析系统](daily_stock_analysis-LLM驱动的多市场股票智能分析系统.md)——那是**面向日常输出**的报告推送工具（含"评分 / 买卖点位"，但声明不构成投资建议）；本篇是**面向可测量**的研究骨架（把未达成项明列为 open、并提醒"分数吻合 ≠ 学到改进"）。可对照"**看起来像结论的报告**"与"**可被证伪的实验**"两种自我定位。
+
 ## 参考来源
 
 - 仓库主页与 `README.md`（3,047 字节；核验日期 2026-11-19）：https://github.com/OnePunchMonk/AgentQuant

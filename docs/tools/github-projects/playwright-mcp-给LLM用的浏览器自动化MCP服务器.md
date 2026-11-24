@@ -94,6 +94,10 @@ README 为 20 多个客户端分别给了装法（含 `claude mcp add playwright
 - **形态对照（MCP vs SKILL）**：[reverse-skill](reverse-skill-逆向与渗透技能路由包.md) 是把能力打包成 **SKILL 技能路由包**；本篇 README 亲自讨论了 MCP 与 CLI+SKILLS 的取舍，两篇合看能看清"同一份能力用哪种形态交付"。
 - **都通过标准协议把浏览器暴露给 LLM，封装层次不同**：[moli：为 AI Agent 打造的 Rust 无头浏览器](moli-为AI-Agent打造的Rust无头浏览器.md)——本篇是 **MCP 服务器 + Playwright**（靠无障碍树快照、工具化接入）；moli 是**协议原生的无头内核**，一个二进制同时说 **CDP / WebDriver Classic / WebDriver BiDi**，可对照"**MCP 封装**"与"**协议原生内核**"。
 
+- **同为"给 Agent 的浏览器自动化"，交付形态不同**：[agent-browser：Vercel 出的、给 AI Agent 用的原生 Rust 浏览器自动化 CLI](agent-browser-给AI-Agent用的浏览器自动化CLI.md)——本篇是 **MCP 服务器 + Playwright**，那篇是 **Rust CLI**（自带 `snapshot` 元素引用、daemon、可接管真实 Chrome，也能以 `mcp` 子命令再包一层）。可对照"**MCP 封装**"与"**CLI 工具化**"。
+
+- **同为"给 AI 助手接的 MCP 服务器"，领域不同**：[ha-mcp：让 AI 助手配置与自动化 Home Assistant 的 MCP 服务器](ha-mcp-让AI助手配置与自动化HomeAssistant的MCP服务器.md)——本篇把**浏览器**以工具形式挂给客户端，那篇把**智能家居平台**（Home Assistant）的 89 个 `ha_*` 工具挂给客户端；可对照同一份 MCP 交付形态在不同域里怎么落地。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/microsoft/playwright-mcp

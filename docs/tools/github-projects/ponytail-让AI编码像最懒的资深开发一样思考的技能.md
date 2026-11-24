@@ -61,6 +61,8 @@
 - **同为"让 Claude Code / Codex 变得更好用"的插件 / 技能**：[vibe-wise：边写边学的 Claude Code 与 Codex 插件](vibe-wise-边写边学的Claude-Code与Codex插件.md)——那篇把**教学检查点**做成固定交互（强迫你先想清设计再看 AI 写）；本篇把**"懒得写代码"**做成 always-on 规则。一个偏"**在动手中学习**"，一个偏"**在动手中削减**"，可对照两种插件如何改变编码过程。
 - **都涉及"给编码助手注入规则"的载体**：[agents.md：给编码助手用的 AGENTS 文件格式](agents.md-给编码助手用的AGENTS文件格式.md)——本篇的**精简版本体就是一份 `AGENTS.md`**；那篇讲的是这个"规则文件格式"本身。想理解"prompt 如何落成跨工具可读的规则文件"，两篇是上下游。
 
+- **同属"给 AI 编码装的技能"，规模不同**：[agent-skills：给 AI 编码 Agent 的生产级工程技能集](agent-skills-给AI编码Agent的生产级工程技能集.md)——本篇是**一枚只管"体量"的技能**，那篇是**覆盖 Define→Ship 全生命周期的 26 个技能集**。可对照"**单点技能**"与"**成套技能库**"。
+
 ## 参考来源
 
 - 仓库主页与 README（核验日期 2026-11-17）：https://github.com/DietrichGebert/ponytail

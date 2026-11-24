@@ -58,6 +58,7 @@ README 交代了两件事：
 ## 相关笔记
 
 - 索引位置：[GitHub 项目收藏](README.md)。
+- **同为"大体量教育资料仓库"，许可处理相近**：[English：把 960+ 份英语词库收进一个仓库](English-把960多份英语词库收进一个仓库.md)——那是把 **960+ 份英语词库**（纯文本 / 表格）聚成同仓、**同样没有 `LICENSE` 文件**（仅 README 声明 CC BY-NC-SA 4.0 且禁止商用再分发）；本篇是 PDF 二进制本体。可对照两者"无正式许可、仅 README 声明"的共同风险，以及文本与二进制在体积上的差别。
 - **配套工具仓库**：`ChinaTextbook-tools`——提供 `mergePDFs-windows-amd64.exe`，用于把分卷 PDF 合并成整册。
 - **官方来源的下载工具**：[tchMaterial-parser：国家中小学智慧教育平台电子课本下载工具](tchMaterial-parser-国家中小学智慧教育平台电子课本下载工具.md)——README 自己推荐用它重新下载；**"仓库拿内容"与"工具取官方"两篇合看才完整**。
 - **同为"内容型仓库"（非软件）**：[RUN：海外移居手册](RUN-海外移居手册.md)、[the-book-of-secret-knowledge：信息安全与运维清单集](the-book-of-secret-knowledge-信息安全与运维清单集.md)——那些是文本内容，本篇是 PDF 二进制本体，**可对照"内容仓库"在体积与许可上的不同处理**。

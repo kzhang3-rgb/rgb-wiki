@@ -78,11 +78,14 @@
 ## 相关笔记
 
 - 索引位置：[GitHub 项目收藏](README.md)。
+- **同为 A 股取数 / 筛选，颗粒度不同**：[a-share-dividend-screen：三条件 A 股分红初筛 + 人工复核清单](a-share-dividend-screen-三条件A股分红初筛与人工复核清单.md)——那是一个很小的**单点筛选脚本**（三条硬条件 + 人工复核清单，靠 akshare 取数），并如实标出原脚本两处口径陷阱（比值单位、公告覆盖率）；本篇是把多数据源封成**通用取数 Skill**。可对照"通用取数"与"单一筛选"两种用途。
 - 姊妹项目：[global-stock-data](global-stock-data-美股与全球市场数据工具包.md)——同一个作者，覆盖美股与港股，两者可同时安装、互不冲突；它的合规分级写法更完整。
 - 同为 A 股方向：[KHunter](KHunter-A股量化选股系统.md)（形态选股）、[easy_investment_Agent_crewai](easy_investment_Agent_crewai-A股多Agent分析平台.md)（多 Agent 分析，数据源为 akshare）、[ai_quant_trade](ai_quant_trade-AI量化交易操盘手.md)（量化学习合集）。
 - 可作为数据层的助手端：[openclaw](openclaw-自托管个人AI助手.md)（README 明确列出兼容）。
 - **被第三方聚合目录收录**：[everything-ai-coding](everything-ai-coding-聚合编程AI扩展资源的索引与一键安装库.md)——该索引把编程 AI 扩展（含各类 Skill / MCP）跨上游聚合、打分并一键安装，本项目的某个技能曾出现在其 Skills Top5 中；可作"从目录落到一条真实条目"的对照入口。
 - **同为 A 股取数方向，边界不同**：[InStock：抓数到自动交易的 A 股量化系统](InStock-A股量化选股与自动交易系统.md)——那把取数做进一套**完整本地系统**（MySQL + Web + 指标 + 形态 + 回测 + 自动交易）；本篇是把多数据源封成**单个 Skill 文件、只取数**。可对照"**取数库**"与"**取数 + 系统**"两种边界。
+
+- **同样聚合 A 股多源，但目标不同**：[daily_stock_analysis：LLM 驱动的多市场股票智能分析系统](daily_stock_analysis-LLM驱动的多市场股票智能分析系统.md)——那是把取数 + LLM 分析 + 推送打包成**每日自动跑的成品**（行情源同样覆盖 AkShare / Tushare 等）；本篇是把多数据源封成**只取数的单文件 Skill**。可对照"**取数层**"与"**取数 + 分析 + 推送的整条流水线**"。
 
 ## 参考来源
 

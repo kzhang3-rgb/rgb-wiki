@@ -78,6 +78,8 @@ Ac-Wiki 是**一个面向大学生的中文知识共享站**，自述定位为"�
 - **同类"开源人生 / 生活指南"**：[HowToLiveBetter：高性价比人生指南](HowToLiveBetter-高性价比人生指南.md)、[up：人生进阶指南](up-人生进阶指南.md)——那些偏"选择与决策"，本篇偏"在校生活与学业办事流程"，同属"把经验写成可检索文档"的路线。
 - **"给 AI 助手的元文件"话题的另一种做法**：[agents.md：给编码助手用的 AGENTS.md 文件格式](agents.md-给编码助手用的AGENTS文件格式.md)——本项目**不放 `AGENTS.md`**，但把 Agent 生成的 `plans/` 与 `specs/` 留档在 `docs/superpowers/` 并排除出站点，是"协作产物如何落库"的一个对照样本。
 
+- **同一位贡献者的另一个项目**：[phoenix-hackintosh-toolkit：机械革命翼龙 15 Pro 的黑苹果调优笔记](phoenix-hackintosh-toolkit-机械革命翼龙15pro的黑苹果调优笔记.md)——`NekoMirra` 是本百科全书的头号贡献者（贡献者榜 92 次），也是那份黑苹果笔记 / 工具集的作者；两篇主题无关，仅记录这层作者关联。
+
 ## 参考来源
 
 - 项目仓库：<https://github.com/Ac-Wiki/Ac-Wiki>；站点：<https://ac-wiki.org>

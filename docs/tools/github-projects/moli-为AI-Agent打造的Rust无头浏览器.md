@@ -122,6 +122,8 @@ moli serve --layout --resource  # 再抓取可选的图像/字体/音频/视频/
 - **都做网页 → LLM 可用数据**：[firecrawl：把网站转成 LLM 可用数据的抓取 API](firecrawl-把网站转成LLM可用数据的抓取API.md)——那篇是**抓取 API / 服务**（`moli fetch --dump markdown` 的输出形态与之相近）；本篇是**本地无头浏览器 + CLI**。可对照"**托管抓取服务**"与"**本地渲染引擎**"。
 - **同属"给 AI 用的浏览器自动化"，本篇是内核、那篇是策略**：[Jev Ultrafast：让浏览器 Agent"选择"而非"生成"的索引化动作空间](jev-ultrafast-让浏览器Agent选择而非生成的索引化动作空间.md)——那是跑在**真实 Chrome 上的 Agent 策略循环**（索引化元素表，把动作空间收窄成"选择"，已并入 `browser-use` 的 `ultrafast` 模式）；本篇是**被驱动的独立无头浏览器内核**（Rust 自建、按需布局）。可对照"**策略 / 决策层**"与"**内核 / 运行时层**"。
 
+- **同属"给 AI 用的浏览器自动化"，层次不同**：[agent-browser：Vercel 出的、给 AI Agent 用的原生 Rust 浏览器自动化 CLI](agent-browser-给AI-Agent用的浏览器自动化CLI.md)——那是 **Rust CLI + daemon**（可用 Lightpanda / Obscura / 云浏览器做后端），本篇是**自建无头内核**（一个二进制说 CDP / WebDriver）。可对照"**把内核当可替换后端的编排层**"与"**协议原生内核**"。
+
 ## 参考来源
 
 - 仓库主页与 README（417 行；核验日期 2026-11-13）：https://github.com/lexmount/moli

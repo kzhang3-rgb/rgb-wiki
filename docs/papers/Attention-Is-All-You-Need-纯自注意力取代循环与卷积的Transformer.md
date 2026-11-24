@@ -63,6 +63,7 @@
 - **把 Transformer 放进完整课程的中文教材**：[Foundations-of-LLMs：大模型基础教材](../tools/github-projects/Foundations-of-LLMs-大模型基础教材.md)——第 2 章按 Encoder-only / Encoder-Decoder / Decoder-only 梳理架构，可与本篇对照"原始架构"与"后来的分叉"。
 - **自己动手实现一遍**：[GPT_teacher：从零训练中文小 GPT](../tools/github-projects/GPT_teacher-3.37M-cn-从零训练中文小GPT.md)——那是能跑起来的最小 GPT 实现，本篇给的是架构与论证；对着看能把公式落到代码。
 - **同为讲生成式模型数学基础**：[生成式 AI 基础小书：从 PCA 到扩散模型的推导路线](生成式AI基础小书-从PCA到扩散模型的推导路线.md)——那本第 7 章讲自回归分解，而 Transformer 正是现代自回归模型所用的骨架。
+- **同方向另一篇（在架构里读内部状态）**：[潜在内省：模型能察觉自己上下文里被注入过概念](潜在内省-模型能察觉自己上下文里被注入过概念.md)——本篇给的是被观测对象的架构与论证，那篇是在一个 32B Transformer 的残差流里用 logit lens 读状态；想搞清"logit lens 投影的到底是哪一层的输出"，两篇对着看更清楚。
 
 ## 参考来源
 

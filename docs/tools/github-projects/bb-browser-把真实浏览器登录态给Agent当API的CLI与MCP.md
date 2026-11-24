@@ -88,6 +88,8 @@ bb-browser site youtube/transcript VIDEO_ID
 - **都强调"把真实浏览器能力交给 Agent"，入口不同**：[moli：为 AI Agent 打造的 Rust 无头浏览器](moli-为AI-Agent打造的Rust无头浏览器.md)——本篇**复用你已登录的真实 Chrome**（把网站变成命令、登录态当 API）；moli 是**自带的独立无头内核**（Rust 自建、按需布局、不依赖你既有的浏览器），可对照"**复用既有浏览器**"与"**自带内核**"。
 - **同为"把真实账号会话交给 Agent"**：[wechat-use：把 Linux 微信打包成给 Agent 用的 MCP 容器](wechat-use-把Linux微信打包成给Agent用的MCP容器.md)——那篇把**整个微信桌面**放进容器、经 MCP 交给 Agent（自述无认证无加密、须住宅 IP）；本篇复用你**已登录的真实 Chrome**、把网站变成命令。两者都在"**如何安全地把真实账号会话暴露给 Agent**"上踩同一片雷区，可对照各自的风险提示与边界。
 
+- **都让 Agent 用"真实浏览器"，切入点不同**：[agent-browser：Vercel 出的、给 AI Agent 用的原生 Rust 浏览器自动化 CLI](agent-browser-给AI-Agent用的浏览器自动化CLI.md)——本篇把**网站**变成命令、复用你的登录态；那篇是**通用浏览器操作 CLI**（`--cdp` / `--auto-connect` 接管真实 Chrome）。可对照"**站点适配器**"与"**通用自动化**"。
+
 ## 参考来源
 
 - 项目仓库：https://github.com/epiral/bb-browser
