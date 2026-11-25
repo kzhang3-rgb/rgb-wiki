@@ -105,6 +105,8 @@
 
 - **同为"把最佳实践喂给编码 Agent"，载体不同**：[modern-web-guidance-src：把「现代 Web 最佳实践」装进编码 Agent 的源仓库](modern-web-guidance-让编码Agent跟上最新Web最佳实践.md)——本篇是**生态资源的聚合与安装**，那篇是**官方维护的 Web 最佳实践技能**（`guides/` 指南 + 离线嵌入 + BM25 检索）。可对照"**聚合别人的**"与"**自己产出的**"。
 
+- **同属"给编码 Agent 的插件 / 技能生态"，形态不同**：[CLI-Anything：让所有软件都能被 Agent 驱动的 CLI 生成器](CLI-Anything-让所有软件都能被Agent驱动的CLI生成器.md)——本篇是**聚合上游资源 + 评分 + 一键安装的索引库**；那篇是**给软件自动生成 CLI 的方法论与多宿主插件**（含 CLI-Hub 分发入口）。可对照"**聚合别人的**"与"**把软件变成可被 Agent 驱动的东西**"。
+
 ## 参考来源
 
 - 项目仓库与 README（英文）：https://github.com/zgsm-ai/everything-ai-coding

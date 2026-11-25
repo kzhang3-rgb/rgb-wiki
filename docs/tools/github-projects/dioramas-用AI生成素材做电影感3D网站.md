@@ -84,6 +84,8 @@ public/models/     optimized GLBs     docs/   engine guide, briefs, media
 
 - **同属"面向人 + Agent 的前端 / 设计工具"，一侧是素材、一侧是系统**：[astryx：Meta 内部长出的可定制设计系统](astryx-面向Agent的可定制开源设计系统.md)——那篇是**可定制的设计系统**（React 19 + StyleX、主题靠 CSS 变量、主张人和 Agent 用同一套工具），本篇是**用 AI 生成素材做 3D 网站**。可对照"**提供设计底座**"与"**生成视觉成品**"。
 
+- **同属"用 AI 素材做 3D 内容"，产物不同**：[prehistoric-animal-museum](prehistoric-animal-museum-面向幼儿的双语3D史前动物博物馆.md)：本篇用 AI 生成素材做电影感 3D 网站，那篇是面向幼儿的双语 3D 史前动物博物馆，可对照"通用 3D 站点"与"单一主题 3D 博物馆"。
+
 ## 参考来源
 
 - 仓库主页与 README（5,167 字符 / 99 行，核验日期 2026-11-13）：https://github.com/blendi-remade/dioramas

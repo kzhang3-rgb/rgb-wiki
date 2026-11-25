@@ -149,6 +149,8 @@ docker run -d --name paseo \
 - **"跑与编排 Agent" ↔ "回放它们到底做了什么"**：[agentplay：把编码 Agent 会话回放成地图与时间线的本地查看器](agentplay-把编码Agent会话回放成地图与时间线的本地查看器.md)——那是**事后回放某个 Agent 的会话**（读本机 transcript → 脱敏地图 + 时间线，本地查看器）；本篇是**把多个编码 Agent CLI 编排进同一工作区**（跨设备、worktree 并行）。两者覆盖编码 Agent 的不同环节，可对照"**编排运行**"与"**复盘观测**"。
 - **同为"桌面 + 移动编排多个编码 Agent"，授权与遥测取向不同**：[agent-orchestrator：编排编码 Agent 编队的桌面与移动工作台](agent-orchestrator-编排编码Agent编队的桌面与移动工作台.md)——形态最接近（都是桌面 + 手机看一队编码 Agent），但本篇是**自托管、无遥测、个人维护**，那篇是**商业公司出品的开放核心**（含机房侧 `contracts/cloud/openapi.yaml`、`public-boundary.yml` 与私有子模块）、**默认开遥测**、并有市场化的 Cloud 托管面；可对照"个人自托管"与"公司开放核心 + 托管增值"两种取向。
 
+- **同为"把多个编码 Agent 收进一个控制平面"**：[t3code](t3code-把编码智能体收进一个控制平面.md)：本篇以 daemon + 客户端编排多 Agent 与 worktree，那篇把编码智能体收进一个控制平面，可对照两者在编排抽象与多 provider 上的取舍。
+
 ## 参考来源
 
 - 仓库主页与 README（230 行；核验日期 2026-11-13）：https://github.com/getpaseo/paseo

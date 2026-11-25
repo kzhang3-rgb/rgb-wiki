@@ -85,6 +85,7 @@ CLI 把命令按组组织（`agent-browser --help` 看全量）：
 ## 相关笔记
 
 - 索引位置：[GitHub 项目收藏](README.md)。
+- **被它在 README 里点名的对立方**：[ego-lite：给 AI Agent 用的、与用户并行的浏览器](ego-lite-给AI-Agent用的共享浏览器.md)——ego lite 官方把本篇（与 browser-use）归为"**a bridge to the browser, not a browser of their own**"（驱动别人的浏览器、数据难完整继承、连接不稳、用户与 Agent 抢浏览器），自居"**从设计之初就为两者共用而生的一个浏览器**"（每个 Agent 一个隔离 Space、能力包成 JS 函数一次调用）。可对照"**CLI 桥**"与"**共享宿主**"。
 
 ## 参考来源
 

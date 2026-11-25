@@ -89,6 +89,8 @@ git clone https://github.com/LunarXuan/image-prompt-reverse.git "%USERPROFILE%\.
 - **同为"图像能力"，接入方式不同**：[qwen-image-local：在 8 GB 显卡上本地跑 Qwen-Image 的桌面工具](qwen-image-local-在8GB显卡上本地跑Qwen-Image的桌面工具.md)——那篇是**本地权重 + 桌面应用 + CLI**（真跑模型）；本篇是**提示词层技能**（不跑模型，能力借宿主）。可对照"**本地推理**"与"**提示词工程**"。
 - **同属"用 Agent 技能产出视觉内容"**：[ip-as-logo-skill：把 IP 吉祥物做成极简圆润 Logo 的 Agent 技能](ip-as-logo-skill-把IP吉祥物做成极简圆润logo的Agent技能.md)、[anatomy：做机器等距解剖插图的 Agent 技能](anatomy-做机器等距解剖插图的Agent技能.md)——那两篇把**生成规范**写进技能；本篇把**观察与描述规范**写进技能。可对照"**描述一张图**"与"**生成一张图**"两端的约束写法。
 
+- **同为"围绕图像的技能 / 工具"，方向不同**：[goku-image-to-svg-tool](goku-image-to-svg-tool-位图转SVG的Streamlit工具.md)：本篇从参考图反推提示词，那篇把位图追踪成 SVG，可对照"读图的文字化"与"读图的矢量化"两条处理路径。
+
 ## 参考来源
 
 - 仓库主页与 README（中 / 英双语，107 行；核验日期 2026-11-13）：https://github.com/LunarXuan/image-prompt-reverse

@@ -77,6 +77,8 @@
 - **"订阅产物 ↔ 读取客户端"的上下游**：[FreeSubsCheck：自动爬取并校验的免费节点订阅仓库](FreeSubsCheck-自动爬取并校验的免费节点订阅仓库.md)——它产出的 Clash / mihomo 订阅与节点格式是同族客户端的常见输入；**注意：该订阅来源为第三方公开池，本库不对其来源与合规性背书**，且 sing-box JSON 与 Clash YAML 并不通用（见上文 `AGENTS.md` 约束）。
 - **同属"网络出入口"的不同思路**：[cloudflared：Cloudflare 隧道客户端](cloudflared-Cloudflare隧道客户端.md)——那是借助 Cloudflare 网络的隧道客户端；本篇是本地代理客户端，可对照"**托管网络隧道**"与"**本地代理**"两类打通方式。
 
+- **同为"代理生态的配置 / 客户端"，平台不同**：[Custom_OpenClash_Rules](Custom_OpenClash_Rules-面向OpenClash的配置规则与覆写资源.md)——那篇面向 **OpenWrt + OpenClash**（软路由侧）提供配置 / 规则 / 覆写模块；本篇是 **Android 上的 sing-box 客户端**。可对照"**软路由侧的配置资源**"与"**移动端客户端**"两条线。
+
 ## 参考来源
 
 - 项目仓库与 README（`newui` 分支，中文；核验日期 2026-11-16）：https://github.com/giturass/B-box

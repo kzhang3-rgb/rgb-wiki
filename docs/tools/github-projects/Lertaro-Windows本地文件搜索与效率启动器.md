@@ -86,6 +86,10 @@
 - **桌面应用 + 开放插件生态的对照**：[NonsPlayer：多音源跨平台音乐播放器与插件系统](NonsPlayer-多音源跨平台音乐播放器与插件系统.md)——两者都是**桌面应用 + 开放插件 SDK**，且都**桥接/兼容既有社区插件生态**（Lertaro 兼容 Flow Launcher 插件）；对照"插件契约怎么定、第三方插件如何桥接"这一层。
 - **同属 Windows 生态、且 Lertaro 主动适配 WSL**：[WSL：Windows 上的 Linux 子系统](WSL-Windows上的Linux子系统.md)——Lertaro 文件树里有 `Core/WslPath.cs`、`App/.../WslSettingsItem.cs`，说明它把 WSL 路径纳入了索引/跳转范围；想了解"Windows 本地工具怎么处理 WSL 路径"时可对照。
 
+- **同为"键盘优先的本地启动器"，技术栈不同**：[Onin](Onin-命令优先的可扩展启动器.md)——那是 **Tauri（Rust）+ SvelteKit + 插件 SDK（`onin-sdk`）** 的跨平台启动器（Windows / macOS，GPL-3.0，默认分支 `dev`）；本篇是 **.NET / C# 的 Windows 本地启动器**并兼容 Flow Launcher 插件。可对照"**用 Web 技术做原生启动器**"与"**原生 Windows 方案 + 桥接既有插件生态**"两条路线。
+
+- **同为"Windows 本地文件搜索与快速启动器"**：[WinShun](WinShun-Windows上的文件搜索与快速启动器.md)：本篇是 .NET / C#（兼容 Flow Launcher 插件），那篇是 Windows 上的文件搜索与快速启动器，可对照两者在索引与启动入口上的不同实现。
+
 ## 参考来源
 
 - 项目仓库与主 README：https://github.com/Lertaro/Lertaro

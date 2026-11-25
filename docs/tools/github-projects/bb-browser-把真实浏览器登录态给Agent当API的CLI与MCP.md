@@ -89,6 +89,9 @@ bb-browser site youtube/transcript VIDEO_ID
 - **同为"把真实账号会话交给 Agent"**：[wechat-use：把 Linux 微信打包成给 Agent 用的 MCP 容器](wechat-use-把Linux微信打包成给Agent用的MCP容器.md)——那篇把**整个微信桌面**放进容器、经 MCP 交给 Agent（自述无认证无加密、须住宅 IP）；本篇复用你**已登录的真实 Chrome**、把网站变成命令。两者都在"**如何安全地把真实账号会话暴露给 Agent**"上踩同一片雷区，可对照各自的风险提示与边界。
 
 - **都让 Agent 用"真实浏览器"，切入点不同**：[agent-browser：Vercel 出的、给 AI Agent 用的原生 Rust 浏览器自动化 CLI](agent-browser-给AI-Agent用的浏览器自动化CLI.md)——本篇把**网站**变成命令、复用你的登录态；那篇是**通用浏览器操作 CLI**（`--cdp` / `--auto-connect` 接管真实 Chrome）。可对照"**站点适配器**"与"**通用自动化**"。
+- **都让 Agent 用上你的真实登录态，入口完全不同**：[ego-lite：给 AI Agent 用的、与用户并行的浏览器](ego-lite-给AI-Agent用的共享浏览器.md)——本篇是**把真实登录态当 API 的 CLI / MCP**（复用你正在跑的 Chrome）；ego lite 是**整只浏览器本体**，靠"**迁移 Chrome 数据**"把登录态带进自己的隔离 Space 给 Agent 用。可对照"**复用既有浏览器**"与"**换一只浏览器**"。
+
+- **同为"把能力交给 Agent"，封装对象不同**：[CLI-Anything：让所有软件都能被 Agent 驱动的 CLI 生成器](CLI-Anything-让所有软件都能被Agent驱动的CLI生成器.md)——那是**为有源码的软件自动生成 CLI**（Agent 原生、`--json` + `which` 供发现）；本篇是**把真实浏览器登录态当 API 的 CLI / MCP**。可对照"**软件 → CLI**"与"**浏览器会话 → 能力**"两条路线。
 
 ## 参考来源
 

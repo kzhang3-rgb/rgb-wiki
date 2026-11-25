@@ -84,6 +84,8 @@ purpose.md       # 目标、关键问题、研究范围（原方法论没有，�
 - [agents.md：给编码助手用的 AGENTS 文件格式](agents.md-给编码助手用的AGENTS文件格式.md)：它内置的 `SKILL.md` 属于同一类"给 AI 的说明文件"约定。
 - [MarkDew：以 Typora 为参照物的桌面 Markdown 编辑器](MarkDew-Typora风格的桌面Markdown编辑器.md)：同为桌面端 Markdown 工具，但它是**通用编辑器**（CodeMirror 6 + Tauri、AGPL + 商业双许可），本应用是**带 AI 的知识库**；可对照"编辑器"与"知识库应用"的边界。
 
+- **同为"给 Agent 留出内容入口"的本地工具**：[papr](papr-原生RSS阅读器与给Agent用的CLI.md)：本篇把资料编译成可检索知识库，那篇是原生 RSS 阅读器并带 CLI 供 Agent 取用，可对照"编译成 wiki"与"订阅 + 取阅"两条路。
+
 ## 参考来源
 
 - 仓库主页：<https://github.com/nashsu/llm_wiki>

@@ -123,6 +123,7 @@ moli serve --layout --resource  # 再抓取可选的图像/字体/音频/视频/
 - **同属"给 AI 用的浏览器自动化"，本篇是内核、那篇是策略**：[Jev Ultrafast：让浏览器 Agent"选择"而非"生成"的索引化动作空间](jev-ultrafast-让浏览器Agent选择而非生成的索引化动作空间.md)——那是跑在**真实 Chrome 上的 Agent 策略循环**（索引化元素表，把动作空间收窄成"选择"，已并入 `browser-use` 的 `ultrafast` 模式）；本篇是**被驱动的独立无头浏览器内核**（Rust 自建、按需布局）。可对照"**策略 / 决策层**"与"**内核 / 运行时层**"。
 
 - **同属"给 AI 用的浏览器自动化"，层次不同**：[agent-browser：Vercel 出的、给 AI Agent 用的原生 Rust 浏览器自动化 CLI](agent-browser-给AI-Agent用的浏览器自动化CLI.md)——那是 **Rust CLI + daemon**（可用 Lightpanda / Obscura / 云浏览器做后端），本篇是**自建无头内核**（一个二进制说 CDP / WebDriver）。可对照"**把内核当可替换后端的编排层**"与"**协议原生内核**"。
+- **同属"给 AI 用的浏览器"，但一个要自建内核、一个是完整宿主**：[ego-lite：给 AI Agent 用的、与用户并行的浏览器](ego-lite-给AI-Agent用的共享浏览器.md)——本篇是**被驱动的独立无头内核**（Rust 自建、按需布局、不依赖你既有的浏览器）；ego lite 是**你要日常使用、并与 Agent 共享的完整桌面浏览器**（每个 Agent 一个隔离 Space）。可对照"**独立执行层**"与"**共享宿主**"。
 
 ## 参考来源
 

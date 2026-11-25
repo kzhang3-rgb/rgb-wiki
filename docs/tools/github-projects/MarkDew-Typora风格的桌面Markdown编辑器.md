@@ -62,6 +62,8 @@
 - 本页索引位置：[GitHub 项目收藏](README.md)
 - **同为"Tauri 桌面 Markdown 编辑器"，许可证与技术内核相反**：[wiwme：轻量级本地 Markdown 编辑器](wiwme-轻量级本地Markdown编辑器.md)——本篇是**开源（AGPL-3.0-or-later + 商业双轨）、源码在仓库、CodeMirror 6、跨平台**；那篇是**专有 EULA、仓库不含完整源码、Tiptap、仅见 Windows**。两篇合看正好是编辑器类项目"开源可改"与"专有只发成品"两个极端。
 
+- **同为"桌面 Markdown 编辑器"**：[Markpad](Markpad-轻量跨平台Markdown查看与编辑器.md)：本篇走 Typora 风格 WYSIWYG，Markpad 走分栏源码编辑 + Monaco，可对照两种编辑范式。
+
 ## 参考来源
 
 - 仓库主页：https://github.com/shenghsi/MarkDew （核验日期 2026-11-04）

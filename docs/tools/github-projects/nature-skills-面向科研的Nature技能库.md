@@ -100,6 +100,8 @@ README 给出多条安装路径，**细节以 README 为准**，此处只记结�
 
 - **同为"面向编码 / 研究 Agent 的技能库"，领域不同**：[agent-skills：给 AI 编码 Agent 的生产级工程技能集](agent-skills-给AI编码Agent的生产级工程技能集.md)——本篇是**科研工作流技能库**（23 个技能），那篇是**通用软件工程技能集**（26 个技能，按生命周期分类）。可对照"**垂直领域技能库**"与"**通用工程技能库**"的组织方式。
 
+- **同为"面向科研的技能库"**：[scientific-agent-skills](scientific-agent-skills-面向科研的177个Agent技能库.md)：那是 177 个科研技能集合，本篇是 Nature 风格技能库，可对照领域覆盖、技能规模与来源。
+
 ## 参考来源
 
 - 仓库主页与 `README.md`（672 行；核验日期 2026-11-13）：https://github.com/Yuan1z0825/nature-skills

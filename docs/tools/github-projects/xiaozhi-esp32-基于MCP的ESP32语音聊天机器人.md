@@ -62,6 +62,7 @@
 - **同为"把语音与 MCP 放在一起"，方向相反**：[voicebox：本地优先的开源 AI 语音工作室](voicebox-本地优先的开源AI语音工作室.md)——那是**软件端**：Tauri 桌面 App 自带 MCP server，是"**机器对你说**"（`voicebox_speak` 克隆音色发声，且坚持绝不静默）；本篇是**硬件端**：ESP32 音箱 / 麦克风 + 设备端 MCP，是"**人对着机器说话**"。**两篇合看正好覆盖语音与 Agent 结合的"输出端"与"输入端"。**
 
 - **同为"ESP32 上的开源固件项目"**：[esp32-usb-to-airprint：用一块 ESP32-S3 给旧 USB 打印机加上 AirPrint 与 AirScan](esp32-usb-to-airprint-用ESP32-S3给旧打印机加AirPrint与AirScan.md)——那是把打印 / 扫描协议接进 ESP32 固件，本篇是把大模型语音能力接进 ESP32；同是"给一块 MCU 写完整固件"，业务方向完全不同。
+- **同为"ESP32 上的开源固件项目"，业务方向不同**：[MugglesWand：给麻瓜的 ESP32-S3 手势识别魔杖](MugglesWand-给麻瓜的ESP32-S3手势识别魔杖.md)——那是把**端侧手势识别 + 六轴 IMU** 接进 ESP32-S3（DIY 硬件 + TinyML），本篇是把大模型语音能力接进 ESP32；同是"给一块 MCU 写完整固件"，一个做**手势 / 挥动**、一个做**语音对话**。
 
 ## 参考来源
 

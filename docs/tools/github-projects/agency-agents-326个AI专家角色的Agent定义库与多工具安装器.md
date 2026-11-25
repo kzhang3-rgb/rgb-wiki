@@ -93,6 +93,8 @@ README 另按"Engineering / Design / Paid Media / Sales / Marketing / Product / 
 - **同为"从仓库 / 书稿生成 Claude Code 技能"**：[book-to-skill：把技术书转成 Claude Code 技能](book-to-skill-把技术书转成ClaudeCode技能.md)——那篇的输入是**一本书**，本篇的输入是**已写好的角色定义**；可对照两者"转换管线"的差异。
 - **同属"给一堆 agent 分配角色 / 岗位"，形态不同**：[dontbemichael：用现有订阅跑一屋子 Agent 的本地多 Agent 框架](dontbemichael-用现有订阅跑一屋子Agent的本地多Agent框架.md)——本篇是**可安装到多种工具的角色定义库**（偏"角色提示词资产"），那篇是**带办公室界面、邮箱与记忆的本地应用**（偏"跑起来的组织"）；可对照"角色定义"与"角色 + 运行时"。
 
+- **同属"给多个 Agent 定义角色 / 岗位"，粒度不同**：[Claude-Code-Game-Studios](Claude-Code-Game-Studios-把ClaudeCode变成游戏工作室的模板.md)：本篇是可安装到多种工具的角色定义库（326 个角色），那篇是把 Claude Code 变成游戏工作室的模板，可对照"通用角色资产"与"垂直场景工作室"。
+
 ## 参考来源
 
 - 仓库主页与 README（1,185 行；核验日期 2026-11-13）：https://github.com/msitarzewski/agency-agents

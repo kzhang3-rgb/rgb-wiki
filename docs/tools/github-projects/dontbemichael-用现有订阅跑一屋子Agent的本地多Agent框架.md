@@ -105,6 +105,8 @@ npm run dev        # 热重载
 - **同属"Agent 框架 / harness"**：[deepseek-harness：DeepSeek 开源 Agent 框架](deepseek-harness-DeepSeek开源Agent框架.md)——那篇是**可编程的 Agent 框架**，本篇是**开箱即用的桌面编排应用**；[NamiAgent：从零手写 Agent 的中文可运行教程](NamiAgent-从零手写Agent的中文可运行教程.md) 则**讲原理、带你手写**。三者可对照"**框架 / 应用 / 教程**"三种形态。
 - **同为"编排多个 Agent"，面向与形态不同**：[agent-orchestrator：编排编码 Agent 编队的桌面与移动工作台](agent-orchestrator-编排编码Agent编队的桌面与移动工作台.md)——本篇面向**业务所有者的 AI 办公室**（角色 + 邮箱 + 审批），那篇面向**开发者的编码 Agent 工作台**（看板四车道：Working / Needs you / In review / Ready to merge，从任务到合并 PR）；可对照"业务组织"与"开发流水线"两种取向。
 
+- **同为"把已有订阅 / 免费额度用于多 Agent"**：[free-claude-code](free-claude-code-把编码Agent路由到免费模型的工具.md)：那是多服务商模型路由，本篇是本地多 Agent 框架，可对照"套餐复用"与"多服务商路由"的差异。
+
 ## 参考来源
 
 - 仓库主页与 README（392 行；核验日期 2026-11-13）：https://github.com/agentvivekkumar/dontbemichael

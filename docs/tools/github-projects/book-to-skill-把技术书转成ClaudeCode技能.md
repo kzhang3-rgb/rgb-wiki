@@ -100,6 +100,8 @@ curl -o ~/.claude/skills/book-to-skill/scripts/extract.py https://raw.githubuser
 - **同属"把长文本编译成可复用资产"，输入来源不同**：[chinese-novelist-skill：让 AI 从零写出一部完整中文小说的 Agent 技能](chinese-novelist-skill-从零生成10到50章中文小说的技能.md)——那篇**从零起点问答**出发生成一整部小说目录，本篇把**一本既有技术书**编译成技能。可对照"**输入是既有书稿**"与"**输入是零起点问答**"。
 - **同为"把外部内容变成 Agent 可用资产"，方向不同**：[imozuru：芋づる式地把未知领域挖到原文的 Claude Code 技能](imozuru-逐条溯源到原文的ClaudeCode技能.md)——那篇把**未知领域顺引用 / 链接挖到原文**（先建术语与人物地图，再存 `sources/`，回答只标"哪个文件第几行"，引用还由脚本逐字核对）；本篇把**一本技术书编译成按需加载的技能**。可对照"**溯源到原文**"与"**提炼成能力**"两种知识处理方向。
 
+- **同属"把长文本变成可复用资产"，输入与产物不同**：[ai-agent-book：《深入理解 AI Agent》全书正文与配套实验的开源主仓库](ai-agent-book-深入理解AI-Agent开源书稿.md)——那本把"AI Agent"这一主题写成**开源书**（正文 + PDF + 按章代码），本篇把一本既有技术书编译成 **Claude Code 技能**；可对照"写成一本书"与"编译成一套技能"两条路线。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/virgiliojr94/book-to-skill

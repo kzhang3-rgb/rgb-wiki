@@ -88,6 +88,10 @@
 
 - **同属"拆开 / 构造 transformer 内部"的另一条路**：[qwenputer：把一台 32 位 RISC-V 计算机编译进语言模型权重](qwenputer-把一台32位RISC-V计算机编译进语言模型权重.md)——那篇也触及 **Gated DeltaNet**，但用途相反：本篇是"从零写出来、要训练"，那篇是"拿 Qwen3.5 现成的 Gated DeltaNet 状态当 RAM、靠编译器而非训练往权重里插一台计算机"。可对照"训练得到权重"与"编译得到权重"两种路径。
 
+- **同为"从零实现"，层次不同**：[Hello-Agents：从零开始构建智能体的中文开源教程](Hello-Agents-从零开始构建智能体的中文开源教程.md)——本篇教"**从零写模型**"（配套英文商业书，逐节手写注意力与 GPT，MIT），那篇教"**从零构建用模型的 Agent**"（中文，含框架、MCP/A2A 协议与 Agentic-RL 训练，CC BY-NC-SA 4.0）。一个在模型层、一个在应用层，注意两者许可不同。
+
+- **同为"从零实现"的中文书稿，层次互补**：[ai-agent-book：《深入理解 AI Agent》全书正文与配套实验的开源主仓库](ai-agent-book-深入理解AI-Agent开源书稿.md)——本篇教"**从零写模型**"（英文商业书配套、MIT），那本教"**从零理解并实现 Agent**"（中文正文 + 按章代码、Apache-2.0）；一个在模型层、一个在应用层，注意两者许可不同。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/rasbt/LLMs-from-scratch

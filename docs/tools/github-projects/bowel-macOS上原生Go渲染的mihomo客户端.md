@@ -91,6 +91,9 @@ CGO_ENABLED=0 go test ./... # 含会启动真实内核的测试
 - **"订阅产物 ↔ 读取客户端"的上下游**：[FreeSubsCheck](FreeSubsCheck-自动爬取并校验的免费节点订阅仓库.md)——它产出的 `mihomo.yaml` 正是本篇客户端可读的格式；请注意该订阅来源为第三方公开池，**本库不对其来源与合规性背书**。
 - **同为"代理客户端 GUI"，平台与内核不同**：[B-box：基于 sing-box 换 Flutter 新界面的安卓客户端](B-box-基于sing-box换Flutter新界面的安卓客户端.md)——那是 **Android + sing-box + Flutter 界面**（非官方分支，GPL-3.0 附加名称条款，且 `LICENSE` 不含 GPL 全文）；本篇是 **macOS + mihomo + Go 原生渲染**（PolyForm 非商用许可）。可对照"**客户端 GUI 的技术路线**"与"**许可形态**"两条差异线。
 
+- **同为"mihomo 生态"，角色不同**：[Custom_OpenClash_Rules](Custom_OpenClash_Rules-面向OpenClash的配置规则与覆写资源.md)——那篇是**面向 OpenClash（OpenWrt）的配置 / 规则 / 覆写资源库**（含 mihomo 规则格式与 MRS 派生文件）；本篇是 **macOS 上读 mihomo 配置的客户端**。可对照"**配置与规则从哪来**"与"**在哪个客户端上跑**"。
+- **同为"代理 / 分流生态里的工具"，一端一测**：[bgscan](bgscan-终端里的多协议IP扫描与隧道验证器.md)——那是**命令行多协议扫描 / 隧道验证 / Xray 出口测速**（本库按敏感类别只记结构）；本篇是**客户端侧消费节点配置**。可对照"**节点侧探测**"与"**客户端侧消费**"的分工。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/21stware/bowel

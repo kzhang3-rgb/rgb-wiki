@@ -113,6 +113,10 @@ capcut compile spec.json --into /path/to/app-created-project --active-timeline
 - **同属"给编码助手一套视频技能"**：[adu-motion-video：阿杜的 AI 剪辑模板技能与 MotionGit 开放格式](adu-motion-video-阿杜的AI剪辑模板技能与MotionGit开放格式.md)——那篇是**模板工程包**、导出**可继续改的工程**；本篇是**草稿读写工具**。两者都强调"**产物是可编辑的、不是一次性成片**"，可对照各自的可编辑边界。
 - **都是"产物落在可继续编辑的剪辑工程"**：[baocut：带可编辑时间轴的 AI 视频 Agent](baocut-带可编辑时间轴的AI视频Agent.md)——本篇**直接读写剪映 / CapCut 的草稿 JSON**（寄生在剪映生态），那篇**自带引擎与协议**、把结果留在 Baocut 自己的时间轴上；可对照"寄生在剪映生态"与"自带引擎与协议"。
 
+- **同为"本地优先、可编程的剪辑器"，生态不同**：[Concat：本地优先的开源跨平台视频剪辑器](Concat-本地优先的开源跨平台视频剪辑器.md)——那是**自带引擎与界面**的跨平台剪辑器（AGPL-3.0，可经 JSON-RPC / MCP 驱动），本篇**寄生在剪映 / CapCut 的草稿 JSON** 上做命令行编辑。可对照"自带引擎"与"寄生剪映生态"两条路线。
+
+- **同为"可编程的剪辑工作流"，生态不同**：[Timeline-Studio](Timeline-Studio-浏览器里的本地优先AI视频剪辑器.md)——那是**浏览器内、自带时间线与 AI、可经 Agent Skill / WebMCP 驱动**的剪辑器（保留可编辑 `.timeline` 工程）；本篇**寄生在剪映 / CapCut 草稿 JSON** 上做命令行编辑。可对照"**自建工程格式**"与"**读写既有草稿**"两条路线。
+
 ## 参考来源
 
 - 仓库主页与 README（204 行；核验日期 2026-11-13）：https://github.com/renezander030/capcut-cli

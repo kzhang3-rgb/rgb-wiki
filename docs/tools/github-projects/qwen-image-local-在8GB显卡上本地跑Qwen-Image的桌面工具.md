@@ -116,6 +116,8 @@ qil bench --suite bench/suite.json --preset max       # 复现公开 benchmark
 - **同为"本地跑 Qwen-Image"，封装与门槛不同**：[qwen21-nsfw-pose-skill：Qwen-Image 2.1 的本地姿势出图配方技能](qwen21-nsfw-pose-skill-本地NSFW姿势出图配方技能.md)——那篇是 **ComfyUI + 提示词配方 + 3D 人偶姿势库**的本地出图技能（**NSFW 取向**，画面以无身份特征的 3D 人偶做姿势参考）；本篇是**面向 Qwen-Image 文生图与编辑的桌面应用 + CLI**（锁定版 ComfyUI、自动装权重）。可对照"**配方 / 姿势控制**"与"**开箱即用的单模型应用**"。
 - **同为"把开源视觉模型落到本地 / 端侧"，路线不同**：[RelateAnything：实时预测开放词汇视觉关系的开源模型](RelateAnything-实时开放词汇视觉关系预测的开源模型.md)——那篇是**研究型开放词汇视觉关系（场景图）预测模型**（Python 库 `relsgg`，提供 PyTorch / TensorRT / ONNX-OpenVINO 与浏览器 WebGPU·WASM demo）；本篇是**面向 8 GB 显存的 Qwen-Image 文生图 / 编辑桌面工具**（一次只载一个阶段、int8 权重）。可对照"**提供多后端与浏览器演示的模型库**"与"**把模型塞进消费级硬件的成品应用**"两种落地。
 
+- **同为"本地优先的 AI 图像工具"，生成侧与管理侧对照**：[ai-image-manager](ai-image-manager-本地优先的AI照片管理器.md)：本篇把开源模型塞进 8 GB 显存本地出图，那篇在本地管理照片并做 AI 检索 / 分类，可对照"出图"与"管图"两端各自如何处理本地模型与隐私。
+
 ## 参考来源
 
 - README（英文，272 行；核验日期 2026-11-13）：https://github.com/ybhgl/qwen-image-local（README 内链接指向 https://github.com/Mats2208/qwen-image-local）

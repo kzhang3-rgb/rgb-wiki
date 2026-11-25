@@ -121,6 +121,8 @@ npm test               # 984 个测试
 - **同属"助手直接产出视觉资产"，产物形态相反**：[ip-as-logo-skill：把 IP 吉祥物做成极简圆润 Logo 的 Agent 技能](ip-as-logo-skill-把IP吉祥物做成极简圆润logo的Agent技能.md)——那篇只出**位图角色形象**、明确**不碰 SVG**；本篇产**可校验的矢量 SVG 图表**。可对照"**确定性的矢量产物**"与"**随机的位图抽取**"。
 - **同属"让 Agent 产出 SVG 图形"，产物取向不同**：[anatomy：做机器等距解剖插图的 Agent 技能](anatomy-做机器等距解剖插图的Agent技能.md)——那篇**用绘图库造等距机械实体图并做几何审计**（无穿透证明 + 线条端点检查）；本篇偏**手写 SVG 做常规图表并配零依赖 linter**。可对照"**一般图表**"与"**机制插图**"。
 
+- **同属"把位图 / 图形转成矢量"，路线不同**：[goku-image-to-svg-tool](goku-image-to-svg-tool-位图转SVG的Streamlit工具.md)：本篇让 Agent 手写可校验的 SVG 图表，那篇是把位图追踪成 SVG 的 Streamlit 工具，可对照"生成式画图"与"位图矢量化"。
+
 ## 参考来源
 
 - 仓库主页与 README（196 行 / 11,436 字符；核验日期 2026-11-13）：https://github.com/bybit-exchange/svg-diagram

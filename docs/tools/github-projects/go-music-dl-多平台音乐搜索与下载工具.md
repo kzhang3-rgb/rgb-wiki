@@ -98,6 +98,8 @@
 
 - **同为"下载工具"，媒介与许可不同**：[FluxDown：Rust 驱动的多协议下载管理器](FluxDown-Rust写的多协议下载管理器.md)——那是 Rust 引擎的多协议管理器（含桌面 / 移动 / Web / CLI），本篇是音频为主、可 Docker 自托管的 Go 服务；可对照两者在"自托管 + AGPL"上的不同落点。
 
+- **同为"音乐这条线"，环节不同**：[Lyrico](Lyrico-Android本地音乐标签与逐字歌词编辑器.md)：本篇负责"把歌搜下来 / 下下来"，那篇负责"给下载后的音乐改标签与逐字歌词"，可对照获取与整理两个环节。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/guohuiyuan/go-music-dl

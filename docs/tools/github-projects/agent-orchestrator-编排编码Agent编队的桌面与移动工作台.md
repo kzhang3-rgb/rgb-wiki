@@ -72,6 +72,8 @@
 - **"并行子代理"的两种用法**：[translate-book：用并行子代理翻译整本书](translate-book-用并行子代理翻译整本书.md)——那篇把并行子代理用在**一个具体批处理任务**（翻译）上；本篇把并行 Agent 做成**常驻的开发工作流（任务 → PR → 合并）**。
 - **"给 Agent 请第二意见"的同类功能**：[oracle：给编码助手请第二意见的 CLI](oracle-给编码助手请第二意见的CLI.md)——本篇的"**评审 Agent 先读每个 PR**"与 paseo 的 `/paseo-advisor` 属同一类做法（让另一个 Agent 当审阅者），可对照"**嵌进工作流**"与"**单独一个 CLI**"两种形态。
 
+- **同为"把编码 Agent 收进一个控制平面"**：[t3code](t3code-把编码智能体收进一个控制平面.md)：本篇是带看板与 PR 流的编排工作台，那篇是把编码智能体收进一个控制平面，可对照"任务 → PR → 合并"回环的不同实现。
+
 ## 参考来源
 
 - 仓库主页与 README（`main` 分支，211 行；核验日期 2026-11-16）：https://github.com/OrchestratorInc/agent-orchestrator

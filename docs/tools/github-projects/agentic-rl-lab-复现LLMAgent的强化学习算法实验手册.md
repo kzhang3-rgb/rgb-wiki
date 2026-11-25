@@ -89,6 +89,8 @@
 - **中文体系化学习资料的另一条轴**：[Foundations-of-LLMs：大模型基础教材](Foundations-of-LLMs-大模型基础教材.md)——那是按章讲原理与架构分叉的教材（PDF 分发、偏理论），本篇是能跑的实验手册（偏实现）。想补"为什么要这么设计 loss"，从教材侧入手更顺。
 - **同为"给 Agent 做实验 / 复现"的资料，一个走 RL 算法、一个走搜索策略**：[AgentQuant：给"研究型 Agent"的失败感知实验骨架](AgentQuant-给研究Agent的失败感知实验骨架.md)——那篇用"网格约束 + 失败记忆 + 晋级门槛"来研究"**Agent 的搜索本身是否在进步**"（量化只是试验田）；本篇是把 GRPO / DAPO / GSPO 等 RL 算法做成能跑的实验。可对照"**训练算法实验手册**"与"**Agent 实验骨架**"两种组织方式。
 
+- **同为 Datawhale 系，一个独立成册、一个在系统教程里**：[Hello-Agents：从零开始构建智能体的中文开源教程](Hello-Agents-从零开始构建智能体的中文开源教程.md)——本篇是**独立的 Agentic RL 实验手册**（GRPO / DAPO / GSPO / Search-R1 / ReTool…，用 PyTRIO 降门槛），那篇的**第 11 章讲同一主题的教材版**（SFT → GRPO），且整本覆盖从概念到毕业设计的全链路。可对照"专项实验仓库"与"系统性教程中的一章"。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/datawhalechina/agentic-rl-lab

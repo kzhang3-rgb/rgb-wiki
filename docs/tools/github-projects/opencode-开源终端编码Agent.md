@@ -77,6 +77,9 @@ README 提供约 22 种语言版本（中 / 繁 / 日 / 韩 / 德 / 法 / 西 / 
 - **真实项目里的 `AGENTS.md` 样本**：[agents.md：给编码助手用的 AGENTS.md 文件格式](agents.md-给编码助手用的AGENTS文件格式.md)——本仓库根目录的 `AGENTS.md`（16.5 KB）可作大型样本，那篇讲格式约定本身。
 - **跑编码 Agent ↔ 量它的花销**：[codeburn](codeburn-本地追踪AI编码Token用量与成本.md)——它把 OpenCode 列为原生被追踪对象（仓库内有 `docs/providers/opencode.md`），本地读取会话文件算 token 用量与花费；两篇是"跑 Agent"与"量它花了多少钱"的两端。
 
+- **同属"编码 Agent 的用法 / 接线"**：[codex-with-chatgpt](codex-with-chatgpt-把ChatGPT当规划大脑接给Codex.md)：本篇是终端编码 Agent 本体，那篇把 ChatGPT 当规划大脑接给 Codex，可对照"Agent 本体"与"给它接外部大脑"两种用法。
+- **同为终端编码 Agent，模型取向不同**：[deepcode-cli：为 DeepSeek 优化的终端 AI 编码助手](deepcode-cli-为DeepSeek优化的终端AI编码助手.md)——本篇是**模型中立**（可接多家 provider），deepcode-cli 是**专为 DeepSeek 模型优化**（含推理强度控制与 Agent Skills）；可对照"**多模型通用**"与"**单模型专精**"两条路线。
+
 ## 参考来源
 
 - 项目仓库：https://github.com/anomalyco/opencode（旧路径 `sst/opencode` 重定向至此）

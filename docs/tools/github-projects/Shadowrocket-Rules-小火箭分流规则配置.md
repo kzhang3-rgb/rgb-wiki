@@ -84,6 +84,8 @@ https://raw.githubusercontent.com/LingJingMaster/Shadowrocket-Rules/refs/heads/m
 
 - **同属"代理"主题、指向节点来源的风险**：[Paolujichang：记录"跑路机场"的社区众包名单仓库](Paolujichang-记录跑路机场的社区众包名单仓库.md)——本篇的规则**不含节点**，节点通常来自"机场"订阅；那篇正是**对"机场"这类服务商的社区风险名单**（众包投稿、**未经核实**）。可对照"规则 / 客户端"与"服务商风险"两端。
 
+- **同为"分流规则"但面向不同平台 / 生态**：[Custom_OpenClash_Rules](Custom_OpenClash_Rules-面向OpenClash的配置规则与覆写资源.md)——那是**围绕 OpenClash（OpenWrt / ImmortalWrt）的成套配置、订阅转换模板、规则与覆写模块**；本篇是 **iOS 小火箭**的分流规则集。可对照"**iOS 客户端规则订阅**"与"**软路由 / OpenClash 资源库**"两种形态，**两篇均属敏感类别、只记结构**。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/LingJingMaster/Shadowrocket-Rules

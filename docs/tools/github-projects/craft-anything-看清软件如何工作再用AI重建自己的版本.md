@@ -150,6 +150,8 @@ craft-anything-cli rebuild https://example.com "Recreate this website"
 - **同类"重写既有商业软件"的另一个样本**：[ConcordRTS：用 C++20 重写红警 2 引擎](ConcordRTS-用C++20重写红警2引擎.md)——那是把一个具体游戏引擎逐步重写并接入 D3D11；两者都涉及"原件形态 → 新实现"的对应关系，但一个手写、一个 AI 生成。
 - **同为"看清软件 → 用 AI 重建"这条链路，引擎来源不同**：[REA：用 Agent 把软件从行为逆向到原生二进制](rea-用Agent逆向软件行为与原生二进制.md)——那篇是**自带本地 MCP + CLI**，把深度原生分析**外挂**回 Hopper / Ghidra / IDA / Kuna；本篇把 Study/Build/Check/Ready 串成**自带动引擎的流水线**并划 Clean room 边界。可对照"**自带引擎**"与"**编排外部引擎**"两种取舍。
 
+- **都涉及"让 Agent 面对真实软件"，方向相反**：[CLI-Anything：让所有软件都能被 Agent 驱动的 CLI 生成器](CLI-Anything-让所有软件都能被Agent驱动的CLI生成器.md)——那是**接入真实软件、生成 Agent 原生 CLI**（不重建，只加结构化接口）；本篇是**先看清软件、再用 AI 重建**。可对照"**接入原件**"与"**复刻原件**"两条路线。
+
 ## 参考来源
 
 - 仓库主页与 README：https://github.com/storytold/craft-anything （核验日期 2026-11-13）

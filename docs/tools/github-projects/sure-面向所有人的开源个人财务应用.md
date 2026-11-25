@@ -80,6 +80,8 @@
 
 - 索引位置：[GitHub 项目收藏](README.md)。
 
+- **同属"自托管 + 数据自持"的个人应用**：[AI-Health-Steward：可私有化部署的家庭 AI 健康管家](AI-Health-Steward-可私有化部署的家庭AI健康管家.md)——那是**把全家健康数据放在自己服务器**的自托管 AI 健康管家（Docker 起服务、BYO 模型，但报告图片会发往所选模型 API）；本篇是把**管钱**搬回自己服务器。可对照"开源免费 vs 商家 SaaS"的分界与数据自持的边界。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/we-promise/sure

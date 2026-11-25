@@ -121,6 +121,8 @@ sudo bash /tmp/linux-router-install.sh uninstall --purge-data
 - **同为"自托管基础设施面板"，但落在硬件与网络层**：[Mistgate：给"自己的几台服务器"用的自建代理车队面板](mistgate-自建小规模VPN车队面板.md)——Mistgate 是 **Go 单二进制 + SQLite** 管**服务器代理节点**，本篇是 **Python/Flask + root Agent** 管**一台设备的有线 / Wi-Fi / 热点**。**两篇可对照"自托管面板如何做权限与进程切分"，也对照"用一份面板管多台远端服务器" vs "管本机网络"这两种取向。**
 - **都涉及"本机网络 / 分流配置"，层面不同**：[Shadowrocket-Rules：小火箭分流规则配置](Shadowrocket-Rules-小火箭分流规则配置.md)——那篇是**代理分流规则**（客户端侧策略），本篇是**设备侧网络栈管理**（NetworkManager / 热点 / LAN 网段）。**想搭一台"能自己管网络的家用网关"时，两篇分别覆盖"上面跑什么代理规则"和"底下这台机器怎么管网"。**
 
+- **同属"软路由 / 网关"主题，层面不同**：[Custom_OpenClash_Rules](Custom_OpenClash_Rules-面向OpenClash的配置规则与覆写资源.md)——那篇在 **OpenWrt + OpenClash** 上给成套配置 / 规则 / 覆写模块（"**上面跑什么代理规则**"）；本篇是"**把 Debian 设备变成网关**"的设备侧网络栈管理。两篇合看可覆盖"设备怎么管网"与"网上跑什么分流"。
+
 ## 参考来源
 
 - 项目仓库：https://github.com/Jaksay/Linux-Router

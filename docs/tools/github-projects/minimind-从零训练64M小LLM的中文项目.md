@@ -88,6 +88,10 @@ README 明确"当前默认仅需下载两个 mini 数据文件，即可较快复
 - **把 "Agentic RL" 这一节单独拆开做实验的仓库**（[agentic-rl-lab：用 PyTRIO 复现 LLM / Agent 强化学习算法的中文实验手册](agentic-rl-lab-复现LLMAgent的强化学习算法实验手册.md)）——本篇链路里的 Agentic RL 只是其中一段，那仓库把这一段扩成 16 个章节（GRPO / DAPO / GSPO / OPSD / Search-R1 / ReTool / ALFWorld…），并用远程 Train API 回避多卡环境。想深入某一篇 RL 算法时从那边找最小实现。
 - **同为"从零训练一个小 LLM"，但走"跟着书逐节手写"的路线**（[LLMs-from-scratch：从零手写并训练一个 GPT 式 LLM 的官方配套代码仓库](LLMs-from-scratch-从零手写并训练一个GPT式LLM的官方配套代码仓库.md)）——本篇是 64M、单卡 3090 约 2 小时、覆盖完整后训练链路的工程教程；那是英文商业书的可运行配套代码，强调"不用外部 LLM 库、与纸书逐节对应"。可对照"工程全流程"与"教学逐节实现"两种从零路线。
 
+- **同为中文"从零"体系化内容，方向不同**：[Hello-Agents：从零开始构建智能体的中文开源教程](Hello-Agents-从零开始构建智能体的中文开源教程.md)——本篇走"**从零训练小 LLM**"的全链路（Pretrain → SFT → RLHF），那篇走"**从零构建 Agent 应用**"的全链路（范式 → 框架 → 协议 → 训练 → 案例）。可对照中文社区两条"从零"路线的组织方式。
+
+- **同为中文"从零"体系化内容，方向不同**：[ai-agent-book：《深入理解 AI Agent》全书正文与配套实验的开源主仓库](ai-agent-book-深入理解AI-Agent开源书稿.md)——本篇走"**从零训练小 LLM**"的全链路（Pretrain → SFT → RLHF），那本走"**Agent 设计原理与工程实践**"（正文 + PDF + 按章代码）；可对照中文社区两条"从零"路线的组织方式。
+
 ## 参考来源
 
 - 项目仓库：https://github.com/jingyaogong/minimind

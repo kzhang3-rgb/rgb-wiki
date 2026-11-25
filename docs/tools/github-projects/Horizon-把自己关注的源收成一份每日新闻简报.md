@@ -133,6 +133,8 @@ docker compose run --rm horizon [OPTIONS]         # Docker
 - **同属"信息汇聚 + 研判/筛选"，深度不同**：[BettaFish：多 Agent 舆情分析助手微舆](BettaFish-多Agent舆情分析助手微舆.md)——那篇是**多 Agent 做舆情分析**（研判），本篇是**单条流水线做个人简报**（筛选与摘要）。
 - **都叫"个人 AI"，但一个是助手本体、一个是单一用途流水线**：[talorys：部署在自己 Cloudflare 账号里的个人 AI 助手](talorys-部署在自己Cloudflare账号里的个人AI助手.md)——talorys 把聊天 / 记忆 / 任务 / 笔记 / 提醒整套装进一个应用，Horizon 只把"**新闻简报**"这一件事做到闭环。
 
+- **同为"把订阅源收成可读产物"**：[papr](papr-原生RSS阅读器与给Agent用的CLI.md)：本篇按 profile 把自选源筛成每日双语简报，那篇是原生 RSS 阅读器并带 CLI，可对照"加工成简报"与"订阅 + 取阅"两种形态。
+
 ## 参考来源
 
 - 项目仓库与 README（英文 398 行；核验日期 2026-11-13）：https://github.com/Thysrael/Horizon

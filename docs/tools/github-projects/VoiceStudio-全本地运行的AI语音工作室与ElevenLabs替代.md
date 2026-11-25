@@ -93,6 +93,8 @@
 - **MCP 作为"应用把自己开放给 Agent"的入口**：[servers：MCP 官方参考服务器合集](servers-MCP官方参考服务器合集.md)——本篇内置 MCP 与本地 API，属于"业务型 MCP 服务器"；可对照官方参考实现看这类"自带 MCP 的应用"长什么样。
 - **同组语音模型的独立单篇（选引擎前先看许可）**：[Qwen3-TTS](Qwen3-TTS-阿里开源的端到端语音生成与克隆模型.md)（Apache-2.0）· [fish-speech](fish-speech-Fish-Audio的开源语音生成与克隆模型.md)（**FACL 营收门槛 + Hosted Service 须单独授权**）· [VibeVoice](VibeVoice-微软开源语音AI的TTS下架与ASR演进.md)（**TTS 已下架**）。本篇是"把引擎装进成品工作室"，那三篇是"引擎本身"——**本篇强调的'模型 / 音色 / 输出许可要分层展示'，正好要用到这三篇的许可细节**。
 
+- **同为"本地 AI 语音工具"**：[asmr-dubber](asmr-dubber-音声配音与字幕的本地工具.md)：那是"识别 + 翻译 + 配音 + 字幕"全流程，本篇是语音工作室，可对照两种产品形态。
+
 ## 参考来源
 
 - 项目仓库与 README（571 行，核验日期 2026-11-13）：https://github.com/debpalash/VoiceStudio

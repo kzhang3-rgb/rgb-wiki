@@ -132,6 +132,10 @@ cd lessons/lesson-11 && pytest -q
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **同属"手写 / 使用 Agent"，形态不同**：[dontbemichael：用现有订阅跑一屋子 Agent 的本地多 Agent 框架](dontbemichael-用现有订阅跑一屋子Agent的本地多Agent框架.md)——本篇**讲原理、带你手写**从零 Agent（循环 / 工具 / 权限 / 记忆），那篇是**开箱即用的桌面编排应用**（一屋子会员 + 邮箱 + 审批）；可对照"教程"与"应用"两种形态。
 
+- **同为 Datawhale 系的中文 Agent 教程，深浅不同**：[Hello-Agents：从零开始构建智能体的中文开源教程](Hello-Agents-从零开始构建智能体的中文开源教程.md)——本篇聚焦"**从零手写一个 Agent**"（循环 / 工具 / 权限 / 记忆），那篇是**覆盖全生命周期的系统教程**（范式 → 框架 → 协议 → Agentic-RL → 案例 → 毕设），自带框架 `HelloAgents` 与 14 篇社区精选。可对照"单点深耕"与"体系化"。
+
+- **同属中文 Agent 学习材料，形态不同**：[ai-agent-book：《深入理解 AI Agent》全书正文与配套实验的开源主仓库](ai-agent-book-深入理解AI-Agent开源书稿.md)——本篇是"讲原理、带你手写"的可运行教程，那本是"正文 + PDF + 按章代码"的正式书稿；可对照"教程"与"教材"两种形态。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/aa1143/NamiAgent

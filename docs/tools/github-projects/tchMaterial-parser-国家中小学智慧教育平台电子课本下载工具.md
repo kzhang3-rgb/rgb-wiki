@@ -69,6 +69,8 @@ README 列出的能力集中在"下载之后还能不能正常用"：
 - **同为"面向特定平台的下载/采集工具"**：[videodl：纯 Python 的轻量级多平台视频下载器](videodl-纯Python的轻量级多平台视频下载器.md)、[galaxy-downloader：多平台媒体下载器](galaxy-downloader-多平台媒体下载器.md)——那些走多平台适配器架构，本篇是单站专用、但把"下完能用"做深。
 - **"给 AI 助手的元文件"体量陷阱样本**：[cherry-studio](cherry-studio-多模型Agent与知识库的桌面工作台.md)（根目录 `AGENTS.md` 仅 9 B）；本篇是 2,390 B 有内容、但 `CLAUDE.md` 仅 11 B，可对照。
 
+- **同为"面向中小学 / 低年级的教育类工具"**：[pinyin-annotator](pinyin-annotator-给中文文章批量加拼音的离线网页工具.md)：那是注音读物生成，本篇是官方平台电子课本下载工具，可对照同类工具的定位与合规注意点。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/happycola233/tchMaterial-parser

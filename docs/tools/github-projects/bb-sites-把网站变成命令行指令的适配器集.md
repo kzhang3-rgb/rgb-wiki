@@ -144,6 +144,8 @@ README 还明说：小红书适配器现在混用 Pinia store 状态、页面内
 - **上游 CLI 宿主（已单独收录）**：[bb-browser：把真实浏览器登录态给 Agent 当 API 的 CLI 与 MCP](bb-browser-把真实浏览器登录态给Agent当API的CLI与MCP.md)——本篇是"命令怎么实现"，那是"命令怎么跑在你的浏览器上"，两篇合看才是一条完整链条。
 - **都强调"把真实浏览器能力交给 Agent"，入口不同**：[moli：为 AI Agent 打造的 Rust 无头浏览器](moli-为AI-Agent打造的Rust无头浏览器.md)——本篇是**跑在已登录浏览器会话里的适配器集**（把网站变成命令、不碰 Cookie 提取与反爬）；moli 是**自带的独立无头内核**（Rust 自建、按需布局），可对照"**复用既有浏览器**"与"**自带内核**"。
 
+- **同为"把能力交给 Agent"，封装对象不同**：[CLI-Anything：让所有软件都能被 Agent 驱动的 CLI 生成器](CLI-Anything-让所有软件都能被Agent驱动的CLI生成器.md)——那是**把有源码的软件自动生成 CLI**（7 阶段流水线 + 多宿主插件）；本篇是**把网站变成命令行指令的适配器集**。可对照"**软件 → CLI**"与"**网站 → CLI**"两条封装路线。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/epiral/bb-sites

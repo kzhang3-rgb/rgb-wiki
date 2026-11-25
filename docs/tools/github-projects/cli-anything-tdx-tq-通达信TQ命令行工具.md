@@ -108,6 +108,8 @@ $all | uv run tdx-tq market get -s - -p 1d -c 60 --allow-partial -o all_a_daily.
 - **A 股取数的另一条路线对照**：[a-stock-data](a-stock-data-A股全栈数据工具包.md)——那个走公开 HTTP 数据源（mootdx / 腾讯财经 / akshare / 东财等），需要自己处理限流、防盗链与封 IP；本篇走**本机客户端 SDK**，不用管这些，代价是必须装客户端、只能 Windows、且依赖专有接口。
 - 使用 akshare 的 A 股分析项目：[KHunter](KHunter-A股量化选股系统.md)、[easy_investment_Agent_crewai](easy_investment_Agent_crewai-A股多Agent分析平台.md)——可对照"公开数据源"与"本机客户端 SDK"两类方案在选股/分析场景下的取舍。
 
+- **名字都含 "cli-anything" 但完全不同**：[CLI-Anything：让所有软件都能被 Agent 驱动的 CLI 生成器](CLI-Anything-让所有软件都能被Agent驱动的CLI生成器.md)——那篇是 **HKUDS** 的通用生成器（为任意**有源码的软件**自动生成 Agent 原生 CLI，Apache-2.0）；本篇是**通达信 TQ SDK 的命令行封装**（单软件、仅 Windows、依赖专有客户端）。两者目标、许可与适用范围都不相交，切勿混淆。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/blee0909/cli-anything-tdx-tq

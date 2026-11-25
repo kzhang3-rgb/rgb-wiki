@@ -50,6 +50,8 @@
 - **同主题的中文长文（同一组织 `Acmesec`、同一维护者 `0Chencc`）**：[PromptJailbreakManual：Prompt 越狱手册](PromptJailbreakManual-Prompt越狱手册.md)（体系化的 Prompt 攻防手册）与 [theAIMythbook：AI 迷思录](theAIMythbook-AI迷思录.md)（范围更宽，含 AI 应用与 AI 安全）。三者差别在**组织形态**：本篇是"一模型一文件、随版本跟进"的**集合**，那两本是"单文件长文"的**手册 / 书**；同属本站"仅记元数据与结构"的敏感类别。
 - 索引位置：[GitHub 项目收藏](README.md)。
 
+- **同为越狱主题，体裁不同（敏感类别，仅记结构）**：[Awesome-Jailbreak-on-LLMs：大模型越狱论文与评测集合](Awesome-Jailbreak-on-LLMs-大模型越狱论文与评测集合.md)——本篇是**提示词集合**，那篇是**论文 / 评测 / 数据集集合**（`yueliu1999`，MIT）；两者都属本站"只记元数据与结构、不转载正文"的敏感类别，可对照"提示词库"与"论文集"两种收录形态。
+
 ## 参考来源
 
 - 项目仓库：https://github.com/togg53192-cmd/jailbreaks

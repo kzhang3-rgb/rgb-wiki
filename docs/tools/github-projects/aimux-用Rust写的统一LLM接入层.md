@@ -133,6 +133,7 @@ const result = await model.generate('Explain Rust ownership in one sentence.')
 - **都因为"模型放哪、怎么调"而存在，方向相反**：[colibri：把巨型 MoE 模型分层放进 GPU／内存／NVMe 的 C 语言推理引擎](colibri-在普通硬件上跑分层MoE推理的C引擎.md)——colibri 解决"**在本地把大模型跑起来**"，aimux 解决"**把云上各家模型统一起来调**"；两者都与"模型访问"有关，但一个在推理侧、一个在接入侧。
 - **都涉及"把多家服务接起来"，产物不同**：[awesome-deepseek-integration：DeepSeek 官方的"实用集成"清单](awesome-deepseek-integration-DeepSeek官方实用集成清单.md) 是**官方文档索引**（列"哪些软件能接 DeepSeek"），本篇是**可安装的代码库**（自己就是接入层）。
 - **都在"多 provider"这件事上用力，层不同**：[paseo：编排多个编码 Agent 的桌面与移动开发环境](paseo-编排多个编码Agent的桌面与移动开发环境.md)——paseo 在**Agent 编排层**做多 provider（原生 Claude Code / Codex / OpenCode 等 + ACP 目录），aimux 在**服务接入层**做多 provider（统一各家 HTTP API）。可对照"**编排层的多 provider**"与"**接入层的多 provider**"。
+- **都在"接模型"上用力，面向不同**：[deepcode-cli：为 DeepSeek 优化的终端 AI 编码助手](deepcode-cli-为DeepSeek优化的终端AI编码助手.md)——aimux 是**面向开发者的统一接入层**（一个接口调多家模型），deepcode-cli 是**面向终端用户的编码 Agent**（专为 DeepSeek 优化，可指定 BASE_URL）；可对照"**接入层**"与"**直接用它的 Agent**"。
 
 ## 参考来源
 

@@ -84,6 +84,7 @@ pnpm dsh web
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **同属"Agent 框架 / harness"，形态不同**：[dontbemichael：用现有订阅跑一屋子 Agent 的本地多 Agent 框架](dontbemichael-用现有订阅跑一屋子Agent的本地多Agent框架.md)——本篇是**可编程的 Agent 框架**，那篇是**开箱即用的桌面编排应用**（一屋子会员 + 邮箱 + 审批）；可对照"框架"与"应用"两种形态。
 - **生态里"按标准插件协议挂载"的一例**：[dsh-pixluna：把 PixLuna 图片能力移植成 DSH 插件的图像工具](dsh-pixluna-把PixLuna图片能力移植成DSH插件的图像工具.md)——它走 **Cordis 标准插件形态**（`inject = ['tools']` + `cordis.patch.yml`）把原 Koishi 插件的能力改成模型可调用的工具；可对照"按插件协议挂载"与"直接改宿主文件"（如 dsh-purge）两条扩展路线。
+- **同为"围绕 DeepSeek 的编码工具"，形态不同**：[deepcode-cli：为 DeepSeek 优化的终端 AI 编码助手](deepcode-cli-为DeepSeek优化的终端AI编码助手.md)——本篇是 **DeepSeek 官方开源的插件化 Agent 框架**，deepcode-cli 是**第三方为 DeepSeek 优化的终端编码 Agent**（不含插件框架，自带 Skills 扫描与 VSCode 插件）；可对照"**框架**"与"**成品 Agent**"，也可对照"**官方**"与"**社区 / 商业同源**"。
 
 ## 参考来源
 

@@ -84,6 +84,8 @@ Windows 写作 `"command": "C:\\Users\\<you>\\.local\\bin\\bridge-mcp-ghidra.exe
 
 - **同为"把某类宿主接成 MCP 服务器"，领域不同**：[ha-mcp：让 AI 助手配置与自动化 Home Assistant 的 MCP 服务器](ha-mcp-让AI助手配置与自动化HomeAssistant的MCP服务器.md)——本篇把**逆向工具 Ghidra** 接给 AI，那篇把**智能家居平台 Home Assistant** 接给 AI（89 个 `ha_*` 工具、带只读模式与三档接入）。可对照同一 MCP 交付形态在不同域里的工具设计。
 
+- **收录逆向工具与学习资源的清单**：[awesome-reverse-engineering：逆向工程工具与学习资源清单](awesome-reverse-engineering-逆向工程工具与学习资源清单.md)——那篇把面向二进制 / 固件 / 协议的 RE 工具聚成一份清单（CC0）；本篇是把其中的 Ghidra 接给 AI 的 MCP 服务器。可对照"清单型入口"与"单工具深接"。
+
 ## 参考来源
 
 - 项目仓库与 README（默认分支 `dev`）：https://github.com/bethington/ghidra-mcp

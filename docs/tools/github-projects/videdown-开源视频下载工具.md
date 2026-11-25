@@ -100,6 +100,8 @@ videdown 的定位是"现代化的开源视频下载工具"，但拆开看，**�
 
 - **同为"下载工具"，内核来源不同**：[FluxDown：Rust 驱动的多协议下载管理器](FluxDown-Rust写的多协议下载管理器.md)——那是自研 Rust 引擎（自己实现协议与加速），本篇是桌面端套壳 yt-dlp（MIT）；可对照"自研引擎"与"套壳成熟工具"两条路线。
 
+- **同为"视频处理"相关工具**：[SubFlow](SubFlow-语幕本地AI字幕翻译与配音工具.md)：那是带 GUI/Docker 的字幕翻译与配音本地工具，本篇是下载器，可对照"下载"与"字幕 / 配音处理"环节。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/cshuangyy/videdown

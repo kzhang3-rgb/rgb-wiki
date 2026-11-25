@@ -62,6 +62,8 @@ Ghidra 是美国国家安全局（NSA）研究理事会创建并维护的一套�
 - **把它当作外部引擎调用的上层**：[REA：用 Agent 把软件从行为逆向到原生二进制](rea-用Agent逆向软件行为与原生二进制.md)——那篇在需要深度原生分析时**外挂** Hopper / Ghidra / IDA / Kuna，Ghidra 是可选 provider 之一；本篇是引擎本身。可对照"**把引擎当工具的编排层**"与"**引擎本体**"。
 - 索引位置：[GitHub 项目收藏](README.md)。
 
+- **收录本项目在内的 RE 工具清单**：[awesome-reverse-engineering：逆向工程工具与学习资源清单](awesome-reverse-engineering-逆向工程工具与学习资源清单.md)——那篇按"二进制 / 应用 / 固件 / 格式 / 协议"组织 RE 工具与学习资料（CC0，只覆盖清单）；本篇是其中的静态分析引擎之一。可对照"清单型索引入口"与"引擎本体"。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/NationalSecurityAgency/ghidra/blob/master/README.md

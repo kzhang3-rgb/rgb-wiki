@@ -114,6 +114,8 @@ README 的"自定义主题"说明：以程序目录 `themes` 文件夹中的主�
 - **同为"Tauri 桌面 Markdown 编辑器"，但许可证取向与技术内核都相反**：[MarkDew：以 Typora 为参照物的桌面 Markdown 编辑器](MarkDew-Typora风格的桌面Markdown编辑器.md)——MarkDew 是**开源（AGPL-3.0-or-later + 商业双轨）**、**源码在仓库**、用 **CodeMirror 6**、跨平台（Win/macOS/Linux）；本篇是**专有 EULA**、**仓库无完整源码**、用 **Tiptap**、**仅见 Windows**。**两篇合看正好覆盖"编辑器类项目"的"开源可改 vs 专有只发成品"两个极端。**
 - **同在 Markdown 生态，但方向相反（工具链的一头一尾）**：[markitdown：文件转 Markdown 工具](markitdown-文件转Markdown工具.md)——那篇解决"**把各种文件转成 Markdown**"（输入端）；本篇解决"**在本地编辑 Markdown**"（编辑端）。**一个负责进、一个负责编**，可对照记录 Markdown 工具链的不同环节。
 
+- **同为"轻量本地 Markdown 编辑器"**：[Markpad](Markpad-轻量跨平台Markdown查看与编辑器.md)：同主打轻量、本地，可对照两者在体积与技术栈上的取舍。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/qytwyw/wiwme

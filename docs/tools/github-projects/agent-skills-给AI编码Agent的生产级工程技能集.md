@@ -114,6 +114,11 @@
 ## 相关笔记
 
 - 索引位置：[GitHub 项目收藏](README.md)。
+- **同为"把能力做成 skill 装进 Agent 宿主"，但一为方法论、一为具体工具**：[ego-lite：给 AI Agent 用的、与用户并行的浏览器](ego-lite-给AI-Agent用的共享浏览器.md)——ego lite 把浏览器能力做成 **`ego-browser` skill**（`npx skills add citrolabs/ego-lite`）装进各 Agent 宿主；本篇是把"工程流程纪律"做成 skill（`npx skills add …`）。可对照"**skill 如何注入 Agent**"这一层在不同用途下的做法。
+
+- **同为"AI 资源 / 技能"的聚合与导航，形态不同**：[Awesome-AI-Pedia：把 AI 工具与 Agent 经验收进一座 VitePress 知识库](Awesome-AI-Pedia-AI资源百科导航库.md)——那篇是自写的 316 篇中文正文、按 AI 主题分类的**导航知识库**（MIT），本篇是写给编码 Agent 的**工程流程技能包**；可对照"知识库式导航"与"技能包式交付"。
+
+- **同为"面向编码 Agent 的技能集"**：[computer-repair-skill](computer-repair-skill-让Agent当电脑维修助手的技能包.md)：那是聚焦垂直领域的维修技能包，本篇是通用工程技能集，可对照两者在技能划分与安全边界上的做法。
 
 ## 参考来源
 

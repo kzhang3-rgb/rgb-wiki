@@ -71,6 +71,8 @@
 ## 相关笔记
 
 - 索引位置：[GitHub 项目收藏](README.md)。
+- [zigbee2mqtt](zigbee2mqtt-把Zigbee设备桥接到MQTT的开源网关.md)：那是**把 Zigbee 设备桥进 Home Assistant（及其它平台）的底层网关**（走 MQTT）；本篇是**给 HA 接 MCP、让 AI 用自然语言改 HA 配置**的服务器——一个在"设备接入层"、一个在"AI 操作层"，两者常出现在同一套 HA 自建方案里前后串联。
+- [MugglesWand：给麻瓜的 ESP32-S3 手势识别魔杖](MugglesWand-给麻瓜的ESP32-S3手势识别魔杖.md)：那是一根 **DIY 魔杖**（ESP32-S3 + IMU + 端侧手势模型），**可接 Home Assistant（MQTT 自动发现）**——属"自造设备进入 HA"的一例；本篇是"给 HA 接 MCP 让 AI 改配置"。可对照"**自造硬件也变成一个 HA 设备**"与"**AI 操作 HA**"两条路径。
 
 ## 参考来源
 

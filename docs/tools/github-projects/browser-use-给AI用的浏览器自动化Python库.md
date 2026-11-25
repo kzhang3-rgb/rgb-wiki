@@ -82,6 +82,9 @@
 - **本篇 `mode='ultrafast'` 的前身就是这个实验仓库**：[Jev Ultrafast：让浏览器 Agent"选择"而非"生成"的索引化动作空间](jev-ultrafast-让浏览器Agent选择而非生成的索引化动作空间.md)——那是 Browser Use × TypeSafe 的**原始实现**（索引化元素表 + 一次往返同时给"操作 + 目标"，仅 `TYPE_TEXT` 才调小 LLM），后被吸收为本篇的 `ultrafast` 模式。**要"用"看本篇；要读"它从哪来、怎么设计的"看那篇。**
 
 - **同属"给 AI Agent 的浏览器自动化"，形态不同**：[agent-browser：Vercel 出的、给 AI Agent 用的原生 Rust 浏览器自动化 CLI](agent-browser-给AI-Agent用的浏览器自动化CLI.md)——那是 **Rust 写的 CLI + daemon**（`snapshot` 给元素引用、可接管真实 Chrome、也能以 `mcp` 子命令再包一层），本篇是 **Python 库 + REPL 写代码驱动**。可对照"**CLI 工具化**"与"**库 / 代码化**"两条路。
+- **路线正好相反：不做"桥"，把浏览器本体做成用户与 Agent 共享**：[ego-lite：给 AI Agent 用的、与用户并行的浏览器](ego-lite-给AI-Agent用的共享浏览器.md)——本篇是**驱动浏览器完成任务的库**（被驱动）；ego lite 自称"**从设计之初就为两者共用而生的一个浏览器**"（把能力包成 JS 函数、每个 Agent 一个隔离 Space），且官方把 browser-use 与 agent-browser 直接列为"**a bridge to the browser, not a browser of their own**"。可对照"**桥 / 被驱动**"与"**共享宿主**"。
+
+- **同为"给 AI 的浏览器 / 计算机操作能力"**：[cua](cua-面向计算机操作Agent的驱动与沙箱.md)：本篇是给 AI 用的浏览器自动化 Python 库，那篇是面向计算机操作 Agent 的驱动与沙箱，可对照"浏览器内"与"整机操作"两种自动化边界。
 
 ## 参考来源
 
