@@ -86,6 +86,7 @@ pnpm dsh web
 - **生态里"按标准插件协议挂载"的一例**：[dsh-pixluna：把 PixLuna 图片能力移植成 DSH 插件的图像工具](dsh-pixluna-把PixLuna图片能力移植成DSH插件的图像工具.md)——它走 **Cordis 标准插件形态**（`inject = ['tools']` + `cordis.patch.yml`）把原 Koishi 插件的能力改成模型可调用的工具；可对照"按插件协议挂载"与"直接改宿主文件"（如 dsh-purge）两条扩展路线。
 - **同为"围绕 DeepSeek 的编码工具"，形态不同**：[deepcode-cli：为 DeepSeek 优化的终端 AI 编码助手](deepcode-cli-为DeepSeek优化的终端AI编码助手.md)——本篇是 **DeepSeek 官方开源的插件化 Agent 框架**，deepcode-cli 是**第三方为 DeepSeek 优化的终端编码 Agent**（不含插件框架，自带 Skills 扫描与 VSCode 插件）；可对照"**框架**"与"**成品 Agent**"，也可对照"**官方**"与"**社区 / 商业同源**"。
 - **在它之上"换皮"的一枚插件**：[dsh-client-ui-skin-claude：给 DSH Web 界面换上 Claude 风格皮肤](dsh-client-ui-skin-claude-给DSH-Web界面换上Claude风格皮肤.md)——它**不改宿主源码**，走 `dsh.bundle` + `cordis.patch.yml` 只往 web 插件花名册 insert 一行，通过**重映射设计 token** 把界面换成 Claude / Anthropic 风格（暖黑 + 陶橙、Anthropic 字体）。可对照"给宿主**加能力**"（dsh-pixluna）与"给宿主**改外观**"两类扩展。
+- **官方在自己框架上做的"整装 bundle"一例**：[dsh-superagent：给一个 GitHub 仓库当"主动型编码 Agent"的 DSH 包](dsh-superagent-prototype-给一个GitHub仓库当主动型编码Agent的DSH包.md)——那是**同为 `deepseek-ai` 官方、同样走 `cordis.patch.yml` 挂载**，但它是**一整套自托管 Agent 系统**：**独立 profile + 后台服务 + Web 面板 + Sources / Policy / Ticket / Executor 领域模型 + 专用 Agent 预设**，用 `dsh plugin --profile superagent add` 装入。可对照本篇的"**按插件协议加一枚小能力**"与它的"**一整套系统级 bundle**"两种扩展规模（也可见宿主 developer preview 对这类重 bundle 的适配压力）。
 
 ## 参考来源
 

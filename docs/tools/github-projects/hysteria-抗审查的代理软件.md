@@ -66,6 +66,7 @@
 - [B-box：基于 sing-box 换 Flutter 新界面的安卓客户端](B-box-基于sing-box换Flutter新界面的安卓客户端.md)。
 - [bowel：macOS 上原生 Go 渲染的 mihomo 客户端](bowel-macOS上原生Go渲染的mihomo客户端.md)。
 - **同一组织（HyNetworks）下的"审查侧"项目**：[OpenGFW：可在自家网络里自建的 DPI 流量审查防火墙](OpenGFW-可自建的DPI流量审查防火墙.md)——那是**做（DPI）检测与过滤**的一端（MPL-2.0、Go、基于 nftables / NFQueue，能识别 Shadowsocks / VMess / Trojan 等加密流量），本篇是**抗审查的一端**；其 README 也称作者将转去投入"**Hysteria 等抗审查项目**"。**两篇合看，等于同一套流量识别博弈的两端。**
+- **同组织的"内核侧加速模块"**：[tcp-brutal：把 Hysteria 的 Brutal 拥塞控制移植成 TCP 内核模块](tcp-brutal-Hysteria的TCP拥塞控制内核模块.md)——那是**把本篇自有的 Brutal 拥塞控制算法做成 Linux 内核模块、作用于普通 TCP** 的一端（不探测带宽、按设定速率硬顶；v2 起任何程序 / 任何基于 TCP 的协议都能走）；本篇是**协议与服务端**。**Brutal 就是本篇自有的拥塞控制算法**，可对照"**自研协议内实现**"与"**下沉到内核通用能力**"两种做加速的路径。
 
 ## 参考来源
 
