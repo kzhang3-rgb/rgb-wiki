@@ -134,6 +134,7 @@ docker compose run --rm horizon [OPTIONS]         # Docker
 - **都叫"个人 AI"，但一个是助手本体、一个是单一用途流水线**：[talorys：部署在自己 Cloudflare 账号里的个人 AI 助手](talorys-部署在自己Cloudflare账号里的个人AI助手.md)——talorys 把聊天 / 记忆 / 任务 / 笔记 / 提醒整套装进一个应用，Horizon 只把"**新闻简报**"这一件事做到闭环。
 
 - **同为"把订阅源收成可读产物"**：[papr](papr-原生RSS阅读器与给Agent用的CLI.md)：本篇按 profile 把自选源筛成每日双语简报，那篇是原生 RSS 阅读器并带 CLI，可对照"加工成简报"与"订阅 + 取阅"两种形态。
+- **同属"把 RSS / 订阅收成可读产物"但形态不同**：[brochure：用 Ratatui 写的终端 RSS 阅读器](brochure-用Ratatui写的终端RSS阅读器.md)——那是**终端里的本地 RSS/Atom 阅读器**（Ratatui TUI、数据存本机 JSON、可选 FreshRSS 同步）；本篇是**多源流水线**把自选源经 profile 规则筛成每日双语简报并分发。可对照"**订阅 + 取阅**"与"**加工成简报**"两种形态。
 
 ## 参考来源
 

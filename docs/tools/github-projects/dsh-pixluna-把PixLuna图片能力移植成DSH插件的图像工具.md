@@ -65,6 +65,7 @@
 - **它就是给 DSH 写的插件，宿主见本篇**：[DeepSeek Harness：DeepSeek 开源的 Agent 框架](deepseek-harness-DeepSeek开源Agent框架.md)——那是**官方自己做的、插件化扩展的 Agent 框架**（底层框架 Cordis）；本篇是**跑在它之上的一枚小插件**（`inject = ['tools']`）。看本篇要理解 DSH 的 profile / bundle / patch 语义，先看宿主那篇。
 - **同属"DSH 生态的插件"，形态相反**：[dsh-plugins-store：DSH 插件市场](dsh-plugins-store-DSH插件市场.md)——那是**"有哪些插件"的目录**（收集、分类、隔离验证、定时同步），本篇是这样目录里可能被收录的**某个具体插件**（内容获取类）。一个回答"有什么"，一个回答"这一枚怎么做 / 能做什么"。
 - **同属"DSH 插件"，激进程度不同**：[dsh-purge：给 DeepSeek Harness 打补丁的破甲与红队插件](dsh-purge-给DeepSeek-Harness打补丁的破甲与红队插件.md)——那篇**直接备份并替换 `@deepseek-ai/*` 包内文件**、按会话注入提示词；本篇走 **Cordis 标准插件形态**（`dsh.bundle` + `cordis.patch.yml`）挂在宿主外侧。可对照"**改宿主文件**"与"**按插件协议挂载**"两条路线的差异与风险。
+- **同属"DSH 生态的标准 Cordis 插件"，改造对象不同**：[dsh-client-ui-skin-claude：给 DSH Web 界面换上 Claude 风格皮肤](dsh-client-ui-skin-claude-给DSH-Web界面换上Claude风格皮肤.md)——它同样走 `dsh.bundle` + `cordis.patch.yml` 挂在宿主外侧，但加的是**外观（皮肤 / 字体）**而非**能力**。可对照"**加能力**"（`inject = ['tools']`）与"**改外观**"（重映射设计 token）两类 dsh 插件。
 
 ## 参考来源
 

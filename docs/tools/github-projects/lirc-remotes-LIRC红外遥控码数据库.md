@@ -60,6 +60,7 @@
 - [Midea-AC-IR-Protocol-Decode](Midea-AC-IR-Protocol-Decode-美的空调红外协议逆向文档.md)：那是**对单一机型协议的手工逆向文档**；本篇是**收集来的码值表**，可对照"深度协议细节"与"广度码值覆盖"。
 - [zigbee2mqtt](zigbee2mqtt-把Zigbee设备桥接到MQTT的开源网关.md)：那是**把 Zigbee 设备桥进 MQTT / Home Assistant 的网关**；本篇提供的是**红外**侧的码值，可对照把家电接进自建控制的两种介质（Zigbee 协议 vs 红外码）。
 - [MugglesWand：给麻瓜的 ESP32-S3 手势识别魔杖](MugglesWand-给麻瓜的ESP32-S3手势识别魔杖.md)：那是**自造的 ESP32-S3 硬件接 Home Assistant**；本篇的码值可支撑"用 ESP 发红外控家电"这类 DIY，可对照"DIY 硬件"与"码值数据"两类资源。
+- **同为"控制电视 / 家电"，介质不同**：[OpenTV-Remote：安卓与 iPhone 上的开源智能电视遥控器](OpenTV-Remote-安卓与iPhone上的开源智能电视遥控器.md)——那是用手机经家里 Wi-Fi（Android TV Remote v2 / Tizen / LG SSAP / 蓝牙 HID）控智能电视的开源 App；本篇是"发什么"的**红外码值数据库**（供 ESP 等红外发射端使用）。可对照"Wi-Fi / 蓝牙本地协议"与"红外码值"两种控制介质。
 
 ## 参考来源
 

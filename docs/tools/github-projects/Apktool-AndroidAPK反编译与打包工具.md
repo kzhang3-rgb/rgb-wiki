@@ -64,6 +64,7 @@ README 明确声明：Apktool **不**用于盗版及其他非法用途，其正�
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **"改包"能力的上下游**：[MapAdKiller](MapAdKiller-高德百度腾讯地图去广告LSPosed模块.md)——其免 root 内置版本质是重签名宿主 APK，与 Apktool 的反编译 / 重打包能力互为上下游。
 - **同为"把平台分发的应用包还原成可分析形态"，平台相对**：[fairplay-decrypt：离线解密 App Store IPA 的 FairPlay 工具](fairplay-decrypt-离线解密App-Store-IPA的FairPlay工具.md)——那是 **iOS** 侧把 App Store IPA **离线解密**（移除 FairPlay 加密）成可分析 Mach-O；本篇是 **Android** 侧 APK 反编译 / 重打包。两者都是"拿到平台应用包后把它变成可读 / 可改的形态"，可对照 iOS 与 Android 在"加密—打包—签名"上的差异（⚠️ 前者涉及 DRM 规避，使用时须先确认授权与合法性边界）。
+- **同为"改闭源应用包"的桌面侧对照**：[antigravity2-cn：给 Antigravity 2.0 做零依赖中文汉化的注入包](antigravity2-cn-给Antigravity-2.0做零依赖中文汉化的注入包.md)——那是 **桌面 Electron** 侧把 `app.asar` 解包 / 重包并注入汉化运行时（改的是官方闭源客户端安装包，主张可一键还原）；本篇是 **Android** 侧把 APK 反编译 / 重打包（smali + 资源）。两者都"先备份、改完能还原"，可对照移动端与桌面端在"打包—签名—改动"上的差异。
 
 ## 参考来源
 

@@ -59,6 +59,8 @@
 - [RetroArch](RetroArch-跨平台模拟器前端.md)：同为 **GPL-3.0 项目**——可对照 GPLv3 强 copyleft 在"可执行大项目"与"自托管服务"上的应用差异。
 - [llm_wiki](llm_wiki-会自己长大的个人知识库桌面应用.md)：同为"**个人知识库**"取向，可对照"桌面本地应用"与"自托管服务"在数据归属与部署上的取舍。
 
+- **同属“笔记 / 知识库”生态，但形态不同**：[fileclass](fileclass-给Obsidian笔记加类型化属性的插件.md)——那是给 Obsidian frontmatter 加类型化 schema 与引导输入校验的插件；本篇是开源自托管的笔记与知识库服务。可对照“寄生在 Obsidian 上的属性插件”与“独立自托管知识库”两种做法。
+
 ## 参考来源
 
 - GitHub 仓库：<https://github.com/cropflre/nowen-note>

@@ -61,6 +61,8 @@
 - **"上手前的还原步骤"与"该用哪个技能"**：[reverse-skill：逆向与渗透技能路由包](reverse-skill-逆向与渗透技能路由包.md)——那是**技能路由层**（答"该用哪个工具"、并在动手前设范围闸门）；本篇属**前置还原步骤**（先解密才谈得上分析）。两者使用前都需确认授权与合法性边界。
 - **同为"iOS 侧改动系统行为"的开源工具**：[GestaltX：给 iOS 改 MobileGestalt 设备配置的编辑器](GestaltX-给iOS改MobileGestalt设备配置的编辑器.md)——本篇处理 **IPA 的加密与签名**（还原成可分析 Mach-O），GestaltX 改 **设备配置缓存（MobileGestalt）** 以绕地区 / 功能门控。两者都触碰 iOS 的系统边界、都需在自有或获授权的设备 / 内容上使用，可对照其风险提示与免责写法。
 
+- **同属"iOS 侧把应用 / 内容变成可运行 / 可分析形态"**：[NX2Apple：把 Switch 游戏装进 iPhone 的一键构建应用](NX2Apple-把Switch游戏装进iPhone的一键构建应用.md)——那是把 Switch 游戏**装上 iPhone**（自备游戏文件与 `prod.keys`，属 iOS 侧载合规敏感类别）；本篇是把 App Store IPA **离线解密**。两者都触碰 Apple 的分发 / 加密边界（⚠️ 均需先确认授权与合法性）。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/EthanArbuckle/fairplay-decrypt

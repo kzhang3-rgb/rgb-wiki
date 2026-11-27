@@ -67,6 +67,8 @@ README 交代了两件事：
 
 - **同为"把成体系的考试 / 教材资料收进仓库"的内容型项目**：[xingcezhenti](xingcezhenti-2016到2026公务员行测真题库.md)：那是公务员行测真题库，本篇是教材 PDF 仓库，可对照两者的组织方式与版权处理差异。
 
+- **同属"把成体系的考试 / 教材资料收进仓库"的内容型项目**：[cet-practice：本地在线英语四六级考研真题练习](cet-practice-本地在线英语四六级考研真题练习.md)——那是四六级 / 考研真题的本地练习工具（无 `LICENSE`）；本篇是教材 PDF 仓库，可对照两者的组织方式与版权处理差异。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/TapXWorld/ChinaTextbook

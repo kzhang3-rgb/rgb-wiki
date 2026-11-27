@@ -59,6 +59,8 @@
 - [agent-browser](agent-browser-给AI-Agent用的浏览器自动化CLI.md)：同属"让 Agent 操作界面"的工具，可对照 CLI 形态与权限模型。
 - [substrate](substrate-面向Kubernetes的Agent零信任沙箱运行时.md)：同为"给 Agent 提供隔离运行环境"的项目——本篇覆盖**整个桌面与跨系统沙箱**（让 Agent 操作真实系统），那是**面向 Kubernetes、只支持 VM 级沙箱（gVisor / microVM）的零信任运行时**；可对照"操作真实系统"与"在集群上给大量不可信 Agent 划隔离边界"两种隔离思路。
 
+- **同属"给 Agent 提供隔离沙箱"**：[rakazo：开源的 Grok Bot 替代](rakazo-开源的Grok-Bot替代可自选模型与沙箱.md)——那里把**沙箱做成可选项**（Docker / e2b / novita / daytona 等），本篇是**面向计算机操作 Agent 的驱动与沙箱**。可对照"**平台内置多沙箱后端**"与"**专门的 Agent 驱动 / 沙箱层**"。
+
 ## 参考来源
 
 - GitHub 仓库：<https://github.com/trycua/cua>

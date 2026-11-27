@@ -74,6 +74,8 @@
 
 - **同为"把编码 Agent 收进一个控制平面"**：[t3code](t3code-把编码智能体收进一个控制平面.md)：本篇是带看板与 PR 流的编排工作台，那篇是把编码智能体收进一个控制平面，可对照"任务 → PR → 合并"回环的不同实现。
 
+- **同为"多 Agent 编排"，平台面不同**：[rakazo：开源的 Grok Bot 替代](rakazo-开源的Grok-Bot替代可自选模型与沙箱.md)——那是**多人群聊 + 子代理 + 自选沙箱**的 Agent 平台（Web / Electron / Expo）；本篇是**面向编码 Agent 编队的桌面与移动工作台**。可对照"**通用多人 Agent 平台**"与"**编码 Agent 编排**"。
+
 ## 参考来源
 
 - 仓库主页与 README（`main` 分支，211 行；核验日期 2026-11-16）：https://github.com/OrchestratorInc/agent-orchestrator

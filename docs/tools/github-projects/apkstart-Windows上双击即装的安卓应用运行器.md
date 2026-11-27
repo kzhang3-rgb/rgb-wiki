@@ -122,6 +122,8 @@ README 特别提醒：**别只开"虚拟机平台（VirtualMachinePlatform）"**
 - **同属"把某平台的完整体验搬到另一平台、且运行时体积不小"**：[DroidDeck：把 SteamOS 体验搬到安卓](DroidDeck-把SteamOS体验搬到安卓.md)——那要另装约 3 GB 的 Linux 运行时，且 README 明确"只能从本仓库 Releases 下载"；本篇同样要先备好 GB 级安卓运行时。两者的"**运行时从哪下、要多大、许可如何**"可对照。
 - **同为"在一台设备里跑另一套系统的运行时"，宿主平台相反**：[Henge：在 iPhone 和 iPad 上模拟 macOS](Henge-在iPhone和iPad上模拟macOS.md)、[LinuxRunner：在 iPhone 上跑 ARM64 Linux 用户态](LinuxRunner-在iPhone上跑ARM64-Linux用户态.md)——那两篇把**别的系统搬进 iPhone / iPad**（均涉及 iOS 侧载，本库按敏感类别只记结构），本篇把**安卓应用搬进 Windows**；可对照"宿主平台相反、运行时都得自备"的同类问题（运行时从哪来 / 体积 / 许可均需自行核算）。
 
+- **同为"把别平台的应用 / 游戏装到本设备上运行"，平台相对**：[NX2Apple：把 Switch 游戏装进 iPhone 的一键构建应用](NX2Apple-把Switch游戏装进iPhone的一键构建应用.md)——那是把 **Switch 游戏**装进 **iPhone**（iOS 侧载、需自备游戏文件）；本篇是把 **安卓应用**装到 **Windows**（双击即装）。可对照移动端与桌面端在"跨平台内容运行"上的路径与合规风险。
+
 ## 参考来源
 
 - 仓库主页与 README 全文（366 行，核验日期 2026-11-24）：https://github.com/RoutineMiku/apkstart

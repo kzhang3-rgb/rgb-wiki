@@ -66,6 +66,7 @@
 - [opencode](opencode-开源终端编码Agent.md)：**atuin 明确把 opencode 列为可捕获的 harness 之一**（与 Claude Code / Codex 并列）；opencode 是**终端里的编码 Agent**，atuin 是**给这些 Agent 记录与迁移上下文的底层工具**——一个在「Agent 层」、一个在「历史 / 上下文层」。
 - [codex-mobile-bridge](codex-mobile-bridge-在手机上续接电脑的编码会话.md)：那份让你**从手机 / 平板继续电脑上的编码会话**（任务仍在原机执行）；atuin 的 **threads + `atuin resume`** 则让你**把会话上下文搬到另一台机器 / 另一个 harness**——两者都在解「编码会话的迁移与续接」，路径不同。
 - [ai-memory](ai-memory-跨厂商编码Agent的长期记忆服务器.md)：那份是**给编码 Agent 做长期记忆 / 交接的 MCP 服务器**（git + Markdown wiki）；atuin 用 **SQLite + 内置 MCP** 让 Agent 检索历史——可对照「记忆 / 历史如何喂给 Agent」的两种实现。
+- [areweosc7501yet](areweosc7501yet-追踪OSC-7501程序状态协议支持度的网站.md)：另一个围绕**终端与程序**的对照——areweosc7501yet 是追踪终端 / 程序对 **OSC 7501（Program Status Protocol）** 支持度的静态站点；atuin 是**记录并跨机同步终端历史**的工具。一个在「协议采纳度追踪」、一个在「历史记录与同步」。
 
 ## 参考来源
 

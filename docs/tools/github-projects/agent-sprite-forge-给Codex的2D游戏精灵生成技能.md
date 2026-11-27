@@ -84,6 +84,8 @@ macOS / Linux 用 `cp -R ./skills/* ~/.codex/skills/`。README 提醒**装完要
 - **都用 Node 脚本 / 代码产出视觉资产，产物不同**：[anatomy：做机器等距解剖插图的 Agent 技能](anatomy-做机器等距解剖插图的Agent技能.md)——本篇生成**2D 游戏精灵与地图**（Agent 决策 + Python 脚本做去背 / 切格 / 对齐）；anatomy 生成**等距机械解剖插图**（自带 `kit/` 绘图库 + 几何审计，产出 SVG / WebGL / 3D），可对照"**精灵 / 地图**"与"**机制插图**"两种视觉产物。
 - **同为"给编码助手装图像能力的技能"，方向相反**：[image-prompt-reverse：给 Codex 用的"图片反推提示词"技能](image-prompt-reverse-Codex图片反推提示词技能.md)——本篇是**从提示词生成 2D 精灵与地图**（产出图像资产）；那篇是**从参考图反推出提示词**（产出文本、不产图）。一"生成"一"反推"，可对照两者对"看不清的细节"的处理（本篇以管线兜底，那篇明确不编造）。
 
+- **同为"2D 游戏素材"产线，一条生成一条几何**：[parametric-topdown-pixel-architecture：把参数化 3D 建筑渲成 2D 俯视像素图的网页工具](parametric-topdown-pixel-architecture-把参数化3D建筑渲成2D俯视像素图的网页工具.md)——本篇走**生成式**（模型出精灵与地图、再脚本清理），那篇走**参数化几何 + 光栅化**（同参数逐字节相同、可导出 Godot `.tscn`）；可对照"生成后处理"与"确定性绘制"两种 2D 素材做法。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/0x0funky/agent-sprite-forge

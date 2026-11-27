@@ -66,6 +66,8 @@
 - **同为"在 iPhone 上跑另一套系统"**：[LinuxRunner：在 iPhone 上跑 ARM64 Linux 用户态](LinuxRunner-在iPhone上跑ARM64-Linux用户态.md)——本篇模拟 **macOS**、**JIT 必需**；那篇跑 **ARM64 Linux 用户态**、**JIT 可选**。两篇同属"iOS 侧载 / JIT"类别，可对照"模拟 vs 兼容层""JIT 必需 vs 可选"的差异。
 - **同为"在受限平台上虚拟化另一套系统"**：[VirtualIntelMacOnAppleSilicon：在 Apple 芯片上跑 Intel 版 macOS](VirtualIntelMacOnAppleSilicon-在Apple芯片上跑Intel版macOS.md)——那是**在 Apple 芯片 Mac 上虚拟化**，本篇是**在 iPhone 上模拟**；可对照两者对图形加速与账号安全边界的处理。
 
+- **同属"iOS 侧载 / 在 iOS 上跑非本平台内容"**：[NX2Apple：把 Switch 游戏装进 iPhone 的一键构建应用](NX2Apple-把Switch游戏装进iPhone的一键构建应用.md)——那是把 **Switch 游戏**装进 iPhone（需自备游戏文件、属**侧载合规敏感类别**）；本篇是**在 iPhone / iPad 上模拟 macOS**（JIT 必需）。可对照两端"把别的平台内容跑上 iOS"的侧载与 JIT 依赖。
+
 ## 参考来源
 
 - 仓库主页与 `README.md`（`main` 分支，核验日期 2026-11-24）：https://github.com/Leviidev/Henge

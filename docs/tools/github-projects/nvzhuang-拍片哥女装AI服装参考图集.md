@@ -75,6 +75,8 @@
 - **都用 AI 生成图像素材，角色不同**：[qwen-image-local：在 8 GB 显卡上本地跑 Qwen-Image 的桌面工具](qwen-image-local-在8GB显卡上本地跑Qwen-Image的桌面工具.md)——本篇是**用 AI 做的女装参考图集（内容产物）**，换装可选接本地 ComfyUI；qwen-image-local 是**生产这类图像的本地工具**（8 / 12 GB 显卡上跑 Qwen-Image-2.1 文生图与编辑），可对照"**产物**"与"**工具**"。
 - **同属"用 AI 做人物图像 / 姿势参考"，取向不同**：[qwen21-nsfw-pose-skill：Qwen-Image 2.1 的本地姿势出图配方技能](qwen21-nsfw-pose-skill-本地NSFW姿势出图配方技能.md)——那篇是 **ComfyUI 本地出图的姿势配方技能**（136 个姿势库 + 大胆度阶梯 L0–L3，**NSFW 取向**，本仓库同样只记元数据与结构）；本篇是**女装 AI 服装参考图集 + 虚拟试穿**。可对照"**姿势控制**"与"**服装参考图库**"两种人物图像组织方式。
 
+- **同名异主，别与前文引用的那个混了**：[ai-pose-gallery-zh：中文 AI 姿势参考图库](ai-pose-gallery-zh-中文AI姿势参考图库.md)——本篇引用的是 `paipiange/ai-pose-gallery-zh`；新收录的 `anhao/ai-pose-gallery-zh`（约 9,372 Star）是**不同 owner 的同名仓库**（ギア 三库中文本地化镜像 + 合成工作台 + 多 AI 协议直连 + ComfyUI 节点）。两库同以上游 ギア 素材为源，一个是"服装图集 + 换装后端"（本篇），一个是"三库镜像 + 生图工作台"，勿混为一谈。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/paipiange/nvzhuang

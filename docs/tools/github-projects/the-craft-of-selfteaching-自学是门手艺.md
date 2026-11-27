@@ -90,6 +90,8 @@ README 还给出全书"自教的伪代码"作引子：`def teach_yourself(anythi
 - **同属"人生 / 成长指南"类内容库**：[up：人生进阶指南](up-人生进阶指南.md) 与 [HowToLiveBetter：高性价比人生指南](HowToLiveBetter-高性价比人生指南.md)——本篇讲"**学**"（自学方法论）；这两篇偏"**过**"（人生策略）。三篇可合看"**如何学习、如何进阶**"这条主题。
 - **同属"以免费教材形式存在的知识库"**：[Foundations-of-LLMs：大模型基础教材](Foundations-of-LLMs-大模型基础教材.md)——可对照"**免费教材型仓库**"在**内容组织与再利用许可**上的不同处理。
 
+- **"怎么自学"的对岸是"学什么、按什么顺序学"**：[computer-science：开源自学的计算机科学完整课程路线](computer-science-开源自学的计算机科学完整课程路线.md)——本篇讲**自学的方法论**（李笑来的中文书稿），那篇给**计算机科学的完整课程路标**（OSSU，Intro → Core → Advanced → Final Project）；一"方法"一"路径"，可合看作一套自学方案。
+
 ## 参考来源
 
 - 仓库主页与 README 全文（`master` 分支，约 5.9 KB，核验日期 2026-11-24）：https://github.com/xiaolai/the-craft-of-selfteaching

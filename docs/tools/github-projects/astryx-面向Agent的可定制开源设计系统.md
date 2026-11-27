@@ -88,6 +88,9 @@
 
 - 索引位置：[GitHub 项目收藏](README.md)。
 
+- **同为“面向 Agent 的设计类工具”，但落点不同**：[doop](doop-Paper-design的开源替代与AI协作设计画布.md)——那是 Paper.design 的开源替代、人与 AI Agent 实时同台编辑的多人设计画布（内置 MCP、AGPL-3.0）；本篇是 Meta 开源、给 Agent 用的可定制设计系统。可对照“Agent 参与画布协作”与“Agent 消费设计系统”两种接入方式。
+- **同为"可定制开源 UI / 组件体系"但落点不同**：[ui](ui-shadcn可复制粘贴的组件库.md)——那是把组件源码交到开发者手里、整份拷进自己仓库随改随用；本篇是 Meta 开源、给 Agent 消费的可定制设计系统。
+
 ## 参考来源
 
 - 仓库主页与 README 全文（核验日期 2026-11-24）：https://github.com/meta/astryx · https://raw.githubusercontent.com/meta/astryx/main/README.md

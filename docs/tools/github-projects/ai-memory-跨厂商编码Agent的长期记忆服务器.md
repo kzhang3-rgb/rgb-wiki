@@ -59,6 +59,8 @@
 - [scientific-agent-skills](scientific-agent-skills-面向科研的177个Agent技能库.md)：那是**给 Agent 装"科研技能"**，本篇是**给 Agent 装"长期记忆"**——两者都通过 MCP / 技能约定接入多种宿主，可对照接口做法。
 - [memorax-code](memorax-code-给AI编程助手加跨会话记忆的插件.md)：同为"**给 AI 编程助手加跨会话记忆**"，可对照"**本地单二进制 + Markdown 真相**"与"**插件式**"两条路线的差异。
 
+- [kanzo：为人和 Agent 做的自托管看板](kanzo-为人和Agent做的自托管看板.md)：同为"**单文件二进制 + MCP + 面向编码 Agent 的自托管基础设施**"，一个管**记忆与交接**（本篇），一个管**任务与协作**（看板）；可对照两者在"人机共用同一份状态"上的设计。
+
 ## 参考来源
 
 - GitHub 仓库：<https://github.com/akitaonrails/ai-memory>

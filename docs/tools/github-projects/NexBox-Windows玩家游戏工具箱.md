@@ -77,6 +77,8 @@ README 的七大板块（**仅作结构记录，不含操作步骤**）：
 - [CrunchyCleaner：Windows 与 Linux 的缓存清理 TUI](CrunchyCleaner-Windows与Linux的缓存清理TUI.md)：那篇是跨平台命令行清理工具（有 dry-run 演练）；本篇是 GUI 工具箱，其中"存储清理 / 着色器缓存清理"与之功能重叠。可对照"**命令行 + dry-run**"与"**图形化 + 一键**"两种风格的清理设计。
 - [Sunshine：自托管的 Moonlight 游戏串流主机](Sunshine-自托管的Moonlight游戏串流主机.md)：那篇服务"**把游戏画面串流到别的设备**"；本篇服务"**本机上监控 / 调优 / 辅助游戏**"。同属"围绕 PC 游戏的外围工具"，可对照"**串流**"与"**本机调优**"两个方向。
 
+- [UpdateLock：Windows 自动更新关闭与恢复工具](UpdateLock-Windows自动更新关闭与恢复工具.md)：NexBox 的"系统优化"里含 **Windows 更新管理**，那篇是**只做"关闭 / 恢复自动更新"一件事的原生单文件工具**（C++/Win32，改前备份 + 回读 + 回滚，**无 `LICENSE`**）。可对照"**大而全工具箱**"（本篇）与"**窄而专的单文件工具**"（那篇）在权限面与信任面上的差异。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/MuLiuSaMa/NexBox ；README 原始文件：https://raw.githubusercontent.com/MuLiuSaMa/NexBox/main/README.md

@@ -57,6 +57,8 @@
 - [LeePanel](LeePanel-靠本地SSH管理服务器的开源Linux面板桌面端.md)：同为"**在桌面端通过 SSH 管理服务器**"的工具，可对照"**一体化客户端（终端+SFTP+AI）**"与"**Linux 面板桌面端**"两种产品形态。
 - [pebrel](pebrel-给AI-CLI用的GPU加速终端与SSH工作区.md)：两者都涉及"**终端 + SSH + AI 工作流**"，可对照它们在"面向 AI CLI 的工作区"与"面向运维的通用客户端"上的侧重点。
 
+- **同为“桌面端一体化客户端”，但覆盖范围不同**：[navop](navop-Rust写的数据库服务器与AI原生桌面工作台.md)——那是 Rust + GPUI 的原生桌面工作台，把数据库、SSH/SFTP、终端、远程桌面与 AI Agent 收进一个窗口；本篇聚焦 SSH/SFTP 的跨平台桌面客户端。可对照“数据库与运维全部合一”与“只做 SSH/SFTP 单点”两种一体化程度。
+
 ## 参考来源
 
 - GitHub 仓库：<https://github.com/Licoy/sshyard>

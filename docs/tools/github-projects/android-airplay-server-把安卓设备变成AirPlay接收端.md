@@ -57,6 +57,8 @@
 - [localsend](localsend-局域网内跨设备传文件的开源AirDrop替代.md)：同为"**局域网内跨设备互通**"的开源工具，可对照"**投屏接收**"与"**文件互传**"两类做法的差异。
 - [esp32-usb-to-airprint](esp32-usb-to-airprint-用ESP32-S3给旧打印机加AirPrint与AirScan.md)：同属"**给非苹果设备补齐苹果协议（AirPlay / AirPrint）**"的思路。
 
+- [esp32-airplay2-surround](esp32-airplay2-surround-用ESP32做AirPlay2多房间环绕音响.md)：同为"**AirPlay 2 接收端**"，但**一个在安卓软件侧，一个在 ESP32 硬件侧**——那篇用一块 Gateway 把 5.1/7.1 环绕流分发给多块 ESP32-S3 音箱板、靠 Wi-Fi 信标 TSF 同步；可对照"**软件接收端**"与"**硬件接收端 + 多声道分发**"两条路线。
+
 ## 参考来源
 
 - GitHub 仓库：<https://github.com/jqssun/android-airplay-server>

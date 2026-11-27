@@ -118,6 +118,9 @@ qil bench --suite bench/suite.json --preset max       # 复现公开 benchmark
 
 - **同为"本地优先的 AI 图像工具"，生成侧与管理侧对照**：[ai-image-manager](ai-image-manager-本地优先的AI照片管理器.md)：本篇把开源模型塞进 8 GB 显存本地出图，那篇在本地管理照片并做 AI 检索 / 分类，可对照"出图"与"管图"两端各自如何处理本地模型与隐私。
 
+- **同属"用小显卡跑大模型"，模型类型不同**：[airllm：单张 4GB 显卡跑大模型的推理与训练库](airllm-单张4GB显卡跑大模型的推理与训练库.md)——那是面向**文本 LLM**、用"逐层落盘 + 流式读盘"把超大模型塞进小显存的库（含训练）；本篇是面向**图像生成模型**的小显存桌面工具。可对照"文本 LLM"与"图像模型"两条"小显存跑大模型"路线。
+- **同为"本地跑扩散模型出图"但落点不同**：[stable-diffusion-webui](stable-diffusion-webui-Stable-Diffusion的网页界面.md)——那是通用多模型、表单式 Web UI 的 Gradio 网页界面；本篇是把特定模型（Qwen-Image）封装成 8GB 显卡即用的桌面小工具。
+
 ## 参考来源
 
 - README（英文，272 行；核验日期 2026-11-13）：https://github.com/ybhgl/qwen-image-local（README 内链接指向 https://github.com/Mats2208/qwen-image-local）

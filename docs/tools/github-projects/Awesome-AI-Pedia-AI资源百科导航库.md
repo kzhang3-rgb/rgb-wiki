@@ -93,6 +93,7 @@ chmod +x start.sh
 - **同覆盖 AI 编码助手生态**：[agent-skills：给 AI 编码 Agent 的生产级工程技能集](agent-skills-给AI编码Agent的生产级工程技能集.md)——那聚焦"技能集/注入 Agent"；本篇把 Claude Code / Cursor / MCP / Skills / Rules 一并收纳，可对照"**专而深**"与"**广而杂**"。
 - **同为"官方/半官方清单"的可信度参照**：[awesome-deepseek-integration：DeepSeek 官方的"实用集成"清单](awesome-deepseek-integration-DeepSeek官方实用集成清单.md) 与 [public-apis：人工策展的免费 API 清单](public-apis-人工策展的免费API清单.md)——这两者的**收录标准与来源**更清晰，可用来对比本仓库"**收录标准未核实**"这点。
 - **同为"持续更新的中文开源资源集锦"**：[HelloGitHub：每月一期的开源项目月刊](HelloGitHub-每月一期的开源项目月刊.md) 与 [free-voice-clone：本地免费语音克隆与音乐生成模型清单](free-voice-clone-本地免费语音克隆与音乐生成模型清单.md)——可对照"**由团队/社区持续维护**"与"**由 2 人主导**"在时效性和覆盖上的差别。
+- **同为"资源聚合"但落点不同**：[system-prompts-and-models-of-ai-tools](system-prompts-and-models-of-ai-tools-收集各家AI工具系统提示词的仓库.md)——那是把各家 AI 工具的**系统提示词正文横向归档**的收录型仓库（个人作者、GPL-3.0、无版本化、源与授权存疑）；本篇是**自写正文构成的 AI 资源百科导航库**。
 
 ## 参考来源
 

@@ -66,6 +66,10 @@ npx skills add liseami/CCBaga --skill ccbaga-network --global
 - **同为"Claude 账号与环境"主题**：[Claude-Guardian](Claude-Guardian-Claude账号防封与环境准备Skill.md)——那是给 Agent 用的环境准备与检查 Skill（含三档分级授权），本篇是管理身份与浏览器环境的工具；两者都在处理"账号环境是否干净"，一个偏知识包、一个偏工具。
 - **同为"Claude 账号与环境"主题**：[claude-switcher](claude-switcher-Fail-Closed账号环境管理器.md)——那是把 14 项环境审计做成启动前硬门禁、并用进程级 Kill-Switch 兜底，本篇管的是本地身份与浏览器环境；一个偏"网络出口与环境指纹"，一个偏"身份与浏览器"。
 
+- **同涉“浏览器环境 / 多身份隔离”，但落点不同**：[Safarier](safarier-原生macOS多配置隔离浏览器.md)——那是用 Apple 真实 WebKit 引擎做多配置隔离、内置 sing-box 的 macOS 浏览器；本篇是管理 Claude 身份与浏览器环境的工具。可对照“把隔离做进浏览器本体”与“从外部管理浏览器环境”两种做法。
+
+- **同属"账号身份与浏览器环境"，处理对象不同**：[google-qr-sms-helper：把 Google 扫码验证降级回短信验证的 Chrome 扩展](google-qr-sms-helper-把Google扫码验证降级回短信验证的Chrome扩展.md)——那篇是直接改动 Google 登录验证流程的浏览器扩展（属规避平台风控类，本库只记其元数据与结构）；本篇是管理 Claude 身份与校验本机浏览器环境。可对照"**特定验证环节怎么过**"与"**本地身份 / 环境是否干净**"。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/liseami/CCBaga

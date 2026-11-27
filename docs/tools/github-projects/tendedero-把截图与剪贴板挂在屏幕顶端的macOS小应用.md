@@ -82,6 +82,8 @@
 - **同为桌面端、面向日常的轻量应用**（可对照"本地小工具"这一类目）：[MarkDew：Typora 风格的桌面 Markdown 编辑器](MarkDew-Typora风格的桌面Markdown编辑器.md)——一个桌面编辑器；[autoclip：把一个链接剪成多平台短视频的桌面工具](autoclip-把一个链接剪成多平台短视频的桌面工具.md)——一个桌面剪辑工具。二者与本篇都属"**桌面端的单点效率工具**"，只是处理的对象不同（编辑 / 剪辑 / 截图与剪贴板）。
 - **同为 macOS 菜单栏的效率工具，但"单点工具 ←→ 一站式工具箱"**：[kitty-tools：原生 macOS 与 Windows 的菜单栏效率工具箱](kitty-tools-原生macOS与Windows的菜单栏效率工具箱.md)——它同样是 macOS 菜单栏常驻，但把剪贴板历史、启动器、翻译、截图、录屏录音与 12 个插件打包成一个工具箱；本篇只做"截图与剪贴板挂线"这一件事。可对照"**一个工具只做一件事**"与"**一个 App 装下很多件事**"的两种产品取舍；另可对照两者的许可边界——本篇是**源码 MIT（名字/图标另设条款）**，kitty-tools 则是**三支分支均未声明许可证**。
 
+- **同源，却走向跨平台**：[ClipBoardLine](clipboardline-跨macOS与Windows的剪贴板收纳与本地库.md)——那是基于本篇 Tendedero（MIT，上游 1.5.0）修改而来的 fork，把剪贴板货架与本地 Library 扩展到 macOS + Windows 两端并加上 OCR 搜索；本篇是 macOS 菜单栏端的原版。可对照“上游单平台小工具”与“下游跨平台分支”的演进。
+
 ## 参考来源
 
 - 仓库主页与 README 全文（约 10 KB，核验日期 2026-11-24）：https://github.com/alejandrobujan/tendedero

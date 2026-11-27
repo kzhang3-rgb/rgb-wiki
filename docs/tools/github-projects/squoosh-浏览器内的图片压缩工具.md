@@ -94,6 +94,10 @@ API 报 `pushed_at: 2026-10-22`，看起来是个在维护的项目。但用 com
 - **同类工具的收录位置**：[the-book-of-secret-knowledge](the-book-of-secret-knowledge-信息安全与运维清单集.md) 的 "Web Tools" 一章，正是这类在线工具被集中收录的地方。
 - **为正相反的目标优化**：[nibnib](nibnib-为极快解压设计的4bpp图片格式.md)——那是为"解压速度"定制的 4bpp 格式（给嵌入式显示用，编码慢几个数量级也不在乎），本篇是通用压缩工具求好用与高压缩比；可对照"压缩率优先"与"解压速度优先"两条路线。
 
+- **同为"图片压缩"工具，一个手动一个自动**：[slimdeer：自动调质的 PNG 与 WebP 图片压缩工具](slimdeer-自动调质的PNG与WebP图片压缩工具.md)——那是**无质量滑块、自动搜索达目标感知质量的最小文件**的命令行 / WASM 工具（Rust，原名 `pngdeer`）；本篇是浏览器内**手动调质量 / 格式**的压缩工具。可对照"**自动调质**"与"**手动调参**"两种用法。
+
+- **同为“图片处理工具”，但平台与落点不同**：[licasa](licasa-Linux上的开源看图与图片编辑工具.md)——那是 Linux 桌面以看图为主、附带轻量编辑并覆盖 HEIC / AVIF / JPEG XL / RAW 的原生应用；本篇是浏览器内做图片压缩的 Web 工具。可对照“桌面端多格式看图编辑”与“浏览器内压缩”两种形态。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/GoogleChromeLabs/squoosh

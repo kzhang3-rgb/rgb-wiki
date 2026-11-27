@@ -69,6 +69,8 @@
 - [voicebox](voicebox-本地优先的开源AI语音工作室.md)：本篇的 **Voice** 面板与它同属"本地语音"方向；需要专门的语音工作室时看它。
 - [TooDesktop](TooDesktop-Windows动态壁纸与桌面角色的本地AI桌面.md)：同为**把本地开源模型用起来的 Windows 桌面应用**——本篇偏多模态工作台（对话 / 文生图 / 语音），那是动态壁纸 + 桌面角色 + 本地 AI 创作与聊天陪伴；可对照"工具型工作台"与"拟人化桌面陪伴"两种本地 AI 桌面形态。
 
+- **同为"在本地把开源模型用起来的桌面应用"**：[hob：在自己电脑上本地跑开源模型的桌面 AI 助手](hob-在自己电脑上本地跑开源模型的桌面AI助手.md)——那是**本地跑 Gemma / gpt-oss、免账号可离线**的桌面助手（MIT，Windows / macOS / Linux）；本篇是**用本机 GGUF（llama.cpp）/ MLX 模型**的私有桌面应用。可对照两者在"本地模型来源与运行方式"上的取舍。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/Fangyuan025/Chaty ；README 原始文件：https://raw.githubusercontent.com/Fangyuan025/Chaty/main/README.md

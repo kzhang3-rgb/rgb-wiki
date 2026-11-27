@@ -86,6 +86,7 @@
 - **同属"本地优先、数据敏感的桌面应用"，许可相反**：[wealthfolio：本地优先的个人财务追踪器](wealthfolio-本地优先个人财务追踪器.md)（**AGPL-3.0，开源可审计**）、[augur：本地优先的投资研究记忆系统](augur-本地优先的投资研究记忆系统.md)——两篇都是"数据留本机"的开源样本；**本篇同为本地优先，却是专有许可、不可审计**。可对照"**本地优先**"与"**是否开源**"其实是两个独立维度。
 - **同属"非 OSI 开源许可"的样本**：[baocut：带可编辑时间轴的 AI 视频 Agent](baocut-带可编辑时间轴的AI视频Agent.md)（`BaoCut Community License`，源码可见）、[PriceAI：AI 订阅卡网渠道比价工具](PriceAI-AI订阅卡网渠道比价工具.md)（`Source Available License`）、[qwen-image-local：在 8 GB 显卡上本地跑 Qwen-Image 的桌面工具](qwen-image-local-在8GB显卡上本地跑Qwen-Image的桌面工具.md)（MIT 代码 + **非商用权重**）——本篇是**完全不公开源码的专有许可**。几篇放一起看"**免费 / 可读源码 / 可商用**"三者如何被切分。
 - **同属"面向开发者 / 运维的桌面与自托管工具"**：[postcat：终端里的键盘优先 HTTP 调试 TUI](postcat-终端里的键盘优先HTTP调试TUI.md)（API 调试）、[LeePanel：靠本地 SSH 管理服务器的开源 Linux 面板桌面端](LeePanel-靠本地SSH管理服务器的开源Linux面板桌面端.md)（服务器面板）——都是"把开发/运维操作收进一个界面"的工具，可对照许可与本地化程度。
+- **同为"数据库方向的工具"但角色相反**：[pgrust：用 Rust 重写的 Postgres 兼容分析数据库](pgrust-用Rust重写的Postgres兼容分析数据库.md)——那是**服务端数据库引擎本身**（AGPL-3.0、beta）；本篇是**连 MySQL / PostgreSQL / SQLite 的本地优先桌面客户端**（专有许可）。可对照"**我们就是数据库**"与"**我们只是接数据库的客户端**"两种角色。
 
 ## 参考来源
 

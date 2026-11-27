@@ -94,6 +94,7 @@ README 另按"Engineering / Design / Paid Media / Sales / Marketing / Product / 
 - **同属"给一堆 agent 分配角色 / 岗位"，形态不同**：[dontbemichael：用现有订阅跑一屋子 Agent 的本地多 Agent 框架](dontbemichael-用现有订阅跑一屋子Agent的本地多Agent框架.md)——本篇是**可安装到多种工具的角色定义库**（偏"角色提示词资产"），那篇是**带办公室界面、邮箱与记忆的本地应用**（偏"跑起来的组织"）；可对照"角色定义"与"角色 + 运行时"。
 
 - **同属"给多个 Agent 定义角色 / 岗位"，粒度不同**：[Claude-Code-Game-Studios](Claude-Code-Game-Studios-把ClaudeCode变成游戏工作室的模板.md)：本篇是可安装到多种工具的角色定义库（326 个角色），那篇是把 Claude Code 变成游戏工作室的模板，可对照"通用角色资产"与"垂直场景工作室"。
+- **同为"给编码 Agent 的技能 / 角色资产"但落点不同**：[superpowers](superpowers-给编码Agent的技能框架与开发方法论.md)——那是把一套自动触发的流程技能（brainstorming / writing-plans / TDD / code-review）装进多种编码 Agent 的"流程方法论"，偏"定流程"；本篇是 326 个 AI 专家角色的定义库与多工具安装器，偏"角色资产"。
 
 ## 参考来源
 

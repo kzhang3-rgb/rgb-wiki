@@ -68,6 +68,8 @@
 - [BiliSail](BiliSail-跨平台Bilibili第三方客户端.md)：两者都是**需要登录的跨平台第三方客户端**、都用 **Flutter**；BiliSail 是 B 站客户端且**仓库无许可证**，本篇是 Spotify 客户端且**代码许可为 MIT**——可对照「第三方客户端的账号 / 合规风险如何声明」。
 - [music-geshizhuanhuan](music-geshizhuanhuan-加密音乐格式解密转换工具.md)：那份是**加密音乐格式的解密 / 转码工具**；本篇涉及 **DRM（Widevine / FairPlay）播放与解密**——同属「加密音乐 / DRM 相关」类别，两篇都**只记元数据与结构、不写操作步骤**。
 
+- **同为"第三方非官方音乐客户端"**：[mygo-cloudmusic：第三方网易云音乐原生客户端](mygo-cloudmusic-第三方网易云音乐原生客户端.md)——那是网易云音乐的第三方客户端、**已因平台来函下架（仓库仅存公告、无源码）**；本篇是 Spotify 客户端（代码许可 MIT）。可对照"第三方客户端的合规与存续风险"两类处置。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/is-hp-is-mad/Flutify ；README 原始文件：https://raw.githubusercontent.com/is-hp-is-mad/Flutify/main/README.md

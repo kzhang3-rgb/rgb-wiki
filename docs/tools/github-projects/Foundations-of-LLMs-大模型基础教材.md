@@ -79,6 +79,8 @@ figure/                  配图
 
 - **同属中文"大模型 / Agent"开源书稿，学科分工不同**：[ai-agent-book：《深入理解 AI Agent》全书正文与配套实验的开源主仓库](ai-agent-book-深入理解AI-Agent开源书稿.md)——本篇是**大模型原理**教材，那本是**AI Agent 设计原理与工程实践**；想补"模型基础"看本篇，想"动手搭 Agent"看那本。
 - **同属中文开源读物，许可与取向不同**：[the-craft-of-selfteaching：李笑来《自学是门手艺》书稿仓库](the-craft-of-selfteaching-自学是门手艺.md)——那是讲**学习方法**的书稿（CC-BY-NC-ND、禁商用禁演绎、无 `LICENSE` 文件），本篇是**大模型原理**教材；可对照两类中文开源读物的许可写法与工程化程度。
+- **同为"中文大模型教材"，原著与维护状态不同**：[deeplearningbook-chinese：深度学习中文版翻译](deeplearningbook-chinese-深度学习中文版翻译.md)——那是 Ian Goodfellow 等《深度学习》/"花书"的中文翻译书稿（4 位译者分工、与人邮合作出纸质版、无许可证且 `master` 停更于 2019）；本篇是浙大的**大模型基础**教材（PDF 分发、按章讲原理与前沿导览）。可对照两类中文教材的"原著来源"与"许可 / 维护状态"。
+- **同为"大模型学习材料"但落点不同**：[generative-ai-for-beginners](generative-ai-for-beginners-面向初学者的生成式AI课程.md)——那是微软出品、21 课带双语言代码的动手入门课程（偏广度与可跑示例）；本篇是系统性中文教材（偏理论贯通）。
 
 ## 参考来源
 

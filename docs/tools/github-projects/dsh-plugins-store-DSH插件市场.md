@@ -86,6 +86,7 @@ dsh plugin --profile web add npm:dsh-plugins-store
 - **目录里的一类激进插件**：[dsh-purge：给 DeepSeek Harness 打补丁的破甲与红队插件](dsh-purge-给DeepSeek-Harness打补丁的破甲与红队插件.md)——它直接改官方客户端文件而非外围挂载；本篇回答"有哪些插件"，那一篇是"插件能做到多深"的极端样本。
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **目录里"按标准插件协议挂载"的一例**：[dsh-pixluna：把 PixLuna 图片能力移植成 DSH 插件的图像工具](dsh-pixluna-把PixLuna图片能力移植成DSH插件的图像工具.md)——它是这类目录可能收录的内容获取类插件，走 **Cordis 标准插件形态**（而非直接改宿主文件）；可对照"有哪些插件"与"这一枚怎么做"。
+- **目录里"只换外观"的一例**：[dsh-client-ui-skin-claude：给 DSH Web 界面换上 Claude 风格皮肤](dsh-client-ui-skin-claude-给DSH-Web界面换上Claude风格皮肤.md)——它是这类目录可能收录的**界面皮肤插件**（重映射设计 token 换皮 / 换字体，不含工具能力）；可对照"有哪些插件"与"这一枚是纯换皮"。
 
 ## 参考来源
 

@@ -85,6 +85,7 @@
 - **路线正好相反：不做"桥"，把浏览器本体做成用户与 Agent 共享**：[ego-lite：给 AI Agent 用的、与用户并行的浏览器](ego-lite-给AI-Agent用的共享浏览器.md)——本篇是**驱动浏览器完成任务的库**（被驱动）；ego lite 自称"**从设计之初就为两者共用而生的一个浏览器**"（把能力包成 JS 函数、每个 Agent 一个隔离 Space），且官方把 browser-use 与 agent-browser 直接列为"**a bridge to the browser, not a browser of their own**"。可对照"**桥 / 被驱动**"与"**共享宿主**"。
 
 - **同为"给 AI 的浏览器 / 计算机操作能力"**：[cua](cua-面向计算机操作Agent的驱动与沙箱.md)：本篇是给 AI 用的浏览器自动化 Python 库，那篇是面向计算机操作 Agent 的驱动与沙箱，可对照"浏览器内"与"整机操作"两种自动化边界。
+- **同为"给 AI Agent 的操作能力"但落点不同**：[AutoGPT](AutoGPT-让AI自主完成任务的平台.md)——那是主推付费托管、以"AI 专家团队 + 卡控 + 计费"叙事的 Agent 平台（平台代码为 Polyform Shield），偏"上层平台产品"；本篇是给 AI 用的浏览器自动化 Python 库（代码化驱动、写代码对着 CDP 执行），偏"底层能力"。
 
 ## 参考来源
 

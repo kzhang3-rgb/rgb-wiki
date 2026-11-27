@@ -151,6 +151,7 @@ craft-anything-cli rebuild https://example.com "Recreate this website"
 - **同为"看清软件 → 用 AI 重建"这条链路，引擎来源不同**：[REA：用 Agent 把软件从行为逆向到原生二进制](rea-用Agent逆向软件行为与原生二进制.md)——那篇是**自带本地 MCP + CLI**，把深度原生分析**外挂**回 Hopper / Ghidra / IDA / Kuna；本篇把 Study/Build/Check/Ready 串成**自带动引擎的流水线**并划 Clean room 边界。可对照"**自带引擎**"与"**编排外部引擎**"两种取舍。
 
 - **都涉及"让 Agent 面对真实软件"，方向相反**：[CLI-Anything：让所有软件都能被 Agent 驱动的 CLI 生成器](CLI-Anything-让所有软件都能被Agent驱动的CLI生成器.md)——那是**接入真实软件、生成 Agent 原生 CLI**（不重建，只加结构化接口）；本篇是**先看清软件、再用 AI 重建**。可对照"**接入原件**"与"**复刻原件**"两条路线。
+- **同为"用 AI 先看清软件 / 代码"，是否重建不同**：[Floorplan：用 AI 把代码库画成可交互地图](floorplan-用AI把代码库画成可交互地图.md)——那是让 Claude / Codex 读代码画出一张"白话"结构地图（理解 + Health check，**只看清、不重建**）；本篇是"先看清、再用 AI 重建一版"的完整流水线（含 Clean room / Deep 两级）。可对照"把 AI 当读图工具"与"把 AI 当施工队"两种用法。
 
 ## 参考来源
 

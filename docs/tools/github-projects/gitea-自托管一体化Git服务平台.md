@@ -69,6 +69,10 @@ README 给出的入口比较直接：官方 Demo `demo.gitea.com`、托管服务
 
 - **同为"开源替代 + 自托管"的取舍样本**：[tymeslot：Calendly / Cal.com 的开源自托管替代](tymeslot-开源自托管的日程预约平台.md)——那是日程预约平台（单容器内含 Postgres、**AGPL-3.0 + 商标条款**、云版另有付费档），本篇是自托管 Git 平台；可对照两者的许可策略与运维成本。
 
+- **同为"自托管 + Agent 可用"的基础设施，量级相反**：[kanzo：为人和 Agent 做的自托管看板](kanzo-为人和Agent做的自托管看板.md)——Gitea 是"一站式平台、看板只是其功能之一（MIT）"；Kanzo 是"只做看板 + MCP 的约 4.7 MB 单文件程序（AGPL-3.0）"。可对照两者的**部署形态与许可策略**。
+
+- **同为"自托管 + 团队服务"**：[mailflare：面向团队的自托管邮件服务](mailflare-面向团队的自托管邮件服务.md)——那是 Google Workspace 的开源自托管替代（邮箱 / 路由 / 日历 / 预约 / 网盘 / MCP Agent，**AGPL-3.0**，收信靠 Cloudflare Email Routing、发信靠 Resend / SES）；本篇是自托管 Git 平台。可对照两个"把团队协作数据留在自己手里"的项目的**外部依赖边界与许可策略**。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/go-gitea/gitea

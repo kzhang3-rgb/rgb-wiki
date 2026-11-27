@@ -79,6 +79,8 @@
 
 - **同属"改设备层配置 / 固件，让官方不支持的能力出现"**：[phoenix-hackintosh-toolkit：机械革命翼龙 15 Pro 的黑苹果调优笔记](phoenix-hackintosh-toolkit-机械革命翼龙15pro的黑苹果调优笔记.md)——那篇改的是 **macOS 侧的 EC / SMU / OpenCore 配置**（让非苹果笔记本多出功耗控制、Wi-Fi、声卡等能力）；本篇改的是 **iOS 的 MobileGestalt 能力标志与 Region Code**。两者都自陈"标志置位 ≠ 功能可用"以及改坏设备的风险，可对照"改缓存标志"与"改硬件寄存器"两种深度。
 
+- **同属"iOS 侧改动 / 绕行系统边界"**：[NX2Apple：把 Switch 游戏装进 iPhone 的一键构建应用](NX2Apple-把Switch游戏装进iPhone的一键构建应用.md)——那是把**非本平台游戏**装进 iPhone（**侧载 / ROM 合规敏感**、需 `prod.keys`）；本篇是改 **MobileGestalt 设备配置**绕地区 / 功能门控。可对照两端在"绕 Apple 限制"上的风险提示写法。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/huami1314/GestaltX
