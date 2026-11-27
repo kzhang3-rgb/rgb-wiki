@@ -61,6 +61,7 @@
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **同属代理 / 分流类别**（本库同类只记元数据与结构）：[bowel：macOS 上原生 Go 渲染的 mihomo 客户端](bowel-macOS上原生Go渲染的mihomo客户端.md)、[Custom_OpenClash_Rules](Custom_OpenClash_Rules-面向OpenClash的配置规则与覆写资源.md)、[Shadowrocket-Rules：小火箭分流规则配置](Shadowrocket-Rules-小火箭分流规则配置.md)——可对照"规则 / 客户端"与"扫描 / 测速"两类工具的分工。
 - **同为 Go 编写的终端工具**：[CrunchyCleaner：Windows 与 Linux 的缓存清理 TUI](CrunchyCleaner-Windows与Linux的缓存清理TUI.md)——两者都是 **Go 单二进制 + 终端 TUI**，可对照"网络侧 TUI"与"磁盘侧 TUI"的交互设计。
+- **同为"流量识别 / 网络侧探测与分析"**：[OpenGFW：可在自家网络里自建的 DPI 流量审查防火墙](OpenGFW-可自建的DPI流量审查防火墙.md)——那是**被动式的包重组与协议识别**（nftables / NFQueue 上的 DPI，含加密流量识别与 Trojan 检测）；本篇是**客户端侧的主动扫描与隧道测速**。可对照"主动探测"与"被动识别"两类网络侧工具。
 
 ## 参考来源
 

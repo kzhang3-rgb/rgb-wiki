@@ -90,6 +90,7 @@
 - 同思路（给非苹果硬件补苹果协议，同为 ESP32-S3 固件）：[esp32-usb-to-airprint：用 ESP32-S3 给旧打印机加 AirPrint 与 AirScan](esp32-usb-to-airprint-用ESP32-S3给旧打印机加AirPrint与AirScan.md)——那篇是**打印 / 扫描协议翻译**，本篇是 **AirPlay 2 环绕接收 + 多声道分发**；都是"用一块小 MCU 把老 / 非苹果设备接进苹果生态"。
 - 同为 AirPlay 接收端：[android-airplay-server：把安卓设备变成 AirPlay 接收端](android-airplay-server-把安卓设备变成AirPlay接收端.md)——那篇是**安卓软件侧**接收端（UxPlay / GPL-3.0），本篇是 **ESP32 硬件侧**接收端 + 多声道分发，可对照"软件接收"与"硬件接收"两条路线。
 - 同为 ESP32 完整固件工程：[xiaozhi-esp32：基于 MCP 的 ESP32 语音聊天机器人](xiaozhi-esp32-基于MCP的ESP32语音聊天机器人.md)——那也是 ESP-IDF 上的完整设备固件（语音 / 大模型方向），本篇是音频协议 / 同步方向，可对照"给 ESP32 写完整固件"的不同业务面。
+- 同为"改造家用音箱类硬件"，方向不同：[xiaoai-doubao：把小爱音箱 Pro 改成孩子的英语玩伴](xiaoai-doubao-把小爱音箱Pro改成孩子的英语玩伴.md)——那篇是**改写小米成品智能音箱的固件**做**语音对话**（刷机、绑定火山引擎豆包语音）；本篇是**用 ESP32 自建硬件**做 **AirPlay 2 环绕接收**，可对照"改造成品固件"与"自建硬件做音频协议"两种玩法。
 
 ## 参考来源
 
