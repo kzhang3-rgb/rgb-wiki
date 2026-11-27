@@ -75,6 +75,7 @@
 - 索引位置：[GitHub 项目收藏](README.md)。
 - [ha-mcp](ha-mcp-让AI助手配置与自动化HomeAssistant的MCP服务器.md)：那是**给 Home Assistant 接 MCP、让 AI 用自然语言改 HA 配置**的服务器；本篇是**把 Zigbee 设备桥进 HA（及其它平台）的底层网关**——一个在"设备接入层"、一个在"AI 操作层"，两者常出现在同一套 HA 自建方案里。
 - [MugglesWand：给麻瓜的 ESP32-S3 手势识别魔杖](MugglesWand-给麻瓜的ESP32-S3手势识别魔杖.md)：那是一根**自造魔杖**，走 **MQTT 自动发现接 Home Assistant**；本篇是把**现成 Zigbee 设备**桥进 HA。可对照"**自造硬件直连**"与"**协议桥接地层网关**"两种把设备接进 HA 的做法。
+- **同为「把家电接进自建控制」的另一条介质（红外）**：[IRremoteESP8266](IRremoteESP8266-ESP8266与ESP32的红外收发库.md)（ESP 上收发红外）、[lirc-remotes](lirc-remotes-LIRC红外遥控码数据库.md)（遥控码数据库）、[esp-midea-ir](esp-midea-ir-ESP8266的美的空调红外控制库.md) 与 [Midea-AC-IR-Protocol-Decode](Midea-AC-IR-Protocol-Decode-美的空调红外协议逆向文档.md)（美的空调红外）——本篇走 **Zigbee 协议桥接**，那几篇走**红外单向下发**，可对照把家电接入智能家居的两种介质。
 
 ## 参考来源
 

@@ -64,6 +64,7 @@
 - **同为 ESP32 / 端侧硬件项目**：[xiaozhi-esp32：基于 MCP 的 ESP32 语音聊天机器人](xiaozhi-esp32-基于MCP的ESP32语音聊天机器人.md)——那是**语音对话**取向的 ESP32 项目；本篇是**手势识别 + DIY 硬件**取向。可对照"端侧推理 + 外设连接"的两种落法。
 - **同接 Home Assistant / MQTT**：[ha-mcp：让 AI 助手配置与自动化 Home Assistant 的 MCP 服务器](ha-mcp-让AI助手配置与自动化HomeAssistant的MCP服务器.md)、[zigbee2mqtt：把 Zigbee 设备桥接到 MQTT 的开源网关](zigbee2mqtt-把Zigbee设备桥接到MQTT的开源网关.md)——本篇把魔杖当作一个 MQTT 设备接进 HA，可与这两篇对照"设备如何进入智能家居总线"。
 - **同为给旧硬件 / 外设加新能力的 ESP32-S3 项目**：[esp32-usb-to-airprint：用 ESP32-S3 给旧打印机加 AirPrint 与 AirScan](esp32-usb-to-airprint-用ESP32-S3给旧打印机加AirPrint与AirScan.md)——可对照两篇对 ESP32-S3 外设与协议栈的不同用法。
+- **同用 ESP 板做智能家居硬件（红外方向）**：[IRremoteESP8266](IRremoteESP8266-ESP8266与ESP32的红外收发库.md)（ESP 上收发红外的基础库）、[esp-midea-ir](esp-midea-ir-ESP8266的美的空调红外控制库.md)（美的空调红外库）、[Midea-AC-IR-Protocol-Decode](Midea-AC-IR-Protocol-Decode-美的空调红外协议逆向文档.md)（某款美的空调协议逆向）与 [lirc-remotes](lirc-remotes-LIRC红外遥控码数据库.md)（遥控码数据库，`xml` 分支）——本篇是**手势输入 → MQTT 接 HA**，那几篇是**红外输出 / 码值**，可对照 ESP 板在智能家居 DIY 里的两种角色。
 
 ## 参考来源
 

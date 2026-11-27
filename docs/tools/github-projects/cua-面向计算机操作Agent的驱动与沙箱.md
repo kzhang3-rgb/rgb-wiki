@@ -57,6 +57,7 @@
 - [director-desk](director-desk-面向AI视频的三维预演工具.md)：两者都为 AI Agent 提供"与图形世界交互"的接口（本篇用 MCP / Driver 让 Agent 操作真实桌面与沙箱，director-desk 用 MCP / Skill 让 Agent 编辑三维工程），可对照"操作真实系统"与"操作专用工程"两种 Agent 接入面。
 - [browser-use](browser-use-给AI用的浏览器自动化Python库.md)：同为"给 Agent 操作软件界面"的能力，但那是**浏览器自动化库**，本篇覆盖**整个桌面 + 跨系统沙箱**——可对照范围与隔离边界。
 - [agent-browser](agent-browser-给AI-Agent用的浏览器自动化CLI.md)：同属"让 Agent 操作界面"的工具，可对照 CLI 形态与权限模型。
+- [substrate](substrate-面向Kubernetes的Agent零信任沙箱运行时.md)：同为"给 Agent 提供隔离运行环境"的项目——本篇覆盖**整个桌面与跨系统沙箱**（让 Agent 操作真实系统），那是**面向 Kubernetes、只支持 VM 级沙箱（gVisor / microVM）的零信任运行时**；可对照"操作真实系统"与"在集群上给大量不可信 Agent 划隔离边界"两种隔离思路。
 
 ## 参考来源
 

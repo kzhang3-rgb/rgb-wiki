@@ -109,6 +109,7 @@ npx skills add Vincentwei1021/video-shotcraft
 - **也是 agent-first 的视频制作**：[OpenMontage：把 AI 编码助手变成视频制作工作室](OpenMontage-把AI编码助手变成视频制作工作室.md)——那篇把编码助手当**整条流水线的编排器**（研究、编剧、素材、剪辑、审批门、预算治理），本篇聚焦**产品宣传片**这一条细分流水线且强调**可编辑性**。
 - **都用字幕 / 单帧驱动的动画产物**：[srt-whiteboard-animation：把 SRT 字幕做成白板手绘动画的技能](srt-whiteboard-animation-把SRT字幕做成白板手绘动画的技能.md)——那篇输入 SRT、输出**单一手绘风格**；本篇是**多风格镜头库**。可对照"**单一视觉隐喻**"与"**可复用镜头配方**"。
 - **同属"给编码助手一套视频技能 / 流程"，形态更重**：[baocut：带可编辑时间轴的 AI 视频 Agent](baocut-带可编辑时间轴的AI视频Agent.md)——本篇是**Skill + 镜头配方卡**（偏"把编码助手变成制作者"），那篇是**带本地 Runtime 与可编辑时间轴的桌面应用 + Skill + MCP**（偏"Agent 剪辑、人复核"）；两者的输出都强调**可继续编辑**。
+- **同属"给编码助手一套视频技能 + 代码渲染"**：[whiteboard-teacher-video：把讲解稿变成手绘讲解视频的技能](whiteboard-teacher-video-把讲解稿变成手绘讲解视频的技能.md)——本篇用 **Remotion（React）** 做**多风格镜头库**的产品宣传片；那篇用 **frametell / rough.js** 做**单一"手绘讲解"隐喻**（讲解稿 → 手绘动画，引擎 AGPL-3.0-only、需 setup 拉取）。可对照"**镜头配方库**"与"**单一视觉隐喻 + 组件库**"。
 
 ## 参考来源
 
