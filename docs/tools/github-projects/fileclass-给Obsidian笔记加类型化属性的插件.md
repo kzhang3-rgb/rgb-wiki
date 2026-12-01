@@ -64,6 +64,7 @@
 - 索引位置：[GitHub 项目收藏](README.md)。
 - [nowen-note](nowen-note-开源自托管的笔记与知识库.md)：都在做"**笔记 / 知识库**"，那篇是**自托管服务**（并可导入 Obsidian），本篇是**扎根 Obsidian 的社区插件**，可对照"数据自持"在两种形态下的落点。
 - [llm_wiki](llm_wiki-会自己长大的个人知识库桌面应用.md)：那篇产出**可直接当 Obsidian vault 的 Markdown**（每页带 YAML frontmatter），本篇则给 Obsidian 的 frontmatter **加一层类型与校验**，可对照"生成知识"与"约束元数据"两条思路。
+- [edgeever](edgeever-AI原生笔记与Obsidian替代方案.md)：同为"**笔记 / 知识库**"生态——那篇是**整栈开源、可自托管的笔记应用**（含多维表格 / 剪藏 / 原生 MCP，AGPL-3.0），本篇是**扎根 Obsidian 的属性插件**；可对照“**独立笔记应用**”与“**寄生在 Obsidian 上的插件**”两种做法。
 
 ## 参考来源
 

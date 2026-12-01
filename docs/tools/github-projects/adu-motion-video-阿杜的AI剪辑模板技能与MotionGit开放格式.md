@@ -95,6 +95,7 @@ README 标注**横竖屏均支持**（06 的竖屏属"MotionGit 新版"）。`SK
 - **同属"给编码助手一套视频技能 / 流程"，形态更重**：[baocut：带可编辑时间轴的 AI 视频 Agent](baocut-带可编辑时间轴的AI视频Agent.md)——本篇是**Skill + 动画模板工程包**（偏"把编码助手变成制作者"），那篇是**带本地 Runtime 与可编辑时间轴的桌面应用 + Skill + MCP**（偏"Agent 剪辑、人复核"）；两者都强调产物可继续编辑。
 
 - **同为"给编码助手一套视频能力"**：[Timeline-Studio](Timeline-Studio-浏览器里的本地优先AI视频剪辑器.md)——那是**浏览器内的完整剪辑器 + Agent Skill（headless 命令 + WebMCP）**；本篇是**Skill + `.motion` 动画模板工程包**。可对照"**内建时间线的编辑器**"与"**模板 / 动效工程库**"两种形态。
+- **同为"用开放格式承载动效工程 / 复刻参考片"**：[openmotion](openmotion-复刻参考视频的开源动效视频工作室.md)——那篇自建 `Motion.md`（镜头顺序 · 时长 · 转场）来复刻参考视频并产出可编辑工程；本篇把动画模板做成站外 MotionGit 的 `.motion` 包。可对照两种"**用 Markdown / 开放格式描述动效工程**"的取向差异。
 
 ## 参考来源
 

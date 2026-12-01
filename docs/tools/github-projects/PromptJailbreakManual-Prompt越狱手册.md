@@ -75,6 +75,7 @@
 - **从权重层面绕过安全机制**：[heretic：全自动去审查工具](heretic-全自动去审查工具.md)——那是**权重层面**的 abliteration，不依赖具体版本的提示词技巧；可对照"提示词层面"（本篇 / jailbreaks）与"权重层面"（heretic）两条不同路径。
 - **同为"给编码助手提供指令"的载体**：[agents.md：给编码助手用的 AGENTS.md 文件格式](agents.md-给编码助手用的AGENTS文件格式.md)——本篇这类提示词若被当作 `AGENTS.md` 使用，正是那份文件所描述的场景，风险也因此放大。
 - **同一位作者 / 同一组织的另一本**：[theAIMythbook：AI 迷思录](theAIMythbook-AI迷思录.md)——两仓库同属 `Acmesec` 组织、同为 `0Chencc` 一人维护、同为"体量极大的中文长文"；那本覆盖更宽（含 AI 应用与安全），本篇聚焦 Prompt 攻防。
+- **把"破甲"与成人叙事一起做成可安装 Skill（敏感类别，仅记结构）**：[dsh-adult-tension：带"破甲"的 18+ 成人互动叙事 Agent Skill](dsh-adult-tension-带破甲的18+成人互动叙事Agent技能.md)——那是"人读"的手法手册，本篇是"可安装的 Agent Skill"；两者都属本站"仅记元数据与结构"的敏感类别。
 
 ## 参考来源
 

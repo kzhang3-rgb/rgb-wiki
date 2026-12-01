@@ -94,6 +94,7 @@ chmod +x start.sh
 - **同为"官方/半官方清单"的可信度参照**：[awesome-deepseek-integration：DeepSeek 官方的"实用集成"清单](awesome-deepseek-integration-DeepSeek官方实用集成清单.md) 与 [public-apis：人工策展的免费 API 清单](public-apis-人工策展的免费API清单.md)——这两者的**收录标准与来源**更清晰，可用来对比本仓库"**收录标准未核实**"这点。
 - **同为"持续更新的中文开源资源集锦"**：[HelloGitHub：每月一期的开源项目月刊](HelloGitHub-每月一期的开源项目月刊.md) 与 [free-voice-clone：本地免费语音克隆与音乐生成模型清单](free-voice-clone-本地免费语音克隆与音乐生成模型清单.md)——可对照"**由团队/社区持续维护**"与"**由 2 人主导**"在时效性和覆盖上的差别。
 - **同为"资源聚合"但落点不同**：[system-prompts-and-models-of-ai-tools](system-prompts-and-models-of-ai-tools-收集各家AI工具系统提示词的仓库.md)——那是把各家 AI 工具的**系统提示词正文横向归档**的收录型仓库（个人作者、GPL-3.0、无版本化、源与授权存疑）；本篇是**自写正文构成的 AI 资源百科导航库**。
+- **同为"资源聚合"，但主题更专、形态更单一**：[Awesome-LLMs-Datasets：大模型文本数据集汇总清单](Awesome-LLMs-Datasets-大模型文本数据集汇总清单.md)——那是**单一主题（大模型文本数据集）的分类清单**（单份大 `README` + 配套综述论文）；本篇是**多主题的 AI 资源百科导航库**（自写正文）。可对照"**专而深**"与"**广而杂**"两种聚合形态。
 
 ## 参考来源
 

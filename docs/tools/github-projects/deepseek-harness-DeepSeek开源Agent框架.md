@@ -87,6 +87,8 @@ pnpm dsh web
 - **同为"围绕 DeepSeek 的编码工具"，形态不同**：[deepcode-cli：为 DeepSeek 优化的终端 AI 编码助手](deepcode-cli-为DeepSeek优化的终端AI编码助手.md)——本篇是 **DeepSeek 官方开源的插件化 Agent 框架**，deepcode-cli 是**第三方为 DeepSeek 优化的终端编码 Agent**（不含插件框架，自带 Skills 扫描与 VSCode 插件）；可对照"**框架**"与"**成品 Agent**"，也可对照"**官方**"与"**社区 / 商业同源**"。
 - **在它之上"换皮"的一枚插件**：[dsh-client-ui-skin-claude：给 DSH Web 界面换上 Claude 风格皮肤](dsh-client-ui-skin-claude-给DSH-Web界面换上Claude风格皮肤.md)——它**不改宿主源码**，走 `dsh.bundle` + `cordis.patch.yml` 只往 web 插件花名册 insert 一行，通过**重映射设计 token** 把界面换成 Claude / Anthropic 风格（暖黑 + 陶橙、Anthropic 字体）。可对照"给宿主**加能力**"（dsh-pixluna）与"给宿主**改外观**"两类扩展。
 - **官方在自己框架上做的"整装 bundle"一例**：[dsh-superagent：给一个 GitHub 仓库当"主动型编码 Agent"的 DSH 包](dsh-superagent-prototype-给一个GitHub仓库当主动型编码Agent的DSH包.md)——那是**同为 `deepseek-ai` 官方、同样走 `cordis.patch.yml` 挂载**，但它是**一整套自托管 Agent 系统**：**独立 profile + 后台服务 + Web 面板 + Sources / Policy / Ticket / Executor 领域模型 + 专用 Agent 预设**，用 `dsh plugin --profile superagent add` 装入。可对照本篇的"**按插件协议加一枚小能力**"与它的"**一整套系统级 bundle**"两种扩展规模（也可见宿主 developer preview 对这类重 bundle 的适配压力）。
+- **跑在本宿主上、把"破甲 + 18+ 互动叙事"打包成一枚 Skill**：[dsh-adult-tension：带"破甲"的 18+ 成人互动叙事 Agent Skill](dsh-adult-tension-带破甲的18+成人互动叙事Agent技能.md)——它自述支持 DSH 等多个宿主，是"拷进 Skill 目录即可用"的原生 Skill（与 dsh-purge 的"改宿主文件"路线相对）；**属敏感类别，本站仅记元数据与结构**。
+- **跑在本宿主上、走"请求边界改写出站请求"路线的第三方插件**：[dsh-jailbreak：在请求边界改写出站请求的 DSH 破甲插件](dsh-jailbreak-在请求边界改写出站请求的DSH破甲插件.md)——它**不改宿主一行源码**，只在本插件进程里包一层 `fetch` 重写出站请求体（对五种端点形状生效），与 dsh-purge 的"改宿主文件"路线相对；**属敏感类别，本站仅记元数据与结构**。
 
 ## 参考来源
 

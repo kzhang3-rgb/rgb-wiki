@@ -85,6 +85,7 @@ README 明确一条操作约束：**姿势参考不要用照片 / 插画**（模
 - **同属"本地跑开源图像模型"的 ComfyUI 路线**：[qwen-image-local：在 8 GB 显卡上本地跑 Qwen-Image 的桌面工具](qwen-image-local-在8GB显卡上本地跑Qwen-Image的桌面工具.md)——那篇是**把小显存放进桌面应用 + CLI**（锁定版 ComfyUI 当引擎）；本篇是**挂在 ComfyUI 上的技能 + 工作流 + 脚本**。可对照"**开箱即用的单模型应用**"与"**手工搭节点图 + 技能**"两种形态。
 - **同用 Qwen-Image 系列，产物不同**：[nvzhuang：拍片哥女装 AI 服装参考图集](nvzhuang-拍片哥女装AI服装参考图集.md)——那篇是**已产出的图像图集**（本地换装后端内置 Qwen-Image-Edit-2511 与 MiniMax H3）；本篇是**生产这类图像的一套配方与技能**。可对照"**产物**"与"**产线**"。
 - **同属"ComfyUI 节点 / 工作流"的工程化**：[ComfyUI-MiniMaxH3：Easy-MiniMaxH3 视频节点套件](ComfyUI-MiniMaxH3-Easy-MiniMaxH3视频节点套件.md)——那篇把视频模型做成**节点套件**；本篇把图像出图做成**技能 + 工作流 + 脚本**。可对照"**节点套件**"与"**技能封装**"两种接入方式。
+- **同属"敏感 Skill"，产出模态不同（仅记结构）**：[dsh-adult-tension：带"破甲"的 18+ 成人互动叙事 Agent Skill](dsh-adult-tension-带破甲的18+成人互动叙事Agent技能.md)——本篇是**图像出图**的 NSFW 技能配方，那篇是**文字互动叙事**的技能；两者都属本站"只记元数据与结构、不镜像正文"的敏感类别。
 
 ## 参考来源
 

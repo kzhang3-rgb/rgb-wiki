@@ -96,6 +96,7 @@ uv run python chapter1/context/main.py
 - **同为"大模型基础教材"，但层次不同**：[Foundations-of-LLMs：大模型基础教材](Foundations-of-LLMs-大模型基础教材.md)——偏**模型原理基础**；本篇偏**Agent 工程实践**。可上下位合看。
 - **同为"从零手写并训练模型"的配套代码仓库**：[LLMs-from-scratch：从零手写并训练一个 GPT 式 LLM 的官方配套代码仓库](LLMs-from-scratch-从零手写并训练一个GPT式LLM的官方配套代码仓库.md) 与 [minimind：2 小时从零训练一个 64M 小 LLM 的中文项目](minimind-从零训练64M小LLM的中文项目.md)——本篇第八章（模型后训练）正是把这类训练栈作为实验的外部复现轨道纳入。
 - **"把一本书变成 AI 技能"的衔接**：[book-to-skill：把一本技术书编译成 Claude Code 技能](book-to-skill-把技术书转成ClaudeCode技能.md)——可对照"**读书稿源码**"与"**把书稿喂给编码 Agent 当技能**"两种用法。
+- **同为"中文 Agent 体系化内容"，定位不同**：[ai-agent-handbook：阿里云的企业级 Agent 全生命周期实践手册](ai-agent-handbook-阿里云企业级Agent全生命周期实践手册.md)——那是**阿里云主导的"企业落地实践手册"**（架构 / 构建 / 运行 / 治理 / 调优 / 实践，偏生产化与组织，含大量企业案例）；本篇是**个人著作的"原理 + 实验"**（`Agent = LLM + 上下文 + 工具`，偏从零理解与动手）。可对照"**生产手册**"与"**原理书**"两种组织方式。
 
 ## 参考来源
 

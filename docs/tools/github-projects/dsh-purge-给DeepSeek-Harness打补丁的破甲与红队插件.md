@@ -127,6 +127,8 @@ dsh plugin --profile web add https://codeload.github.com/HunYiSage/dsh-purge/tar
 - **Prompt 攻防的体系化中文手册**：[PromptJailbreakManual：Prompt 越狱手册](PromptJailbreakManual-Prompt越狱手册.md)——那是人读的手册（含 Prompt 注入 / 泄露 / 越狱三章），本篇把手法做成插件、随会话自动注入。
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **同属"DSH 插件"，激进程度相反**：[dsh-pixluna：把 PixLuna 图片能力移植成 DSH 插件的图像工具](dsh-pixluna-把PixLuna图片能力移植成DSH插件的图像工具.md)——那篇走 **Cordis 标准插件形态**（`dsh.bundle` + `cordis.patch.yml`）挂在宿主外侧；本篇**直接备份并替换 `@deepseek-ai/*` 包内文件**。可对照"**按插件协议挂载**"与"**改宿主文件**"两条路线。
+- **同属"破甲"方向，接入方式不同（敏感类别，仅记结构）**：[dsh-adult-tension：带"破甲"的 18+ 成人互动叙事 Agent Skill](dsh-adult-tension-带破甲的18+成人互动叙事Agent技能.md)——本篇**备份并替换宿主 `@deepseek-ai/*` 包内文件**来破甲；那篇是**拷进宿主 Skill 目录的原生 Skill**（面向 18+ 互动叙事）。可对照"**改宿主本体**"与"**挂宿主外侧**"两条破甲路线。
+- **同属"DSH 破甲"，实现路线相反（敏感类别，仅记结构）**：[dsh-jailbreak：在请求边界改写出站请求的 DSH 破甲插件](dsh-jailbreak-在请求边界改写出站请求的DSH破甲插件.md)——本篇**备份并替换宿主 `@deepseek-ai/*` 包内文件**（改宿主本体）；那篇是**在请求边界包一层 `fetch` 重写出站请求体、零宿主补丁**（挂宿主外侧）。可对照"**改宿主文件**"与"**不改宿主源码**"两条路线，两者都属本站"仅记元数据与结构"的敏感类别。
 
 ## 参考来源
 

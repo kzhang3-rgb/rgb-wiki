@@ -79,6 +79,7 @@ README 列的典型场景：
 - 同属"绕开地区限制"的另一个层面：[Shadowrocket-Rules](Shadowrocket-Rules-小火箭分流规则配置.md)——那篇在网络流量层处理，本篇在设备识别层处理。
 - **同为"免 root 的安卓特殊改动"**：[MapAdKiller](MapAdKiller-高德百度腾讯地图去广告LSPosed模块.md)——那是高德 / 百度 / 腾讯地图去广告与界面定制（含免 root 内置重签名路线，GPL-3.0），本篇是免 root 改 SIM 卡国家码；可对照两者的免 root 路径与风险提示写法。
 - **"绕地区限制"在 iOS 侧的对照**：[GestaltX](GestaltX-给iOS改MobileGestalt设备配置的编辑器.md)——同为绕开地区 / 功能门控，但平台与层面不同：本篇改 **SIM 卡国家码**（Android、改系统读取的运营商配置），GestaltX 改 **MobileGestalt 设备配置缓存**（iOS，改设备自报的 Region Code 等）。两篇都强调"**可还原**"与"**可能违反服务条款**"，可对照两平台的机制差异与风险提示写法。
+- **同属"Android 设备侧工具"，介入深度不同**：[VioletToolBox](VioletToolBox-面向安卓玩机的Windows多功能工具箱.md)——那是 **Windows 桌面 GUI 的安卓玩机 / 刷机工具箱**（刷机 / Root / EDL / 分区擦写），本篇是**免 Root 改 SIM 国家码**的轻量工具。可对照"**免 root 改配置**"与"**解锁 / 刷写设备**"两种介入深度（**VioletToolBox 属"设备系统改写"类敏感工具，本站只记元数据与结构、不写步骤、不作背书**）。
 
 ## 参考来源
 
