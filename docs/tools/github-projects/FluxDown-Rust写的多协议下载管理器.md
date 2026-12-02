@@ -77,6 +77,7 @@
 - **同为"下载"类工具，来源与目标不同**：[icloud_photos_downloader：从 iCloud 下载全部照片的命令行工具](icloud_photos_downloader-从iCloud下载全部照片的命令行工具.md)——那是**从 iCloud 账号同步照片到本地**的专用 CLI（MIT、需 Apple 账号与 iCloud 侧设置）；本篇是**通用多协议下载管理器**。可对照"**专用单源**"与"**通用多协议**"。
 
 - **同属"下载 / 获取资源"这条线**：[magnet-finder](magnet-finder-多站点磁力搜索与种子数排序.md)：本篇是多协议下载管理器，那篇做多站点磁力搜索与种子数排序，可对照"搜索种子"与"下载内容"两段。
+- **同为"多协议 + 跨平台 + 浏览器接管"的免费 / 开源下载器，实现栈与接口面不同**：[Ghost-Downloader-3：跨 Windows / macOS / Linux / Android 的多协议下载器](Ghost-Downloader-3-跨四平台的多协议下载器.md)——那是 **Python + PySide6** 的跨四平台 App（含 Android，以 **Feature Packs** 组织能力、站点侧偏 YouTube / Bilibili / GitHub / HuggingFace 加速，但**未提 MCP**）；本篇是 **Rust 引擎 + 多宿主**（桌面 / 移动 / Web / CLI + **MCP**）。两者都覆盖多协议、都暴露 **`aria2` 兼容 JSON-RPC**、都有浏览器扩展，可对照"**单栈 App + 插件包**"与"**一个引擎多客户端 + MCP**"两条路线。
 
 ## 参考来源
 

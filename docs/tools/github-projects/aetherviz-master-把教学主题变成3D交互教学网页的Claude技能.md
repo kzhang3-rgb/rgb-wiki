@@ -73,6 +73,8 @@ README 与 `SKILL.md` 描述的形态是"**输入主题 → 输出单页 3D 教�
 - **同属"给编码助手的中文教学内容生成技能"，产物形态不同**：[whiteboard-teacher-video：把讲解稿变成手绘讲解视频的技能](whiteboard-teacher-video-把讲解稿变成手绘讲解视频的技能.md)——那篇是把讲解稿变成**手绘动画视频**（rough.js 代码逐笔绘制 + 配音 + 字幕，产出 mp4）；本篇是把教学主题变成**单页 3D 交互网页**（Three.js + SVG，产出 HTML）。可对照"**做成视频**"与"**做成可交互网页**"两条教学产物路线，且两者都是"技能定义 + 代码确定性绘制"。
 - **同属"教学 / 学习用途的可视化"，侧重不同**：[algorithm-visualizer：交互式在线算法可视化平台](algorithm-visualizer-交互式算法可视化平台.md)——那是**跑代码、逐步骤可视化算法执行**的在线平台（面向算法过程）；本篇是**输入主题即生成 3D 教学网页**的技能（面向学科概念讲解）。可对照"**看算法怎么跑**"与"**把概念画成可交互页面**"。
 - **同属"用代码把数学 / 概念画出来"**：[manim：数学动画引擎](manim-数学动画引擎.md)——那是 Python 定义场景、**帧帧确定性渲染**数学动画的引擎；本篇是**一次性生成交互网页**的技能。一个产出视频、一个产出可交互 HTML。
+- **同为"Three.js 前端 3D"，形态不同**：[LinearAbiltyCastingThreeJS：用 Three.js + 手写 GLSL 搭的技能施法 VFX 沙盒](LinearAbiltyCastingThreeJS-Threejs与手写GLSL的技能施法VFX沙盒.md)——本篇是**一次性生成 3D 教学网页的 Claude 技能**（输出单文件 HTML、CDN 拉 Three.js）；那篇是**可直接 `npm run dev` 跑起来的实时特效沙盒**（手写 GLSL、938 个实时参数）。可对照"**生成 3D 网页**"与"**手写实时 VFX**"两种 Three.js 用法。
+- **同为"Three.js 三维场景"，来源与形态不同**：[3d-model-anything：用 iPhone 扫描房间、重建可编辑的 Three.js 场景](3d-model-anything-用iPhone扫描重建可编辑Threejs房间.md)——那是**用 iPhone 扫描重建、可在 Three.js 里编辑的房间场景**（App + 技能链）；本篇是**一次性生成 3D 教学网页的 Claude 技能**。可对照"**重建真实三维场景**"与"**生成教学三维网页**"两种 Three.js 用途。
 
 ## 参考来源
 

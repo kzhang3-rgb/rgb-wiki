@@ -74,6 +74,7 @@
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **同为 PDF 处理方向的工具（定位互补）**：[pdf-inspector：判断 PDF 类型并转 Markdown 的 Rust 库](pdf-inspector-判断PDF类型并转Markdown的Rust库.md)——一个是可嵌入的 Rust 库、一个是成品 Windows 桌面工具箱，关注点不同，可对照"库 vs 应用"的处理边界。
 - **同为"把文档转成其他格式"的方向**：[markitdown：文件转 Markdown 工具](markitdown-文件转Markdown工具.md)——纸序 PDF 也提供 PDF↔Word/Excel/Markdown/图片 的转换，两篇合看是"轻量转换库"与"本地一站式工具箱"的对照。
+- **同为"Windows 桌面、拖拽处理文件、强调离线"的工具**：[Filee：拖拽即转的开源文件转换器](Filee-拖拽即转的开源文件转换器.md)——那是拖拽即转、覆盖 263 种格式的离线转换器（C#/MIT，可选外部引擎）；本篇是 Windows 上专注 PDF 的本地工具箱。可对照"**广覆盖的格式转换器**"与"**专注 PDF 的工具箱**"，以及两者对"是否依赖外部引擎 / 组件许可"的处理。
 
 ## 参考来源
 

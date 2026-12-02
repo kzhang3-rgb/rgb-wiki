@@ -86,6 +86,8 @@
 
 - **同为"给 AI 的浏览器 / 计算机操作能力"**：[cua](cua-面向计算机操作Agent的驱动与沙箱.md)：本篇是给 AI 用的浏览器自动化 Python 库，那篇是面向计算机操作 Agent 的驱动与沙箱，可对照"浏览器内"与"整机操作"两种自动化边界。
 - **同为"给 AI Agent 的操作能力"但落点不同**：[AutoGPT](AutoGPT-让AI自主完成任务的平台.md)——那是主推付费托管、以"AI 专家团队 + 卡控 + 计费"叙事的 Agent 平台（平台代码为 Polyform Shield），偏"上层平台产品"；本篇是给 AI 用的浏览器自动化 Python 库（代码化驱动、写代码对着 CDP 执行），偏"底层能力"。
+- **同样服务于 Agent / 爬取，侧重不同**：[CloakBrowser：源码级改指纹的反检测 Chromium](CloakBrowser-源码级改指纹的反检测Chromium.md)——那篇 README 明确把 **browser-use** 列为可直接接入的框架之一；可对照"**面向 Agent 的高层自动化库**"与"**它底下浏览器如何规避检测**"两者的分工。
+- **相关对照**：[Scrapling：把一个请求到整站爬取的链路收进一个 Python 库](Scrapling-高性能自适应网页抓取框架.md)——一句话记住它的取舍：Scrapling 把**快速 HTTP 请求、隐身浏览器、解析提取、并发爬虫**四层塞进同一个 Python 库，既能在终端 `extract`、也能通过 MCP / Agent Skill 交给 …。
 
 ## 参考来源
 

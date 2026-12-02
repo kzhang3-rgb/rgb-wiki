@@ -124,6 +124,8 @@ moli serve --layout --resource  # 再抓取可选的图像/字体/音频/视频/
 
 - **同属"给 AI 用的浏览器自动化"，层次不同**：[agent-browser：Vercel 出的、给 AI Agent 用的原生 Rust 浏览器自动化 CLI](agent-browser-给AI-Agent用的浏览器自动化CLI.md)——那是 **Rust CLI + daemon**（可用 Lightpanda / Obscura / 云浏览器做后端），本篇是**自建无头内核**（一个二进制说 CDP / WebDriver）。可对照"**把内核当可替换后端的编排层**"与"**协议原生内核**"。
 - **同属"给 AI 用的浏览器"，但一个要自建内核、一个是完整宿主**：[ego-lite：给 AI Agent 用的、与用户并行的浏览器](ego-lite-给AI-Agent用的共享浏览器.md)——本篇是**被驱动的独立无头内核**（Rust 自建、按需布局、不依赖你既有的浏览器）；ego lite 是**你要日常使用、并与 Agent 共享的完整桌面浏览器**（每个 Agent 一个隔离 Space）。可对照"**独立执行层**"与"**共享宿主**"。
+- **同为面向 Agent 的无头浏览器，路线不同**：[CloakBrowser：源码级改指纹的反检测 Chromium](CloakBrowser-源码级改指纹的反检测Chromium.md)——本篇是**用 Rust 自研**的无头浏览器；那篇是**改 Chromium 源码**做指纹补丁的方案。可对照"**另起炉灶自研引擎**"与"**在成熟引擎上做源码补丁**"。
+- **相关对照**：[Scrapling：把一个请求到整站爬取的链路收进一个 Python 库](Scrapling-高性能自适应网页抓取框架.md)——一句话记住它的取舍：Scrapling 把**快速 HTTP 请求、隐身浏览器、解析提取、并发爬虫**四层塞进同一个 Python 库，既能在终端 `extract`、也能通过 MCP / Agent Skill 交给 …。
 
 ## 参考来源
 

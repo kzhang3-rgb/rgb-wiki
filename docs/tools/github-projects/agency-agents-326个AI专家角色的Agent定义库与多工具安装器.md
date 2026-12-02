@@ -95,6 +95,8 @@ README 另按"Engineering / Design / Paid Media / Sales / Marketing / Product / 
 
 - **同属"给多个 Agent 定义角色 / 岗位"，粒度不同**：[Claude-Code-Game-Studios](Claude-Code-Game-Studios-把ClaudeCode变成游戏工作室的模板.md)：本篇是可安装到多种工具的角色定义库（326 个角色），那篇是把 Claude Code 变成游戏工作室的模板，可对照"通用角色资产"与"垂直场景工作室"。
 - **同为"给编码 Agent 的技能 / 角色资产"但落点不同**：[superpowers](superpowers-给编码Agent的技能框架与开发方法论.md)——那是把一套自动触发的流程技能（brainstorming / writing-plans / TDD / code-review）装进多种编码 Agent 的"流程方法论"，偏"定流程"；本篇是 326 个 AI 专家角色的定义库与多工具安装器，偏"角色资产"。
+- **同为"按人 / 场景打包的清单"但领域不同**：[muse-skills：300 条中文 Muse 技能合集](muse-skills-300条中文Muse技能合集.md)——本篇是 326 个**角色型 Agent 定义**（偏专业分工）；那篇是 300 条**任务型指令**（偏生活琐事）。可对照"**角色库**"与"**任务库**"两种收集粒度。
+- **相关对照**：[dsh-agent-teams：DSH 的多智能体协作插件](dsh-agent-teams-DSH的多智能体协作插件.md)——记住三点：它把**一个 DeepSeek Harness 会话**变成**队长（captain）+ 一群可续用的子智能体**。
 
 ## 参考来源
 

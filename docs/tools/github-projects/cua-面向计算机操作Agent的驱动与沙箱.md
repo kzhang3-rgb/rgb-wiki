@@ -60,6 +60,8 @@
 - [substrate](substrate-面向Kubernetes的Agent零信任沙箱运行时.md)：同为"给 Agent 提供隔离运行环境"的项目——本篇覆盖**整个桌面与跨系统沙箱**（让 Agent 操作真实系统），那是**面向 Kubernetes、只支持 VM 级沙箱（gVisor / microVM）的零信任运行时**；可对照"操作真实系统"与"在集群上给大量不可信 Agent 划隔离边界"两种隔离思路。
 
 - **同属"给 Agent 提供隔离沙箱"**：[rakazo：开源的 Grok Bot 替代](rakazo-开源的Grok-Bot替代可自选模型与沙箱.md)——那里把**沙箱做成可选项**（Docker / e2b / novita / daytona 等），本篇是**面向计算机操作 Agent 的驱动与沙箱**。可对照"**平台内置多沙箱后端**"与"**专门的 Agent 驱动 / 沙箱层**"。
+- **相关对照**：[agent-desktop：给 AI Agent 用的桌面操作 CLI](agent-desktop-给AI-Agent用的桌面操作CLI.md)——一句话值得记住的取舍：它让 AI Agent **不用截图、不做像素匹配**就能操作桌面 App——把操作系统的**无障碍树（accessibility tree）**读成 JSON，给**每个可操作元素一个 ref**…。
+- **相关对照**：[dsh-computer-use：文本优先的后台电脑控制插件](dsh-computer-use-文本优先的后台电脑控制插件.md)——一枚给 DeepSeek Harness（DSH）用的**文本优先**电脑控制插件：用 Playwright/CDP 驱动 Chromium、用无障碍树（AX）+ Vision OCR 驱动 macOS，**后台定位到正…。
 
 ## 参考来源
 

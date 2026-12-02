@@ -77,6 +77,7 @@ java -jar epublib-3.0-SNAPSHOT.one-jar.jar --in input.epub --out result.epub --c
 - 目前收藏夹里还没有其他 EPUB / 电子书相关的笔记，本站点暂无同类互链对象。
 
 - **同属"EPUB / 电子书"这条线**：[modureader](modureader-跨平台开源的电子书与PDF阅读器.md)：本篇是读写 EPUB 的 Java 库（库 / 组件层），那篇是跨平台电子书与 PDF 阅读器（成品应用），可对照"库"与"读它的应用"。
+- **同为 EPUB 处理的另一端，"成品应用"对照**：[yuyue（语阅）：本地优先的读书与听书阅读器](yuyue-本地优先的读书与听书阅读器.md)：本篇是读写 EPUB 的 Java 库（库 / 组件层），那篇是本地优先的多端阅读器（成品应用），可对照"库"与"用它的应用"。
 
 ## 参考来源
 

@@ -106,6 +106,7 @@ npm run dev        # 热重载
 - **同为"编排多个 Agent"，面向与形态不同**：[agent-orchestrator：编排编码 Agent 编队的桌面与移动工作台](agent-orchestrator-编排编码Agent编队的桌面与移动工作台.md)——本篇面向**业务所有者的 AI 办公室**（角色 + 邮箱 + 审批），那篇面向**开发者的编码 Agent 工作台**（看板四车道：Working / Needs you / In review / Ready to merge，从任务到合并 PR）；可对照"业务组织"与"开发流水线"两种取向。
 
 - **同为"把已有订阅 / 免费额度用于多 Agent"**：[free-claude-code](free-claude-code-把编码Agent路由到免费模型的工具.md)：那是多服务商模型路由，本篇是本地多 Agent 框架，可对照"套餐复用"与"多服务商路由"的差异。
+- **相关对照**：[dsh-agent-teams：DSH 的多智能体协作插件](dsh-agent-teams-DSH的多智能体协作插件.md)——记住三点：它把**一个 DeepSeek Harness 会话**变成**队长（captain）+ 一群可续用的子智能体**。
 
 ## 参考来源
 

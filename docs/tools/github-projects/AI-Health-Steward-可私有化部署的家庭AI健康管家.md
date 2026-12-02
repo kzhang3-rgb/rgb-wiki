@@ -69,6 +69,7 @@ docker compose -f docker-compose.prod.yml up -d
 - [openGym](openGym-开源健身与体重训练记录App.md)：同为"**把个人健康 / 训练数据搬回自己盒子**"的自托管应用（`docker compose up` 起服务、数据在自己的文件夹里），可对照两者在数据归属与移动端形态上的做法。
 - [Sure](sure-面向所有人的开源个人财务应用.md)：同为"**自托管 + 数据自持**"的个人应用（一个 Docker 起服务），可对照"开源免费 vs 商家 SaaS"的分界。
 - [wealthfolio](wealthfolio-本地优先个人财务追踪器.md)：**本地优先**（数据在本机、无需账号）+ 自托管 Web 的形态，与"单一实例服务全家"是近邻思路。
+- **同为"自托管 + AI 解读个人健康数据"**：[ironm：看得到你全部数据的 AI 健身教练（Powered by Mirobody）](ironm-看得到你全部数据的AI健身教练.md)——那篇是**本地自托管、让 AI 读取你全部健康数据**的健身教练（Powered by Mirobody、BYO 模型）；本篇是**自托管 + AI 解读的家庭健康档案**。可对照两者在"数据归属 + 自带模型 + 多成员"上的做法。
 
 ## 参考来源
 

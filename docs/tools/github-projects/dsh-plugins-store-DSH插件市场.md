@@ -87,6 +87,13 @@ dsh plugin --profile web add npm:dsh-plugins-store
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **目录里"按标准插件协议挂载"的一例**：[dsh-pixluna：把 PixLuna 图片能力移植成 DSH 插件的图像工具](dsh-pixluna-把PixLuna图片能力移植成DSH插件的图像工具.md)——它是这类目录可能收录的内容获取类插件，走 **Cordis 标准插件形态**（而非直接改宿主文件）；可对照"有哪些插件"与"这一枚怎么做"。
 - **目录里"只换外观"的一例**：[dsh-client-ui-skin-claude：给 DSH Web 界面换上 Claude 风格皮肤](dsh-client-ui-skin-claude-给DSH-Web界面换上Claude风格皮肤.md)——它是这类目录可能收录的**界面皮肤插件**（重映射设计 token 换皮 / 换字体，不含工具能力）；可对照"有哪些插件"与"这一枚是纯换皮"。
+- **相关对照**：[dsh-TUI：官方首推的 DSH 全屏终端界面](dsh-TUI-DSH官方首推的终端界面插件.md)——把 DeepSeek Harness 搬进全屏终端：**像素鲸鱼头图、流式思考、上下文进度条、TPS 表、双击 Esc 回退**，并且只消费 DSH 公开导出。
+- **相关对照**：[dsh-market：把 1.2 万个插件装进 DSH 的可视化市场](dsh-market-DSH可视化插件市场.md)——一个「装进 DSH 里的插件市场」：浏览 1.2 万+ 社区插件、一键安装与更新，主题装完即热切换。
+- **相关对照**：[dsh-desktop：为 DeepSeek Harness 打造的插件化桌面端](dsh-desktop-为DeepSeek-Harness打造的插件化桌面端.md)——把上游 DeepSeek Harness（DSH）的本地 Web UI、Host 与插件系统封装进原生桌面应用——连桌面壳本身也按「插件」接入。
+- **相关对照**：[dsh-web：DeepSeek Harness 的 Web 插件聚合生态](dsh-web-DeepSeek-Harness的Web插件聚合生态.md)——一个把 DSH Web GUI 插上"全家桶"的插件生态：任务看板、梁神模式、智能体小队、实时浏览器视图、手机远程、SSH 运维、用量统计、皮肤……以 25 个 `@linxin666/dsh-*` 包按需挂载。
+- **相关对照**：[DSH-better-sidebar：可扩展的侧边栏底座](DSH-better-sidebar-可扩展的侧边栏底座.md)——给 DSH Web GUI 装一套"双工作台"：原生右侧栏 + 自绘底部面板，并把 `ctx.betterSidebar` 服务开给所有插件——社区插件可以往侧边栏注册自己的页面。
+- **相关对照**：[modsearch：给 DSH 补联网搜索的免费插件](modsearch-给DSH补联网搜索的免费插件.md)——记住三点：**默认免费**（Firecrawl keyless，1000 额度/月）、**免注册免 API key**、**多引擎自动故障转移**。
+- **相关对照**：[dsh-imagegen：DSH Web GUI 的 AI 生图插件](dsh-imagegen-DSH-Web-GUI的AI生图插件.md)——记住三点：它是 **DeepSeek Harness（DSH）Web GUI** 里的一枚**生图插件**（文生图 / 图生图 / 无限画布 / 电商套图 / 提示词反推 / 画廊）。
 
 ## 参考来源
 

@@ -58,6 +58,7 @@
 - [seedance-storyboard-generator-realman](seedance-storyboard-generator-realman-真人实拍质感AI短剧分镜技能.md)：同为"**AI 短剧的分镜 / 预演**"环节，但那是**生成分镜的 Agent 技能**，本篇是**生成三维参考视频的桌面工具**——可对照"直接生成"与"先预演再生成"两条路径。
 
 - **同为“AI 视频制作链上的三维环节”，但方向相反**：[toyxyz_RGBMocap](toyxyz_RGBMocap-Windows上的视频动作捕捉工具.md)——那是把已有视频反向重建为可编辑人体骨骼动画（FBX / BVH / VMD，串流 Blender / Unreal）的 Windows 动作捕捉工具；本篇是把设想预演成三维参考视频的桌面工具。可对照“从视频提取动作”与“用三维预演生成参考”两条反向路径。
+- **同为“手机扫描 → 可编辑三维场景”但方向不同**：[3d-model-anything：用 iPhone 扫描房间、重建可编辑的 Three.js 场景](3d-model-anything-用iPhone扫描重建可编辑Threejs房间.md)——那是**把真实房间扫描重建为可编辑 Three.js 场景**（LiDAR iPhone）；本篇是**把设想预演成三维参考视频**的桌面工具。可对照“**从现实重建三维**”与“**用三维预演生成参考**”两条方向。
 
 ## 参考来源
 

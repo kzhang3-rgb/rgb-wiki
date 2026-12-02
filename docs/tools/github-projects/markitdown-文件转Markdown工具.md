@@ -132,6 +132,7 @@ print(result.markdown)
 - **同为"Markdown / 文档"这条线的编辑端**：[wiwme：轻量级本地 Markdown 编辑器](wiwme-轻量级本地Markdown编辑器.md)——本篇把各种文件**转成** Markdown（输入端），那篇是**在本地编辑** Markdown（编辑端）；可对照文档工作流的两端。
 - **同为"文档转 Markdown"，但专攻 PDF 且走 Rust**：[pdf-inspector：判断 PDF 类型并转 Markdown 的 Rust 库](pdf-inspector-判断PDF类型并转Markdown的Rust库.md)——本篇是微软的**多格式 Python 工具**（重覆盖面），那篇是**单点做 PDF 的 Rust 库**（重速度与 OCR 路由，约 20ms 判定是否需要 OCR）。
 - **同属"文档转格式"方向**：[pdf-manage](pdf-manage-免费开源的Windows-PDF工具箱纸序PDF.md)——那是 Windows 上一站式的本地 PDF 工具箱（自有代码 MIT，但发行版捆绑 AGPL / GPL 组件），本篇是可嵌入的轻量转换库；可对照"一站式应用"与"可嵌入库"的分工。
+- **同为"把文件转成另一种格式"，覆盖面与形态不同**：[Filee：拖拽即转的开源文件转换器](Filee-拖拽即转的开源文件转换器.md)——那是拖拽即转、覆盖 263 种格式的离线桌面转换器（C#，输出侧更偏常见文档/图片/音视频格式）；本篇是把各类文件转成 **Markdown** 供模型读取的 Python 工具。可对照"**广覆盖的桌面转换器**"与"**面向模型的转 Markdown 库**"，以及两者对"可选外部引擎 / 插件静默降级"的处理。
 
 ## 参考来源
 

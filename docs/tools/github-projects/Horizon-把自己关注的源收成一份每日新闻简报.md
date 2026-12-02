@@ -135,6 +135,7 @@ docker compose run --rm horizon [OPTIONS]         # Docker
 
 - **同为"把订阅源收成可读产物"**：[papr](papr-原生RSS阅读器与给Agent用的CLI.md)：本篇按 profile 把自选源筛成每日双语简报，那篇是原生 RSS 阅读器并带 CLI，可对照"加工成简报"与"订阅 + 取阅"两种形态。
 - **同属"把 RSS / 订阅收成可读产物"但形态不同**：[brochure：用 Ratatui 写的终端 RSS 阅读器](brochure-用Ratatui写的终端RSS阅读器.md)——那是**终端里的本地 RSS/Atom 阅读器**（Ratatui TUI、数据存本机 JSON、可选 FreshRSS 同步）；本篇是**多源流水线**把自选源经 profile 规则筛成每日双语简报并分发。可对照"**订阅 + 取阅**"与"**加工成简报**"两种形态。
+- **同为"把你关注的源收成一份可读产物"，采集方式不同**：[OpenBiliClaw：本地私有的跨平台内容发现 Agent](OpenBiliClaw-本地私有的跨平台内容发现Agent.md)——本篇主要走 **RSS / 订阅源**并按 profile 规则筛成简报；那篇主要走**平台 + 浏览器登录态**采集并做画像推荐。可对照"**拉公开 Feed**"与"**读登录态页面**"两种取数方式。
 
 ## 参考来源
 

@@ -61,6 +61,7 @@
 
 - 索引位置：[GitHub 项目收藏](README.md)。
 - 同类对照：[Files](Files-Windows现代文件管理器.md)——同为"**比系统自带更现代的文件管理器**"，但 Files 面向 **Windows（C# / WinUI）**，Kestrel 面向 **Linux/GNOME（Rust / GTK4）**，可对照"**跨平台文件管理器的两种技术栈与分发方式**"。
+- **相关对照**：[Hyprland：不依赖 wlroots、把平铺与外观一起自研的 Wayland 合成器](Hyprland-独立可定制的动态平铺Wayland合成器.md)——一句话记住它的取舍：Hyprland 是一个 **100% 独立**的动态平铺 Wayland 合成器，README 明确它**不用 wlroots、libweston、kwin、mutter**，而是自己实现合成、动画…。
 
 ## 参考来源
 

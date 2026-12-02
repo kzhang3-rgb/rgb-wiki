@@ -100,6 +100,7 @@ README 按任务把清单分成约 18 个工具/资源大节（另含 `Start her
 - **被本篇收录、且是本篇 "Native analysis / AI-assisted analysis" 两节的底层引擎/封装**：[Ghidra：NSA 开源的软件逆向工程框架](ghidra-NSA开源的软件逆向工程框架.md)（被列入 Native analysis）与 [ghidra-mcp：把 Ghidra 接给 AI 的 MCP 服务器](ghidra-mcp-把Ghidra接给AI的MCP服务器.md)（对应本篇 AI-assisted analysis 一节的思路）。
 - **同类"安全/逆向的技能路由与清单"**：[reverse-skill：逆向与渗透技能路由包](reverse-skill-逆向与渗透技能路由包.md)——那篇按任务路由到工具/技能并设范围闸门；本篇是**按任务导航到资源链接**的清单。可对照"**路由执行**"与"**索引目录**"两种形态。
 - **同类"策展式安全清单"**：[the-book-of-secret-knowledge：信息安全与运维清单集](the-book-of-secret-knowledge-信息安全与运维清单集.md)——都是"人工策展、按主题分节、链接一堆工具/资料"的清单型仓库，可对照两者的收录面与维护方式。
+- **相关对照**：[dsh-reverse-skill：把逆向与安全技能打包成 DSH 插件](dsh-reverse-skill-把逆向与安全技能打包成DSH插件.md)——把上游 `zhaoxuya520/reverse-skill` 的 **88 个 `SKILL.md`** 原样封装成一枚 DeepSeek Harness（dsh）Cordis 插件，随插件加载即可注册全部技能。
 
 ## 参考来源
 

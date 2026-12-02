@@ -89,6 +89,26 @@ pnpm dsh web
 - **官方在自己框架上做的"整装 bundle"一例**：[dsh-superagent：给一个 GitHub 仓库当"主动型编码 Agent"的 DSH 包](dsh-superagent-prototype-给一个GitHub仓库当主动型编码Agent的DSH包.md)——那是**同为 `deepseek-ai` 官方、同样走 `cordis.patch.yml` 挂载**，但它是**一整套自托管 Agent 系统**：**独立 profile + 后台服务 + Web 面板 + Sources / Policy / Ticket / Executor 领域模型 + 专用 Agent 预设**，用 `dsh plugin --profile superagent add` 装入。可对照本篇的"**按插件协议加一枚小能力**"与它的"**一整套系统级 bundle**"两种扩展规模（也可见宿主 developer preview 对这类重 bundle 的适配压力）。
 - **跑在本宿主上、把"破甲 + 18+ 互动叙事"打包成一枚 Skill**：[dsh-adult-tension：带"破甲"的 18+ 成人互动叙事 Agent Skill](dsh-adult-tension-带破甲的18+成人互动叙事Agent技能.md)——它自述支持 DSH 等多个宿主，是"拷进 Skill 目录即可用"的原生 Skill（与 dsh-purge 的"改宿主文件"路线相对）；**属敏感类别，本站仅记元数据与结构**。
 - **跑在本宿主上、走"请求边界改写出站请求"路线的第三方插件**：[dsh-jailbreak：在请求边界改写出站请求的 DSH 破甲插件](dsh-jailbreak-在请求边界改写出站请求的DSH破甲插件.md)——它**不改宿主一行源码**，只在本插件进程里包一层 `fetch` 重写出站请求体（对五种端点形状生效），与 dsh-purge 的"改宿主文件"路线相对；**属敏感类别，本站仅记元数据与结构**。
+- **把某一垂直能力做成宿主插件的一例**：[OpenBiliClaw：本地私有的跨平台内容发现 Agent](OpenBiliClaw-本地私有的跨平台内容发现Agent.md)——它有独立的 **DSH 客户端插件**（`dsh-openbiliclaw`，注册 22 个 Agent Bridge 工具）；可对照"**宿主框架**"与"**把某一垂直能力做成宿主插件**"的分工。
+- **相关对照**：[dsh-TUI：官方首推的 DSH 全屏终端界面](dsh-TUI-DSH官方首推的终端界面插件.md)——把 DeepSeek Harness 搬进全屏终端：**像素鲸鱼头图、流式思考、上下文进度条、TPS 表、双击 Esc 回退**，并且只消费 DSH 公开导出。
+- **相关对照**：[dsh-market：把 1.2 万个插件装进 DSH 的可视化市场](dsh-market-DSH可视化插件市场.md)——一个「装进 DSH 里的插件市场」：浏览 1.2 万+ 社区插件、一键安装与更新，主题装完即热切换。
+- **相关对照**：[dsh-at-file：Codex 式 @文件引用，但已被官方内置取代](dsh-at-file-Codex式@文件引用的DSH插件.md)——在 DSH 输入框敲 `@` 就能检索工作区文件 / 目录，并把相对路径挂到提示词上**：只传路径不读内容，轻量且克制。
+- **相关对照**：[dsh-workspace-search：挂在 better-sidebar 里的 VS Code 式工作区搜索](dsh-workspace-search-DSH的工作区关键词搜索插件.md)——给 DSH Web GUI 补一个 VS Code 式搜索页**：按文件名与内容搜索，支持 include/exclude glob、正则与大小写开关，结果在 better-sidebar 内置编辑器里打开。
+- **相关对照**：[dsh-context-doctor：只读量化 DSH 每个请求背着的上下文注入物](dsh-context-doctor-DSH上下文注入审计插件.md)——一枚 DeepSeek Harness（DSH）**只读**审计插件：把 `AGENTS.md` 指令链、技能目录、工具 schema、MCP 工具面四项常驻注入物**逐项估成 token 成本**，检测重复段落与被遮蔽…。
+- **相关对照**：[graph-memory：给 Agent 的知识图谱记忆插件，用"摘要 + SPO 导航"接管上下文](graph-memory-给Agent的知识图谱记忆插件.md)——记录一个同时面向 DeepSeek Harness（DSH）与 OpenClaw 的**知识图谱记忆插件**：它不删 DSH 事件日志，而是接管"模型可见的历史面"——保留最近 N 轮、把旧历史归档，并自动召回带原文出处…。
+- **相关对照**：[dsh-dafeiyu：桌面常驻的大鱼 DSH 伴侣，用原生窗口显示真实任务状态](dsh-dafeiyu-桌面常驻的大鱼DSH伴侣.md)——记录一个由 DeepSeek Harness（DSH）插件启动、随 DSH 一起退出的**桌面原生伴侣**：透明、无边框、始终置顶，用 DSH 会话事件显示思考 / 查找 / 修改 / 执行 / 验证 / 等待确认 / …。
+- **相关对照**：[dsh-desktop：为 DeepSeek Harness 打造的插件化桌面端](dsh-desktop-为DeepSeek-Harness打造的插件化桌面端.md)——把上游 DeepSeek Harness（DSH）的本地 Web UI、Host 与插件系统封装进原生桌面应用——连桌面壳本身也按「插件」接入。
+- **相关对照**：[dsh-web：DeepSeek Harness 的 Web 插件聚合生态](dsh-web-DeepSeek-Harness的Web插件聚合生态.md)——一个把 DSH Web GUI 插上"全家桶"的插件生态：任务看板、梁神模式、智能体小队、实时浏览器视图、手机远程、SSH 运维、用量统计、皮肤……以 25 个 `@linxin666/dsh-*` 包按需挂载。
+- **相关对照**：[DSH-better-sidebar：可扩展的侧边栏底座](DSH-better-sidebar-可扩展的侧边栏底座.md)——给 DSH Web GUI 装一套"双工作台"：原生右侧栏 + 自绘底部面板，并把 `ctx.betterSidebar` 服务开给所有插件——社区插件可以往侧边栏注册自己的页面。
+- **相关对照**：[modsearch：给 DSH 补联网搜索的免费插件](modsearch-给DSH补联网搜索的免费插件.md)——记住三点：**默认免费**（Firecrawl keyless，1000 额度/月）、**免注册免 API key**、**多引擎自动故障转移**。
+- **相关对照**：[dsh-imagegen：DSH Web GUI 的 AI 生图插件](dsh-imagegen-DSH-Web-GUI的AI生图插件.md)——记住三点：它是 **DeepSeek Harness（DSH）Web GUI** 里的一枚**生图插件**（文生图 / 图生图 / 无限画布 / 电商套图 / 提示词反推 / 画廊）。
+- **相关对照**：[dsh-agent-teams：DSH 的多智能体协作插件](dsh-agent-teams-DSH的多智能体协作插件.md)——记住三点：它把**一个 DeepSeek Harness 会话**变成**队长（captain）+ 一群可续用的子智能体**。
+- **相关对照**：[dsh-usage-stats：DSH 用量热力图与 Token 看板](dsh-usage-stats-DSH用量热力图与Token看板.md)——一枚 DeepSeek Harness（DSH）社区插件：把持久化会话日志聚合成 GitHub 风格热力图、Token / 缓存命中 / 账户余额看板，并在设置页里管工作区别名。
+- **相关对照**：[dsh-computer-use：文本优先的后台电脑控制插件](dsh-computer-use-文本优先的后台电脑控制插件.md)——一枚给 DeepSeek Harness（DSH）用的**文本优先**电脑控制插件：用 Playwright/CDP 驱动 Chromium、用无障碍树（AX）+ Vision OCR 驱动 macOS，**后台定位到正…。
+- **相关对照**：[dsh-reverse-skill：把逆向与安全技能打包成 DSH 插件](dsh-reverse-skill-把逆向与安全技能打包成DSH插件.md)——把上游 `zhaoxuya520/reverse-skill` 的 **88 个 `SKILL.md`** 原样封装成一枚 DeepSeek Harness（dsh）Cordis 插件，随插件加载即可注册全部技能。
+- **相关对照**：[dsh-catgirl-plugin：省 token 的人格运行时插件](dsh-catgirl-plugin-省token的人格运行时插件.md)——记录一个把"猫娘人格"从 system prompt 挪到本地渲染层、再靠裁剪工具 schema 省 token 的 DSH 插件：**人格留在界面，智能留给模型**。
+- **相关对照**：[dsh-purge：上游即将删库的破甲插件全量镜像](dsh-purge-上游即将删库的破甲插件全量镜像.md)——记录**另一个 owner `mmparko`** 为"上游即将删库"的 `dsh-purge` 做的**全量镜像仓**（自述含全部分支 / 73 个 tag / 完整提交历史）。
+- **相关对照**：[fujiang-dsh：富江 DSH 本地破甲插件](fujiang-dsh-富江DSH本地破甲插件.md)——记录一个面向 Windows 的 DSH 本地破甲插件（内置提示词规则 + 双击批处理注入 / 卸载 + 环境自动准备）。
 
 ## 参考来源
 

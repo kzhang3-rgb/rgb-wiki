@@ -97,6 +97,7 @@ Bilibili（视频/音频/分享口令）、Bilibili TV（仅音频）、抖音�
 - **同为"下载工具"，定位不同**：[FluxDown：Rust 驱动的多协议下载管理器](FluxDown-Rust写的多协议下载管理器.md)——那是跨平台多协议管理器（AGPL-3.0、可自托管、含 API / CLI / MCP），本篇是视频 / 图文为主的网页应用（解析靠作者自建后端、自定义非开源许可）；一个面向"管理各类下载"，一个面向"取回某平台内容"。
 
 - **同为"把线上内容取回本地"，目标不同**：[icloud_photos_downloader：从 iCloud 下载全部照片的命令行工具](icloud_photos_downloader-从iCloud下载全部照片的命令行工具.md)——那是**从 iCloud 照片库同步到本地**的跨平台 CLI（MIT、命令名 `icloudpd`、可增量 / 持续监视）；本篇是**多平台媒体下载器**（解析靠作者自建后端）。可对照"**个人云端数据自持**"与"**公开平台内容取回**"。
+- **同为"多平台媒体下载器"，形态与许可不同**：[Ghost-Downloader-3：跨 Windows / macOS / Linux / Android 的多协议下载器](Ghost-Downloader-3-跨四平台的多协议下载器.md)——那是**桌面 App**（**GPL-3.0**、多协议 + 浏览器接管 + 本地引擎，站点侧含 YouTube / Bilibili / GitHub / HuggingFace）；本篇是**网页应用**（自定义非开源许可、解析靠作者自建后端、覆盖 23 个平台）。可对照"**桌面 App + 本地引擎**"与"**Web 应用 + 后端解析**"两条路线，以及两者许可边界与平台覆盖的差异。
 
 ## 参考来源
 

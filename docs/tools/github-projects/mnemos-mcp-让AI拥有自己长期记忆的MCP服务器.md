@@ -104,6 +104,8 @@ mnemos daemon uninstall --hours --write
 
 - **同为"给 AI 助手接的 MCP 服务器"，一个管记忆、一个管执行**：[ha-mcp：让 AI 助手配置与自动化 Home Assistant 的 MCP 服务器](ha-mcp-让AI助手配置与自动化HomeAssistant的MCP服务器.md)——本篇把**长期记忆**做成 MCP 服务，那篇把**智能家居平台的操作能力**暴露成 89 个工具；可对照"**给 Agent 记忆**"与"**给 Agent 手脚**"。
 - **同为"给 Agent 补长期记忆"但落点不同**：[claude-mem](claude-mem-给Agent跨会话持久记忆的插件.md)——那是装在编码 Agent 上的插件 + 本地 worker + observer，自动记录"Agent 做了什么"；本篇是独立 MCP 服务器、记忆用 Agent 自己的话写。
+- **同为"给 Agent 接一个 MCP 服务器"，对象不同**：[qmd：端上（on-device）混合检索的本地搜索引擎](qmd-端上混合检索的本地搜索引擎.md)——本篇把 **Agent 自己的记忆**做成 MCP 服务器（Agent 用自己的话写、跨会话带上）；那篇把**你的文档检索**做成 MCP 服务器（BM25 + 向量 + LLM 重排全本地，工具 `query` / `get` / `multi_get` / `status` / `metadata`）。可对照"**记忆**"与"**文档检索**"两种定位，以及两者都以**本地 SQLite** 为数据落点。
+- **相关对照**：[graph-memory：给 Agent 的知识图谱记忆插件，用"摘要 + SPO 导航"接管上下文](graph-memory-给Agent的知识图谱记忆插件.md)——记录一个同时面向 DeepSeek Harness（DSH）与 OpenClaw 的**知识图谱记忆插件**：它不删 DSH 事件日志，而是接管"模型可见的历史面"——保留最近 N 轮、把旧历史归档，并自动召回带原文出处…。
 
 ## 参考来源
 

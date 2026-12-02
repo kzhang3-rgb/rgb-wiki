@@ -73,6 +73,7 @@
 - **同属"用 AI 客户端管本地任务"的接口层**：[agentplay：把编码 Agent 的会话回放成"地图 + 时间线"的本地查看器](agentplay-把编码Agent会话回放成地图与时间线的本地查看器.md)——那是**只读的会话回放**，本篇的 **MCP server 是"可写"的**（能列出 / 添加 / 暂停 / 移除下载）；可对照"**给 Agent 的本地能力**"里"**只读观测**"与"**可写操作**"两种接口。
 
 - **同为"把远端内容取回本地"，数据来源不同**：[icloud_photos_downloader：从 iCloud 下载全部照片的命令行工具](icloud_photos_downloader-从iCloud下载全部照片的命令行工具.md)——那是**从 iCloud 照片库同步到本地**的跨平台 CLI（MIT、命令名 `icloudpd`、含 2SA/2FA 与会话管理）；本篇是**多协议下载管理器**。可对照"**私有云端账号数据**"与"**开放协议内容**"两类来源。
+- **同为"免费的 IDM 替代"取向，实现与覆盖平台不同**：[Ghost-Downloader-3：跨 Windows / macOS / Linux / Android 的多协议下载器](Ghost-Downloader-3-跨四平台的多协议下载器.md)——那是 **Python + PySide6** 的跨四平台 App（**GPL-3.0**、多协议 + 浏览器接管 + **Feature Packs** 插件生态、站点侧含 YouTube / Bilibili / GitHub / HuggingFace 加速，但**未提 MCP**）；本篇是**纯 Rust clean-room** 实现（**GPL-3.0**、**内置 MCP**、可无头跑 NAS）。可对照"**聚合现成引擎（libtorrent / yt-dlp / N_m3u8DL-RE / Kelpie）**"与"**从零 clean-room**"两种做法，以及两者在平台覆盖（含 Android vs 以 Windows / Linux 为主）与性能口径写法上的差异。
 
 ## 参考来源
 

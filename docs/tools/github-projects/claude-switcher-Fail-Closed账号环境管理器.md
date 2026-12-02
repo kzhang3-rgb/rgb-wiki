@@ -83,6 +83,7 @@
 - **同为"Claude 账号与环境"主题**：[CCBaga](CCBaga-Claude身份与浏览器环境管理工具.md)——那是管理本地 Claude 身份并校验本机浏览器环境，本篇是把环境审计做成启动前硬门禁并做多账号快照隔离；一个偏"身份与浏览器"，一个偏"网络环境与进程急停"。
 - **同为"Claude 账号与环境"主题**：[Claude-Guardian](Claude-Guardian-Claude账号防封与环境准备Skill.md)——那是给 Agent 用的环境准备与检查 Skill（含三档分级授权），本篇是给人用的桌面工具；可对照两种交付形态怎么处理同一类问题。
 - **它的 Pinned Routing 会盖过第三方分流规则**：[Shadowrocket-Rules](Shadowrocket-Rules-小火箭分流规则配置.md)——那是分流规则配置，本篇选择"不信任、不验证、直接置顶覆盖"规则库，可对照两种截然不同的路由治理取向。
+- **相关对照**：[cc-switch：多款编码 Agent 的统一桌面切换器](cc-switch-多款编码Agent的统一桌面切换器.md)——一句话值得记住的取舍：它把 Claude Code、Codex、Gemini CLI、OpenCode 等**十几款编码工具的 API 供应商配置、MCP / Skills / Prompts、会话与用量**收进**一个…。
 
 ## 参考来源
 

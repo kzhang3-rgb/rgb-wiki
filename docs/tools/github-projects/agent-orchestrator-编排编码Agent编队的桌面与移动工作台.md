@@ -75,6 +75,8 @@
 - **同为"把编码 Agent 收进一个控制平面"**：[t3code](t3code-把编码智能体收进一个控制平面.md)：本篇是带看板与 PR 流的编排工作台，那篇是把编码智能体收进一个控制平面，可对照"任务 → PR → 合并"回环的不同实现。
 
 - **同为"多 Agent 编排"，平台面不同**：[rakazo：开源的 Grok Bot 替代](rakazo-开源的Grok-Bot替代可自选模型与沙箱.md)——那是**多人群聊 + 子代理 + 自选沙箱**的 Agent 平台（Web / Electron / Expo）；本篇是**面向编码 Agent 编队的桌面与移动工作台**。可对照"**通用多人 Agent 平台**"与"**编码 Agent 编排**"。
+- **相关对照**：[cc-switch：多款编码 Agent 的统一桌面切换器](cc-switch-多款编码Agent的统一桌面切换器.md)——一句话值得记住的取舍：它把 Claude Code、Codex、Gemini CLI、OpenCode 等**十几款编码工具的 API 供应商配置、MCP / Skills / Prompts、会话与用量**收进**一个…。
+- **相关对照**：[dsh-agent-teams：DSH 的多智能体协作插件](dsh-agent-teams-DSH的多智能体协作插件.md)——记住三点：它把**一个 DeepSeek Harness 会话**变成**队长（captain）+ 一群可续用的子智能体**。
 
 ## 参考来源
 

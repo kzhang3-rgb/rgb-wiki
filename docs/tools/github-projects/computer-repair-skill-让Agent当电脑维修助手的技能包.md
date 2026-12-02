@@ -58,6 +58,7 @@
 - [Claude-Code-Game-Studios](Claude-Code-Game-Studios-把ClaudeCode变成游戏工作室的模板.md)：两者都是"**面向 Claude Code / 编码 Agent 的可安装内容包**"——本篇是**垂直领域 Skill**（电脑维修），那是**多 Agent 工作室模板**（游戏开发），可对照"单技能"与"整套多 Agent 体系"的差别。
 - [help-you-find-job](help-you-find-job-面向中国求职者的AI求职助手.md)：同为"**用 LLM 解决某个垂直场景**"，可对照"**Agent 技能形态**"（本篇）与"**Streamlit 应用形态**"两条落地路径。
 - [agent-skills](agent-skills-给AI编码Agent的生产级工程技能集.md)：同为"**给编码 Agent 的技能集**"，可对照两者在技能划分、验证与安全边界上的做法。
+- **相关对照**：[dsh-computer-use：文本优先的后台电脑控制插件](dsh-computer-use-文本优先的后台电脑控制插件.md)——一枚给 DeepSeek Harness（DSH）用的**文本优先**电脑控制插件：用 Playwright/CDP 驱动 Chromium、用无障碍树（AX）+ Vision OCR 驱动 macOS，**后台定位到正…。
 
 ## 参考来源
 

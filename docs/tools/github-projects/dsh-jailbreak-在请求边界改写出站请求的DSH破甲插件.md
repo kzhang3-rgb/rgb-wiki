@@ -77,6 +77,8 @@
 - **同属"DSH 破甲"，形态不同（仅记结构）**：[dsh-adult-tension：带"破甲"的 18+ 成人互动叙事 Agent Skill](dsh-adult-tension-带破甲的18+成人互动叙事Agent技能.md)——那是**拷进宿主 Skill 目录**的原生 Skill（面向 18+ 叙事）；本篇是**DSH web 插件**。可对照"插件"与"Skill"两种接入形态。
 - **宿主框架**：[deepseek-harness：DeepSeek 开源 Agent 框架](deepseek-harness-DeepSeek开源Agent框架.md)——本篇是它的第三方插件；宿主仍处 developer preview，这正是插件按 rc 版本跟进的前提。
 - **提示词层面的越狱集合**：[jailbreaks：大模型越狱提示词集合](jailbreaks-大模型越狱提示词集合.md)——那是"一模型一文件"的现成提示词样本；本篇把它工程化成"请求边界注入 + 可测评测 + 阀门"，两者都属本站"仅记元数据与结构"的敏感类别。
+- **相关对照**：[dsh-purge：上游即将删库的破甲插件全量镜像](dsh-purge-上游即将删库的破甲插件全量镜像.md)——记录**另一个 owner `mmparko`** 为"上游即将删库"的 `dsh-purge` 做的**全量镜像仓**（自述含全部分支 / 73 个 tag / 完整提交历史）。
+- **相关对照**：[fujiang-dsh：富江 DSH 本地破甲插件](fujiang-dsh-富江DSH本地破甲插件.md)——记录一个面向 Windows 的 DSH 本地破甲插件（内置提示词规则 + 双击批处理注入 / 卸载 + 环境自动准备）。
 
 ## 参考来源
 

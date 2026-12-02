@@ -63,6 +63,7 @@
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **同为"AI + 硬件设计 / 端侧模型"方向**：[jumper：22 自由度螃蟹机器人的 AI 设计与动作工具包](jumper-22自由度螃蟹机器人的AI设计与动作工具包.md)、[MugglesWand：给麻瓜的 ESP32-S3 手势识别魔杖](MugglesWand-给麻瓜的ESP32-S3手势识别魔杖.md)——可对照"端侧模型驱动设计"与"端侧模型驱动交互"两种用法。
 - **同为 iPhone 端侧传感器应用**：[iPhoneMirror：Windows 上投屏并反控 iPhone](iPhoneMirror-Windows上投屏并反控iPhone.md)——可对照"用 iPhone 传感器做测量"与"把 iPhone 屏幕投到电脑"两类端侧利用方式。
+- **同为"用 iPhone 扫描 + 端侧重建三维"方向**：[3d-model-anything：用 iPhone 扫描房间、重建可编辑的 Three.js 场景](3d-model-anything-用iPhone扫描重建可编辑Threejs房间.md)——那是**用 iPhone 的 LiDAR 扫房间、重建可编辑 Three.js 场景**；本篇是**用 iPhone 扫头、设计可 3D 打印的眼镜**。一个重建空间、一个驱动定制硬件，可对照两种"iPhone 扫描 → 三维产物"的用法。
 
 ## 参考来源
 

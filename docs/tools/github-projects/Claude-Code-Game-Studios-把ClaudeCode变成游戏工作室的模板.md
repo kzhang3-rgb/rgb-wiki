@@ -56,6 +56,7 @@
 - [computer-repair-skill](computer-repair-skill-让Agent当电脑维修助手的技能包.md)：两者都是"**面向 Claude Code / 编码 Agent 的可安装内容包**"——本篇是**多 Agent 工作室模板**（游戏开发），那是**单领域 Skill 集**（电脑维修），可对照"整套多 Agent 体系"与"聚焦单一垂直技能的技能包"两种规模。
 - [codex-chatgpt-web](codex-chatgpt-web-在Codex里用ChatGPT网页模型.md)：本篇面向 **Claude Code**，那是面向 **Codex** 的模型接入工具——可对照两家编码 Agent 的扩展生态与"换模型来源"的不同思路。
 - [agency-agents](agency-agents-326个AI专家角色的Agent定义库与多工具安装器.md)：同为"**用大量预定义 Agent 角色扩展编码助手**"的思路，可对照两者在"角色数量、组织层级与安装方式"上的取舍。
+- [pixelfx](pixelfx-244个像素特效与ClaudeCode技能.md)：同属"**用 Claude Code 做游戏**"的工具链——本篇是**一整套游戏开发流程模板**（Agent / Skill / Hook）；那是**一个专做像素特效的库 + 单个 Claude Code 技能**，可对照"**大而全流程**"与"**小而专资产**"两种游戏向技能形态。
 
 ## 参考来源
 

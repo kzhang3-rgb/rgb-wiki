@@ -69,6 +69,7 @@ npx skills add liseami/CCBaga --skill ccbaga-network --global
 - **同涉“浏览器环境 / 多身份隔离”，但落点不同**：[Safarier](safarier-原生macOS多配置隔离浏览器.md)——那是用 Apple 真实 WebKit 引擎做多配置隔离、内置 sing-box 的 macOS 浏览器；本篇是管理 Claude 身份与浏览器环境的工具。可对照“把隔离做进浏览器本体”与“从外部管理浏览器环境”两种做法。
 
 - **同属"账号身份与浏览器环境"，处理对象不同**：[google-qr-sms-helper：把 Google 扫码验证降级回短信验证的 Chrome 扩展](google-qr-sms-helper-把Google扫码验证降级回短信验证的Chrome扩展.md)——那篇是直接改动 Google 登录验证流程的浏览器扩展（属规避平台风控类，本库只记其元数据与结构）；本篇是管理 Claude 身份与校验本机浏览器环境。可对照"**特定验证环节怎么过**"与"**本地身份 / 环境是否干净**"。
+- **同属"浏览器环境 / 指纹"这条线**：[CloakBrowser：源码级改指纹的反检测 Chromium](CloakBrowser-源码级改指纹的反检测Chromium.md)——本篇是管理本地 Claude 身份与**校验本机浏览器环境读数**；那篇是**从二进制层面改写浏览器指纹**。可对照"**检测 / 核对环境读数**"与"**改写环境读数**"的对立两端。
 
 ## 参考来源
 

@@ -89,6 +89,7 @@
 - **同属"给 AI Agent 的浏览器"，但有无头内核自研之别**：[moli：为 AI Agent 打造的 Rust 无头浏览器](moli-为AI-Agent打造的Rust无头浏览器.md)——那是**自带的独立无头内核**（不依赖你既有的浏览器）；本篇是**你要日常使用、并与 Agent 共享的完整浏览器**。可对照"**独立执行层**"与"**共享宿主**"。
 - **同为"上手第一步就触碰你的浏览器数据"**：[bb-browser](bb-browser-把真实浏览器登录态给Agent当API的CLI与MCP.md)、[browser-use](browser-use-给AI用的浏览器自动化Python库.md) 的"接管已登录 Chrome"与本篇的"迁移 Chrome 数据"，**三者的权限与数据流向标注可合看**。
 - **同为"面向 Agent 的能力分发"**：[agent-skills：给 AI 编码 Agent 的生产级工程技能集](agent-skills-给AI编码Agent的生产级工程技能集.md)——本篇把浏览器能力以 **`ego-browser` skill**（`npx skills add citrolabs/ego-lite`）装进各 Agent 宿主，可对照"**技能如何注入 Agent**"这一层的做法。
+- **被具体应用嵌进来的下游一例**：[OpenBiliClaw：本地私有的跨平台内容发现 Agent](OpenBiliClaw-本地私有的跨平台内容发现Agent.md)——它 README 明确提到自定义网站采集会**托管 Ego Lite**；可对照"**给 Agent 用的浏览器底座**"如何被具体应用引用。
 
 ## 参考来源
 

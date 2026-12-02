@@ -73,6 +73,7 @@
 - [Chaty](Chaty-把本地开源模型用起来的私有桌面应用.md)：两者都把**本地开源模型塞进一个桌面应用**（聊天 / 生图 / 语音）；Chaty 是「私有本地模型工作台」（六类用途、GGUF / MLX），本篇是「AI 桌面伴侣 + 动态壁纸」，定位不同但**「本地优先 + 自备模型」的取舍一致**。
 - [qwen-image-local](qwen-image-local-在8GB显卡上本地跑Qwen-Image的桌面工具.md)：那份是**专门在 8 GB 显存上跑 Qwen-Image-2.1 的 Windows 桌面工具**；本篇的本地生图用的正是 **Qwen-Image-2.1（stable-diffusion.cpp）**——可对照「单一生图工具」与「把生图作为子能力的桌面应用」两种形态，**两者都受 Qwen Research License 非商用约束**。
 - [VoiceStudio](VoiceStudio-全本地运行的AI语音工作室与ElevenLabs替代.md)：那份是**全本地 AI 语音（克隆 / 配音 / 听写）桌面 App**；本篇含**唤醒词 / 本地语音识别与合成 / 声音克隆**——可对照「专门语音工作室」与「桌面伴侣内嵌语音」两种做法。
+- **相关对照**：[dsh-dafeiyu：桌面常驻的大鱼 DSH 伴侣，用原生窗口显示真实任务状态](dsh-dafeiyu-桌面常驻的大鱼DSH伴侣.md)——记录一个由 DeepSeek Harness（DSH）插件启动、随 DSH 一起退出的**桌面原生伴侣**：透明、无边框、始终置顶，用 DSH 会话事件显示思考 / 查找 / 修改 / 执行 / 验证 / 等待确认 / …。
 
 ## 参考来源
 

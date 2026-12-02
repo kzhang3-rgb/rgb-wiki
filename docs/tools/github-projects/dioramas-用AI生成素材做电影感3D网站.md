@@ -85,6 +85,7 @@ public/models/     optimized GLBs     docs/   engine guide, briefs, media
 - **同属"面向人 + Agent 的前端 / 设计工具"，一侧是素材、一侧是系统**：[astryx：Meta 内部长出的可定制设计系统](astryx-面向Agent的可定制开源设计系统.md)——那篇是**可定制的设计系统**（React 19 + StyleX、主题靠 CSS 变量、主张人和 Agent 用同一套工具），本篇是**用 AI 生成素材做 3D 网站**。可对照"**提供设计底座**"与"**生成视觉成品**"。
 
 - **同属"用 AI 素材做 3D 内容"，产物不同**：[prehistoric-animal-museum](prehistoric-animal-museum-面向幼儿的双语3D史前动物博物馆.md)：本篇用 AI 生成素材做电影感 3D 网站，那篇是面向幼儿的双语 3D 史前动物博物馆，可对照"通用 3D 站点"与"单一主题 3D 博物馆"。
+- **同为"Three.js 做 3D 网页 / 场景"，驱动方式不同**：[LinearAbiltyCastingThreeJS：用 Three.js + 手写 GLSL 搭的技能施法 VFX 沙盒](LinearAbiltyCastingThreeJS-Threejs与手写GLSL的技能施法VFX沙盒.md)——本篇靠 **AI 生成 3D 资产**做电影感站点（观感驱动、素材重）；那篇**零图像资产**、全靠几何 + 着色器实时生成（结构 / 算法驱动）。可对照"**素材组装**"与"**程序化实时**"两条路线。
 
 ## 参考来源
 

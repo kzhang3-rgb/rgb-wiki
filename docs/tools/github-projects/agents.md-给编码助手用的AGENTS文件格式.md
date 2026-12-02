@@ -78,6 +78,7 @@ pnpm run dev
 
 - **"给 AI 的静态说明"与"自动积累的动态记忆"之分**：[memorax-code：给 AI 编程助手加一层跨会话记忆的插件](memorax-code-给AI编程助手加跨会话记忆的插件.md)——`AGENTS.md` 是**人写的、随仓库走的静态指令文件**，那篇是**Agent 后台自动积累、需连云端的动态记忆**（其 Repo Memory 与 `AGENTS.md` 目的重叠）；可对照"**静态约定**"与"**动态记忆**"两条路线。
 - **把 `AGENTS.md` 当"精简本体"的一例**：[Ponytail：让 AI 编码像"最懒的资深开发"一样思考的技能](ponytail-让AI编码像最懒的资深开发一样思考的技能.md)——它的**精简版本体就是一份 `AGENTS.md`**（完整版是 `skills/ponytail/SKILL.md`）；可作"这份规则文件被真实项目怎么用"的样本。
+- **相关对照**：[dsh-context-doctor：只读量化 DSH 每个请求背着的上下文注入物](dsh-context-doctor-DSH上下文注入审计插件.md)——一枚 DeepSeek Harness（DSH）**只读**审计插件：把 `AGENTS.md` 指令链、技能目录、工具 schema、MCP 工具面四项常驻注入物**逐项估成 token 成本**，检测重复段落与被遮蔽…。
 
 ## 参考来源
 

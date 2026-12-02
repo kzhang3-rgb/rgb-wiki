@@ -58,6 +58,7 @@
 - [ai-memory](ai-memory-跨厂商编码Agent的长期记忆服务器.md)：同样面向"**跨厂商、多 harness 的编码 Agent 基建**"——那是**记忆与交接**，本篇是**模型/服务商路由**，可对照两者打破"单一 Agent/单一厂商锁定"的取舍。
 - [dashi-ppt-skill](dashi-ppt-skill-把文档生成可编辑PPT的Agent技能.md)：那是跑在这类 Agent 上的**技能**，本篇是**承载 Agent 的路由层**——可对照"**宿主层**"与"**能力层**"的分工。
 - [dontbemichael](dontbemichael-用现有订阅跑一屋子Agent的本地多Agent框架.md)：同为"**把已有订阅/免费额度用于多 Agent**"的思路，可对照两者在"套餐复用"与"多服务商路由"上的差异。
+- **相关对照**：[cc-switch：多款编码 Agent 的统一桌面切换器](cc-switch-多款编码Agent的统一桌面切换器.md)——一句话值得记住的取舍：它把 Claude Code、Codex、Gemini CLI、OpenCode 等**十几款编码工具的 API 供应商配置、MCP / Skills / Prompts、会话与用量**收进**一个…。
 
 ## 参考来源
 

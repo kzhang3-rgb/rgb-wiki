@@ -97,6 +97,7 @@ README 为 20 多个客户端分别给了装法（含 `claude mcp add playwright
 - **同为"给 Agent 的浏览器自动化"，交付形态不同**：[agent-browser：Vercel 出的、给 AI Agent 用的原生 Rust 浏览器自动化 CLI](agent-browser-给AI-Agent用的浏览器自动化CLI.md)——本篇是 **MCP 服务器 + Playwright**，那篇是 **Rust CLI**（自带 `snapshot` 元素引用、daemon、可接管真实 Chrome，也能以 `mcp` 子命令再包一层）。可对照"**MCP 封装**"与"**CLI 工具化**"。
 
 - **同为"给 AI 助手接的 MCP 服务器"，领域不同**：[ha-mcp：让 AI 助手配置与自动化 Home Assistant 的 MCP 服务器](ha-mcp-让AI助手配置与自动化HomeAssistant的MCP服务器.md)——本篇把**浏览器**以工具形式挂给客户端，那篇把**智能家居平台**（Home Assistant）的 89 个 `ha_*` 工具挂给客户端；可对照同一份 MCP 交付形态在不同域里怎么落地。
+- **同为"给 Agent / 自动化的浏览器"，一个走 Playwright、一个走源码级隐身**：[CloakBrowser：源码级改指纹的反检测 Chromium](CloakBrowser-源码级改指纹的反检测Chromium.md)——本篇是把 **Playwright** 封成 MCP 供 LLM 调用；那篇是**替换 Playwright 底层**的隐身 Chromium。可对照"**自动化协议层**"与"**浏览器本体改动层**"。
 
 ## 参考来源
 

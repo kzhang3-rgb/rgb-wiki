@@ -80,6 +80,7 @@
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **同为"开源模型仓库"，都强调"代码许可 ≠ 权重许可"**：[fish-speech：Fish Audio 的开源语音生成与克隆模型](fish-speech-Fish-Audio的开源语音生成与克隆模型.md)——那篇是**语音**模型（代码 FACL v1.0、S2-Pro 权重另按 Research License）；本篇是**视觉**关系模型（代码 AGPL-3.0-only、权重是 DINOv3 衍生、标注带 Gemma 条款）。两篇都可对照"**一个仓库里代码 / 权重 / 数据各挂不同许可**"的写法，以及"论文 + Hugging Face 权重 + 自建基准"这一形态。
 - **同为"把开源视觉模型落到本地 / 端侧"，路线不同**：[qwen-image-local：在 8 GB 显卡上本地跑 Qwen-Image 的桌面工具](qwen-image-local-在8GB显卡上本地跑Qwen-Image的桌面工具.md)——那篇是**面向小显存的图像生成 / 编辑桌面工具**（一次只载一个阶段、int8 权重）；本篇是**研究型关系预测模型**（PyTorch / TensorRT / ONNX-OpenVINO，另有浏览器 WebGPU·WASM demo）。可对照"**把模型塞进消费级硬件**"与"**提供多后端 + 浏览器演示的模型库**"两种落地。
+- **相关对照**：[Kornia：给 PyTorch 补上可微几何与可微图像处理的计算机视觉库](kornia-用于空间AI的几何计算机视觉库.md)——一句话概括：它是**构建在 PyTorch 之上的可微计算机视觉库**，把 1,200+ 个图像处理、几何视觉、特征匹配与相机模型算子做成**可在 GPU 上批处理、可反向传播**的 `nn.Module` / 函数，卖…。
 
 ## 参考来源
 

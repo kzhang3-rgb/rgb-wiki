@@ -76,6 +76,7 @@
 - **同为"给 Agent 补长期记忆"，承载方式不同**：[mnemos-mcp：让 AI 拥有自己长期记忆的 MCP 服务器](mnemos-mcp-让AI拥有自己长期记忆的MCP服务器.md)——那边是**独立 MCP 服务器**、记忆用 Agent **自己的话**写；本篇是**装在编码 Agent 上的插件 + 本地 worker + observer**，自动记录"Agent 做了什么"，可对照"记忆作为外部服务"与"记忆作为宿主插件"。
 - **同为"给 AI 补记忆"，出发点不同**：[memory-brain：AstrBot 的记忆与生活层](memory-brain-AstrBot记忆与生活层.md)——那边记的是**"用户与对话"**（事件/事实/反思等 + 遗忘治理），本篇记的是**"Agent 自己的会话活动"**；可对照"记用户"与"记自己"。
 - **都围绕"会话 / 上下文"**：[ccsessions：浏览与管理 Claude Code 会话的终端 UI](ccsessions-浏览与管理Claude-Code会话的终端UI.md)——那边是**查看/管理** Claude Code 会话的终端界面（看得见），本篇把会话活动**压缩成可注入的记忆**（用得上）；可对照"读会话"与"复用会话"。
+- **相关对照**：[graph-memory：给 Agent 的知识图谱记忆插件，用"摘要 + SPO 导航"接管上下文](graph-memory-给Agent的知识图谱记忆插件.md)——记录一个同时面向 DeepSeek Harness（DSH）与 OpenClaw 的**知识图谱记忆插件**：它不删 DSH 事件日志，而是接管"模型可见的历史面"——保留最近 N 轮、把旧历史归档，并自动召回带原文出处…。
 
 ## 参考来源
 

@@ -122,6 +122,7 @@ npm test               # 984 个测试
 - **同属"让 Agent 产出 SVG 图形"，产物取向不同**：[anatomy：做机器等距解剖插图的 Agent 技能](anatomy-做机器等距解剖插图的Agent技能.md)——那篇**用绘图库造等距机械实体图并做几何审计**（无穿透证明 + 线条端点检查）；本篇偏**手写 SVG 做常规图表并配零依赖 linter**。可对照"**一般图表**"与"**机制插图**"。
 
 - **同属"把位图 / 图形转成矢量"，路线不同**：[goku-image-to-svg-tool](goku-image-to-svg-tool-位图转SVG的Streamlit工具.md)：本篇让 Agent 手写可校验的 SVG 图表，那篇是把位图追踪成 SVG 的 Streamlit 工具，可对照"生成式画图"与"位图矢量化"。
+- **同为"让 Agent 产出图表的技能"，本篇静态、那篇交互**：[archify：把任何想法、计划或代码库变成可交互图表的 Agent 技能](archify-把任何想法变成可交互图表的Agent技能.md)——那篇让 Agent 产出 **typed JSON IR → 自包含交互 HTML**（10 种图表类型 + 原子化校验 + last-good 交付）；本篇让 Agent **手写可校验的 SVG**（静态、可 diff、无运行时、配 linter）。可对照"**静态矢量图表 + 规则检查**"与"**交互式 HTML + 全链路门禁**"。
 
 ## 参考来源
 

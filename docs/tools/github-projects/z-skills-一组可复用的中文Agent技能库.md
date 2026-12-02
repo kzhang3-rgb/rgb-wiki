@@ -56,6 +56,7 @@
 - [k12-teacher-skills](k12-teacher-skills-面向K12教师的Claude技能与评测.md)：同为"**面向 Agent Skills 的技能合集 + 内置评测**"，那条是**教育垂类的官方技能包（Apache-2.0）**，本篇是**中文通用工作流合集（无根许可证）**，可对照两种技能库在"授权与垂类"上的差别。
 - [svg-diagram](svg-diagram-手写SVG图表的Agent技能与linter.md)：其 `z-dongxi` / `z-life-trajectory` 同样走"**生成 SVG 图表 + 自检**"的路子，可对照两套 SVG 生成技能的实现取舍。
 - [Supervisor-Skills](Supervisor-Skills-把博导经验炼化成AI科研副导师技能.md)：同为"把一套经验沉淀成可按需安装的 Agent 技能"的案例，可对照"通用工作流"与"科研垂类"两种技能化思路。
+- **同为"中文 Agent 技能清单"**：[muse-skills：300 条中文 Muse 技能合集](muse-skills-300条中文Muse技能合集.md)——本篇是面向编码 / 通用 Agent 的**可复用技能库**（有 SKILL 结构）；那篇是面向普通人的**生活琐事指令合集**（纯文本）。可对照"**工程化技能包**"与"**生活化玩法清单**"两种组织方式。
 
 ## 参考来源
 

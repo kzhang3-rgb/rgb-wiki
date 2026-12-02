@@ -92,6 +92,7 @@ bb-browser site youtube/transcript VIDEO_ID
 - **都让 Agent 用上你的真实登录态，入口完全不同**：[ego-lite：给 AI Agent 用的、与用户并行的浏览器](ego-lite-给AI-Agent用的共享浏览器.md)——本篇是**把真实登录态当 API 的 CLI / MCP**（复用你正在跑的 Chrome）；ego lite 是**整只浏览器本体**，靠"**迁移 Chrome 数据**"把登录态带进自己的隔离 Space 给 Agent 用。可对照"**复用既有浏览器**"与"**换一只浏览器**"。
 
 - **同为"把能力交给 Agent"，封装对象不同**：[CLI-Anything：让所有软件都能被 Agent 驱动的 CLI 生成器](CLI-Anything-让所有软件都能被Agent驱动的CLI生成器.md)——那是**为有源码的软件自动生成 CLI**（Agent 原生、`--json` + `which` 供发现）；本篇是**把真实浏览器登录态当 API 的 CLI / MCP**。可对照"**软件 → CLI**"与"**浏览器会话 → 能力**"两条路线。
+- **同为"复用真实浏览器登录态"，用法不同**：[OpenBiliClaw：本地私有的跨平台内容发现 Agent](OpenBiliClaw-本地私有的跨平台内容发现Agent.md)——本篇把登录态封装成 **CLI / MCP** 给 Agent 调用的**通用底座**；那篇是把登录态用于"内容发现"的**具体应用**（README 明确提到会托管 Ego Lite）。两者是"**取数能力**"与"**上层玩法**"的关系。
 
 ## 参考来源
 

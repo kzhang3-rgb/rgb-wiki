@@ -67,6 +67,8 @@
 - **同属"DSH 插件"，激进程度不同**：[dsh-purge：给 DeepSeek Harness 打补丁的破甲与红队插件](dsh-purge-给DeepSeek-Harness打补丁的破甲与红队插件.md)——那篇**直接备份并替换 `@deepseek-ai/*` 包内文件**、按会话注入提示词；本篇走 **Cordis 标准插件形态**（`dsh.bundle` + `cordis.patch.yml`）挂在宿主外侧。可对照"**改宿主文件**"与"**按插件协议挂载**"两条路线的差异与风险。
 - **同属"DSH 生态的标准 Cordis 插件"，改造对象不同**：[dsh-client-ui-skin-claude：给 DSH Web 界面换上 Claude 风格皮肤](dsh-client-ui-skin-claude-给DSH-Web界面换上Claude风格皮肤.md)——它同样走 `dsh.bundle` + `cordis.patch.yml` 挂在宿主外侧，但加的是**外观（皮肤 / 字体）**而非**能力**。可对照"**加能力**"（`inject = ['tools']`）与"**改外观**"（重映射设计 token）两类 dsh 插件。
 - **同为"跑在 DSH 上的扩展"，规模相差很大**：[dsh-superagent：给一个 GitHub 仓库当"主动型编码 Agent"的 DSH 包](dsh-superagent-prototype-给一个GitHub仓库当主动型编码Agent的DSH包.md)——那同样是 `deepseek-ai` 官方、同样走 `cordis.patch.yml` 挂载，但它是**一整套自托管 Agent 系统**（独立 profile + 后台服务 + Web 面板 + Sources / Policy / Ticket / Executor），而本篇只是**给宿主加一项图片工具的单体小插件**。可对照"**一枚小插件**"与"**整装 bundle**"两种规模与风险面。
+- **相关对照**：[dsh-imagegen：DSH Web GUI 的 AI 生图插件](dsh-imagegen-DSH-Web-GUI的AI生图插件.md)——记住三点：它是 **DeepSeek Harness（DSH）Web GUI** 里的一枚**生图插件**（文生图 / 图生图 / 无限画布 / 电商套图 / 提示词反推 / 画廊）。
+- **相关对照**：[dsh-catgirl-plugin：省 token 的人格运行时插件](dsh-catgirl-plugin-省token的人格运行时插件.md)——记录一个把"猫娘人格"从 system prompt 挪到本地渲染层、再靠裁剪工具 schema 省 token 的 DSH 插件：**人格留在界面，智能留给模型**。
 
 ## 参考来源
 

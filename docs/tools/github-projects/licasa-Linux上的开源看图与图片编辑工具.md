@@ -64,6 +64,7 @@
 - [squoosh](squoosh-浏览器内的图片压缩工具.md)：同为图像处理工具，那篇是**浏览器内**用 WASM 压缩图片，本篇是 **Linux 桌面端**看图与轻量编辑，可对照"云端 / 浏览器内处理"与"本地原生应用"两条路线。
 - [slimdeer](slimdeer-自动调质的PNG与WebP图片压缩工具.md)：两者都围绕**现代图片格式**（PNG / WebP / JPEG / AVIF 等），那篇专注"自动调质压缩"，本篇专注"多格式查看与编辑"，可对照"压缩"与"查看"两类工具。
 - [ai-image-manager](ai-image-manager-本地优先的AI照片管理器.md)：同为"图片相关应用"，那篇是 **Windows 上的本地优先照片管理 + AI 检索**，本篇是 **Linux 上的看图 + 编辑**，可对照"管理 / 检索"与"查看 / 编辑"两种定位。
+- **相关对照**：[Hyprland：不依赖 wlroots、把平铺与外观一起自研的 Wayland 合成器](Hyprland-独立可定制的动态平铺Wayland合成器.md)——一句话记住它的取舍：Hyprland 是一个 **100% 独立**的动态平铺 Wayland 合成器，README 明确它**不用 wlroots、libweston、kwin、mutter**，而是自己实现合成、动画…。
 
 ## 参考来源
 

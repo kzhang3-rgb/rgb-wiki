@@ -100,6 +100,8 @@ DSH_BETA_TOKEN_FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon
 - **同为"系统级权限 + 远程 / 本地操控"，风险标注写法可对照**：[crossdesk](crossdesk-轻量跨平台远程桌面与MCP远控服务端.md)——本篇记录手机侧的无障碍 / Shizuku 等系统权限与数据流向，那边记录"键鼠输入发往远端"以及"Agent 拿到桌面操作权"这类权限（且作者主动声明防护边界：能读同用户进程 / 文件的 Agent 不受其隔离）；两篇合看可整理出一份"系统级操控类项目的权限与隐私标注清单"。
 - **同属"安卓 + ADB 涉及系统级权限"，风险面不同**：[Android DEX：把安卓应用搬进桌面窗口的闭源镜像工具](Android-Dex-把安卓应用投到桌面的闭源镜像工具.md)——本篇是**在手机本机跑引擎 / 遥控电脑 dsh**（开源 AGPL-3.0、默认开匿名使用统计），那篇是**闭源工具经 ADB 把手机投到桌面**并主推"规避反作弊识别"的手游宏；两篇都该先看清"权限范围 + 数据流向"，但那篇另多一层"闭源不可审计 + 手游宏封号"的风险。
 - 索引位置：[GitHub 项目收藏](README.md)。
+- **相关对照**：[dsh-dafeiyu：桌面常驻的大鱼 DSH 伴侣，用原生窗口显示真实任务状态](dsh-dafeiyu-桌面常驻的大鱼DSH伴侣.md)——记录一个由 DeepSeek Harness（DSH）插件启动、随 DSH 一起退出的**桌面原生伴侣**：透明、无边框、始终置顶，用 DSH 会话事件显示思考 / 查找 / 修改 / 执行 / 验证 / 等待确认 / …。
+- **相关对照**：[dsh-desktop：为 DeepSeek Harness 打造的插件化桌面端](dsh-desktop-为DeepSeek-Harness打造的插件化桌面端.md)——把上游 DeepSeek Harness（DSH）的本地 Web UI、Host 与插件系统封装进原生桌面应用——连桌面壳本身也按「插件」接入。
 
 ## 参考来源
 

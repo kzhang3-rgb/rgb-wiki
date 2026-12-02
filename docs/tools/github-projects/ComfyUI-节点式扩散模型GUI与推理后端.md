@@ -73,6 +73,7 @@ README 把 ComfyUI 讲成三件事：**节点图界面 + 高效本地推理 + �
 - **本仓库的一个扩展节点套件**：[ComfyUI-MiniMaxH3：Easy-MiniMaxH3 视频节点套件](ComfyUI-MiniMaxH3-Easy-MiniMaxH3视频节点套件.md)——主仓库 `comfy_extras/nodes_minimax_h3.py` 之类能力可与之对照，属"主仓库 vs 周边套件"的关系。
 - **在低显存上跑绘图的另一路线**：[qwen-image-local：在 8GB 显卡上本地跑 Qwen-Image 的桌面工具](qwen-image-local-在8GB显卡上本地跑Qwen-Image的桌面工具.md)——它把特定模型封装成桌面工具，ComfyUI 则提供通用节点图；可比较"专用小工具"与"通用引擎"的取舍。
 - **把 ComfyUI 当成画布上的一个渠道的上层工作台**：[infinite-canvas：集画布 / 导演台与生图 / 视频的开源 AI 创作工作台](infinite-canvas-集画布导演台与生图视频的开源AI创作工作台.md)——它 README 自述**新增 RunningHub 与 ComfyUI 工作流渠道、并做了 ComfyUI Bridge（设备注册 / 工作流发现 / 任务恢复 / 本机预览）**，把 ComfyUI 工作流接进自己的画布节点。可对照"**面向画布的工作台**"与"**被它调用的节点图引擎 / 推理后端**"的上下游关系（两者都以"节点 + 连线"组织，但一个是创作界面、一个是推理内核）。
+- **相关对照**：[dsh-imagegen：DSH Web GUI 的 AI 生图插件](dsh-imagegen-DSH-Web-GUI的AI生图插件.md)——记住三点：它是 **DeepSeek Harness（DSH）Web GUI** 里的一枚**生图插件**（文生图 / 图生图 / 无限画布 / 电商套图 / 提示词反推 / 画廊）。
 
 ## 参考来源
 

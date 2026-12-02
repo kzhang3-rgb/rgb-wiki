@@ -84,6 +84,8 @@
 - **同属"DSH 生态的标准 Cordis 插件"，改造对象不同**：[dsh-pixluna：把 PixLuna 图片能力移植成 DSH 插件的图像工具](dsh-pixluna-把PixLuna图片能力移植成DSH插件的图像工具.md)——那篇给宿主**加"能力"**（模型可调用的工具，`inject = ['tools']`）；本篇给宿主**换"外观"**（重映射设计 token 的皮肤）。可对照"**加能力**"与"**改外观**"两类插件。
 - **它在插件生态里的位置**：[dsh-plugins-store：DSH 插件市场](dsh-plugins-store-DSH插件市场.md)——那是**"有哪些 dsh 插件"的目录**（收集、分类、隔离验证、定时同步），本篇是这类目录可能收录的**某一枚具体插件**。一个回答"有什么"，一个回答"这一枚是什么"。
 - **同为"给现成 AI 编码客户端做界面层定制"，侵入性相反**：[antigravity2-cn：给 Antigravity 2.0 做零依赖中文汉化的注入包](antigravity2-cn-给Antigravity-2.0做零依赖中文汉化的注入包.md)——那是给 Antigravity **换"语言"（解包重写 `app.asar` 的汉化）**、直接改官方闭源客户端安装包（可一键还原）；本篇是给 DeepSeek Harness **换"外观"（重映射设计 token 的皮肤）**、作为插件挂载、不改宿主源码。可对照"**注入式汉化**"与"**插件式换皮**"两类客户端定制的侵入性差异。
+- **相关对照**：[dsh-usage-stats：DSH 用量热力图与 Token 看板](dsh-usage-stats-DSH用量热力图与Token看板.md)——一枚 DeepSeek Harness（DSH）社区插件：把持久化会话日志聚合成 GitHub 风格热力图、Token / 缓存命中 / 账户余额看板，并在设置页里管工作区别名。
+- **相关对照**：[dsh-catgirl-plugin：省 token 的人格运行时插件](dsh-catgirl-plugin-省token的人格运行时插件.md)——记录一个把"猫娘人格"从 system prompt 挪到本地渲染层、再靠裁剪工具 schema 省 token 的 DSH 插件：**人格留在界面，智能留给模型**。
 
 ## 参考来源
 
