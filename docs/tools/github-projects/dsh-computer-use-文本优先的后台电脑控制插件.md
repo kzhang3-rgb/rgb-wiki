@@ -79,6 +79,7 @@
 - **同属"给 computer-use Agent 的驱动与沙箱"，落点不同**：[cua：面向计算机操作 Agent 的驱动与沙箱](cua-面向计算机操作Agent的驱动与沙箱.md)——那篇是**通用的计算机操作驱动 / 沙箱**；本插件是**绑定 DSH 的 Mac 端 computer use**（后台不抢指针 + 私有 SkyLight 路径）。可对照"**通用底座**"与"**宿主专用能力**"两种定位。
 - **同属"让 Agent 操作电脑 / 修电脑"，目标相反**：[computer-repair-skill：让 Agent 当电脑维修助手的技能包](computer-repair-skill-让Agent当电脑维修助手的技能包.md)——那是一个**诊断 / 修复导向**的技能包；本插件是**操作导向**的驱动层。可对照"**让 Agent 用电脑**"与"**让 Agent 修电脑**"两种用途。
 - **相关对照**：[agent-desktop：给 AI Agent 用的桌面操作 CLI](agent-desktop-给AI-Agent用的桌面操作CLI.md)——一句话值得记住的取舍：它让 AI Agent **不用截图、不做像素匹配**就能操作桌面 App——把操作系统的**无障碍树（accessibility tree）**读成 JSON，给**每个可操作元素一个 ref**…。
+- **同为"给 Agent 的操作层"，本篇管桌面、那篇管手机**：[pinky](pinky-让任意MCP-Agent操作iPhone与安卓手机.md)——本篇是**绑定 DSH、仅 macOS、后台不抢指针**的电脑控制插件；那篇是**跨三平台、面向 iPhone / Android 的 MCP 网关**，且把审批放在 Agent 之外的网关里。可对照"操作本机桌面"与"操作真实手机"两类权限面。
 
 ## 参考来源
 

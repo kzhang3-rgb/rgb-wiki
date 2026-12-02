@@ -122,6 +122,7 @@ sudo bash /tmp/linux-router-install.sh uninstall --purge-data
 - **都涉及"本机网络 / 分流配置"，层面不同**：[Shadowrocket-Rules：小火箭分流规则配置](Shadowrocket-Rules-小火箭分流规则配置.md)——那篇是**代理分流规则**（客户端侧策略），本篇是**设备侧网络栈管理**（NetworkManager / 热点 / LAN 网段）。**想搭一台"能自己管网络的家用网关"时，两篇分别覆盖"上面跑什么代理规则"和"底下这台机器怎么管网"。**
 
 - **同属"软路由 / 网关"主题，层面不同**：[Custom_OpenClash_Rules](Custom_OpenClash_Rules-面向OpenClash的配置规则与覆写资源.md)——那篇在 **OpenWrt + OpenClash** 上给成套配置 / 规则 / 覆写模块（"**上面跑什么代理规则**"）；本篇是"**把 Debian 设备变成网关**"的设备侧网络栈管理。两篇合看可覆盖"设备怎么管网"与"网上跑什么分流"。
+- **同为"路由器相关"，层次不同**：[gl-country：GL iNet 路由器改区域码的教程仓库](gl-country-GL-iNet路由器改区域码教程.md)——那是对**成品路由器做固件级区域码改写**的单文件教程（无源码、无许可证）；本篇是**把 Debian / Armbian 设备做成路由器**的软件项目（有源码、有测试、有明确的风险提示结构）。可对照"改造成品设备"与"自建路由器系统"。
 
 ## 参考来源
 

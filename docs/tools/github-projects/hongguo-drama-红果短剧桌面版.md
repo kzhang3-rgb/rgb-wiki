@@ -100,6 +100,7 @@
 - **同为"短剧客户端"，端与许可不同**：[HGhubX：从 HGhub 分叉出的跨平台短剧客户端](HGhubX-从HGhub分叉出的跨平台短剧客户端.md)——那是 **Tauri 2 跨平台短剧客户端**（含 iOS；PolyForm Noncommercial、禁商用；是 `Minireel/HGhub` 的 fork）；本篇是**围绕红果单一平台的 Electron 桌面客户端**（GPL-3.0，含下载 / NAS 落库 / 弹幕归档）。可对照"跨平台 + 播放"与"单一平台 + 下载归档"两种侧重及许可状态。
 
 - **同名同题材、维护方与形态不同**：[hongguo-desktop-releases：红果短剧电脑版的发行与反馈仓库](hongguo-desktop-releases-红果短剧电脑版发行与反馈仓库.md)——那是**无源码、无许可证的发行仓库**（只发 Windows / Mac / TV 安装包与更新包，Windows 包未配置发布者代码签名）；本篇是 **GPL-3.0 的 Electron 源码项目**（源码可见、含下载与 NAS 落库）。同名不同源，可对照"**开源可审计**"与"**闭源二进制分发**"，也提醒"红果短剧桌面版"这个名字下不止一个项目。
+- **同为"红果第三方客户端"，端与授权不同**：[open-apex-drama：Flutter 写的红果第三方短剧客户端（Android / iOS / Windows / macOS）](open-apex-drama-Flutter多端第三方短剧客户端.md)——那是 **Flutter 四端播放客户端**（经 `openhongguo` SDK 取流、AGPL-3.0）；本篇是 **Electron 桌面单端**客户端（GPL-3.0，含下载 / NAS 落库 / 弹幕归档）。可对照"四端播放"与"桌面 + 下载归档"两种侧重。
 
 ## 参考来源
 

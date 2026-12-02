@@ -89,6 +89,8 @@
 
 - **同属"自托管把本机能力串出去"，方向不同**：[Sunshine](Sunshine-自托管的Moonlight游戏串流主机.md)：本篇是远程桌面 / 远控服务端，那篇是自托管的 Moonlight 游戏串流主机，可对照"控桌面"与"串流游戏"两类自托管远控。
 - **同为"自托管的远程画面 / 串流"**：[Vibepollo](Vibepollo-AI增强的Sunshine串流主机fork.md)——那是 **Moonlight 生态的游戏串流主机**（GPL-3.0，AI 重写分支），本篇是**通用远程桌面 + MCP 远控**；可对照"串流游戏"与"控桌面"两类自托管远控的取舍。
+- **同为"桌面客户端 + MCP 服务端 + 用户先授权"，操控对象换成手机**：[pinky](pinky-让任意MCP-Agent操作iPhone与安卓手机.md)——本篇把**远端桌面的键鼠与画面**交给 Agent，模型只能连用户已授权的设备别名；那篇把**iPhone / Android 的屏幕与输入**交给 Agent，付款 / 发送 / 删除由 Pinky 网关扣住等人批准、Agent 无自批接口。两篇可对照"给 Agent 的权限面"如何拆成"可观察 / 可操作 / 必须人批"三层。
+- **同为"把一边的屏幕搬到另一边"，本篇是远控、那篇是桌面化**：[Open Android DeX](open-android-dex-把安卓手机变成桌面并跑Ubuntu与Docker.md)——那篇用 **ADB + scrcpy** 把安卓应用变成电脑上的独立窗口，并附带 proot Ubuntu / QEMU Docker；本篇是**桌面↔桌面**的实时远控 + MCP。可对照"**把手机变成桌面**"与"**远控一台桌面**"两类形态。
 
 ## 参考来源
 

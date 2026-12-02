@@ -76,6 +76,7 @@
 - **同属 computer-use 赛道，路线与体量不同**：[cua：面向计算机操作 Agent 的驱动与沙箱](cua-面向计算机操作Agent的驱动与沙箱.md)——那边是**驱动 + 沙箱 + VM + SDK + 小模型 + 基准**的大 monorepo（另有分层许可）；本篇是**只管感知与动作的轻 CLI + C 库**，许可是单一 Apache-2.0。可对照"**基础设施套件**"与"**单一驱动原语**"。
 - **同为"后台、不抢前台"的桌面控制**：[dsh-computer-use：文本优先的后台电脑控制插件](dsh-computer-use-文本优先的后台电脑控制插件.md)——那篇是**面向 DSH、仅 macOS、含私有 API 的插件**；本篇是**跨三平台、以无障碍树为主**的通用 CLI。可对照"**插件形态**"与"**独立 CLI + MCP**"。
 - **相关对照**：[Hyprland：不依赖 wlroots、把平铺与外观一起自研的 Wayland 合成器](Hyprland-独立可定制的动态平铺Wayland合成器.md)——一句话记住它的取舍：Hyprland 是一个 **100% 独立**的动态平铺 Wayland 合成器，README 明确它**不用 wlroots、libweston、kwin、mutter**，而是自己实现合成、动画…。
+- **同为"让 Agent 操作真实设备"，对象从桌面换成手机**：[pinky](pinky-让任意MCP-Agent操作iPhone与安卓手机.md)——本篇用无障碍树 + ref 驱动桌面 App；那篇用 MCP 网关驱动 iPhone / Android 的截图、点按、输入、文件与 App 安装，并把付款 / 发送 / 删除扣在网关里等人批准。可对照"桌面自动化"与"手机自动化"在感知方式与安全边界上的差异。
 
 ## 参考来源
 

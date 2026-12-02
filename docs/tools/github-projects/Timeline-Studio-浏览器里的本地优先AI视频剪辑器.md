@@ -61,6 +61,7 @@
 - [capcut-cli](capcut-cli-直接读写剪映草稿的命令行剪辑工具.md)：走"**直接读写剪映草稿**"的 CLI 路线，与本篇"自建工程格式 + 自建时间线"是两种不同思路。
 - [OpenMontage](OpenMontage-把AI编码助手变成视频制作工作室.md)、[adu-motion-video](adu-motion-video-阿杜的AI剪辑模板技能与MotionGit开放格式.md)、[video-shotcraft](video-shotcraft-用Remotion做电影感产品宣传片的视频技能.md)、[autoclip](autoclip-把一个链接剪成多平台短视频的桌面工具.md)：同为"**让 AI / Agent 做视频**"的技能或工具，可放在一起比较各自切入的工作流。
 - [openmotion](openmotion-复刻参考视频的开源动效视频工作室.md)：同为"**由 Agent 驱动的视频创作**"，那篇是**以复刻参考片为目标的全栈工作台**（Studio + 后端 + 队列 + 云端 MCP + 素材库），本篇是**浏览器内、以可编辑时间线为中心的剪辑器 + Agent Skill**；可对照"**整栈工作台**"与"**本地优先浏览器剪辑器**"两种落地形态。
+- [neonclipping](neonclipping-贴链接本地剪出带字幕竖屏短视频.md)：同为**本地优先、素材不上传的视频工具**，那篇是**自动挑高光 + 竖屏切片的一条龙本机服务**（启发式 + 本地小模型，AGPL-3.0）；本篇是**可反复改的浏览器多轨时间轴**。可对照"**跑完即交付**"与"**人工精修工程**"。
 
 ## 参考来源
 

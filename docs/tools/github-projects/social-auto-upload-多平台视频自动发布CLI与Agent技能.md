@@ -126,6 +126,7 @@ sau dayu upload-article --account creator --title "标题" --content-file exampl
 - **Agent 宿主**：[openclaw：自托管个人 AI 助手](openclaw-自托管个人AI助手.md)——本项目 README 把 OpenClaw 与 Codex、Claude Code 并列为 Skill 的首选运行环境；可对照"通用 Agent 宿主 + 领域 Skill"的分工方式。
 - 索引位置：[GitHub 项目收藏](README.md)。
 - **都做"多平台发布"，路线相反**：[Y2A-Auto：把 YouTube 视频自动搬运到 AcFun 与 bilibili](Y2A-Auto-把YouTube视频自动搬运到AcFun与bilibili.md)——本篇用**浏览器自动化 + 本地会话**绕开各家 API 的审核门槛、覆盖 17 个平台；那篇用**平台 Cookie / 扫码登录 + 自建 Web 后台**，只做 YouTube → AcFun/bilibili 这一条链。可对照"**通用发布层**"与"**单条搬运链**"。
+- **同为"本地会话驱动多平台发布"，形态不同**：[mdldm-maitian：自媒体多平台发布中控与数据看板](mdldm-maitian-自媒体多平台发布中控与数据看板.md)——本篇是**统一 CLI + Agent Skill 的通用发布层**；那篇是**面向个人创作者的一体化中控**（发布 + 数据 + 复盘 + 飞书 + 大屏，国内四家只填写不发布）。可对照"**通用工具**"与"**带运营闭环的工作台**"；两篇均属账号自动化边界，本库只记结构不写步骤。
 
 ## 参考来源
 

@@ -65,6 +65,7 @@
 - 索引位置：[论文收藏](README.md)。
 - **第 7 章"自回归分解"所依赖的骨架**：[Attention Is All You Need：用纯自注意力取代循环与卷积的 Transformer](Attention-Is-All-You-Need-纯自注意力取代循环与卷积的Transformer.md)——那是提出 Transformer 的原始论文（arXiv 1706.03762，NeurIPS 2017）。本篇按数学依赖关系组织模型族，那篇给的是架构与复杂度论证，可对照"模型族的关系图"与"具体架构"两个层次。
 - **同为"打数学底子"的中文教材**：[Foundations-of-LLMs：大模型基础教材](../tools/github-projects/Foundations-of-LLMs-大模型基础教材.md)——那本六章覆盖语言模型到大模型、Prompt、参数高效微调、模型编辑与 RAG，偏"系统讲解 + 前沿导览"；本篇只讲生成式模型的数学推导，范围更窄。两本都用 PDF 分发且都限制较为严格（那本是 CC BY-NC-ND 4.0），引用时都需先确认协议。
+- **把扩散 / 流匹配用到具体编辑系统**：[SIA：从一对前后图里选择要迁移的编辑](SIA-从一对前后图里选择要迁移的编辑.md)——那篇用 FLUX.2-Klein + flow-matching 训练 LoRA，并在去噪过程与文本嵌入两处做 token 级编辑抑制；本篇给的是从 PCA、VAE 到扩散 / 流模型的数学推导。可对照"生成式模型的统一底子"与"可控编辑的工程取舍"。
 
 ## 参考来源
 

@@ -94,6 +94,8 @@ README 目录里另有 **AI Agents、Flags、Output Behavior、Platforms、Succe
 - **系统运维与网络排查类**：[WSL](WSL-Windows上的Linux子系统.md)、[cloudflared](cloudflared-Cloudflare隧道客户端.md)。
 - **"给 AI agent 用"的 CLI 设计对照**：[cli-anything-tdx-tq](cli-anything-tdx-tq-通达信TQ命令行工具.md)（同为 Go CLI、同样把"给 agent 用的 JSON"当一等输出）。
 - **同为"不依赖外部服务的本地 CLI"**：[postcat](postcat-终端里的键盘优先HTTP调试TUI.md)——那是终端里的键盘优先 HTTP 调试 TUI（本地工作区、无账号）；两者功能不同，可对照纯本地 CLI 的取舍。
+- **同为"看进程与端口"的工具，形态不同**：[Procexp-Mac：微软 Sysinternals 的 macOS 原生进程浏览器](Procexp-Mac-微软Sysinternals的macOS原生进程浏览器.md)——那是 **macOS 图形化进程浏览器**（进程树、句柄 / 模块 / 线程、签名与系统图表，可带 root helper）；本篇是**命令行侧**追踪"某进程 / 端口 / 容器是怎么起来的"。可对照"桌面全量观察"与"终端溯源取证"。
+- **同为"看进程与端口"，一个溯源、一个诊断**：[Argus](Argus-用Rust与GPUI重写的Windows任务管理器.md)——那篇是 **Windows 图形化任务管理器替代**（历史回溯、文件占用、按端口查连接并断开、服务与启动项）；本篇是**命令行侧**回答"这东西是怎么起来的"。可对照"终端取证"与"桌面诊断台"两种定位。
 
 ## 参考来源
 

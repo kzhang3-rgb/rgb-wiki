@@ -66,6 +66,7 @@
 - **同为"在 iPhone 上跑另一套系统"，形态不同**：[Henge：在 iPhone 和 iPad 上模拟 macOS](Henge-在iPhone和iPad上模拟macOS.md)——那篇模拟 **macOS**、**JIT 必需**；本篇跑 **ARM64 Linux 用户态**、**JIT 可选**。两篇同属"iOS 侧载 / JIT"类别，可对照"模拟 vs 兼容层""JIT 必需 vs 可选"。
 - **同为"在受限平台上运行另一套系统"**：[VirtualIntelMacOnAppleSilicon：在 Apple 芯片上跑 Intel 版 macOS](VirtualIntelMacOnAppleSilicon-在Apple芯片上跑Intel版macOS.md)——可对照"虚拟化 / 模拟 / 用户态兼容层"三种不同层级。
 - **同为终端 / 远程接入取向**：[apkstart：Windows 上双击即装的安卓应用运行器](apkstart-Windows上双击即装的安卓应用运行器.md)、[iPhoneMirror：Windows 上投屏并反控 iPhone](iPhoneMirror-Windows上投屏并反控iPhone.md)——可对照"手机 × 电脑"两类互联做法。
+- **同为"在手机上跑 Linux 用户态"，宿主与桌面化程度不同**：[Open Android DeX](open-android-dex-把安卓手机变成桌面并跑Ubuntu与Docker.md)——那篇在 Android 上用 **proot** 跑 Ubuntu 24.04 XFCE，并把它接进桌面窗口、附带 QEMU Docker 与浏览器远程访问；本篇是在 **iPhone** 上跑 ARM64 Linux 用户态。可对照"无 root / 无越狱"约束下两端的运行时与可用性边界。
 
 ## 参考来源
 

@@ -57,6 +57,7 @@
 - [codex-with-chatgpt](codex-with-chatgpt-把ChatGPT当规划大脑接给Codex.md)：同为"给编码 Agent 加控制 / 规划层"的思路——那条路是**用 ChatGPT 网页版当规划大脑、只读 MCP 桥接**，本篇是**把本机 Agent 收进统一控制面 + 多端审批**，可对照两者在"思考端"上的不同取舍。
 - [paseo](paseo-编排多个编码Agent的桌面与移动开发环境.md)：同为"**桌面 + 移动编排多个编码 Agent**"的开发环境，可对照两者在"本地多 Agent 编排"上的做法。
 - [agent-orchestrator](agent-orchestrator-编排编码Agent编队的桌面与移动工作台.md)：同样是编排编码 Agent 编队的桌面工作台，可对照"控制面"与"编队编排"两种定位。
+- **同为"把 Git 与 worktree 摆进审阅界面"，服务对象不同**：[FoldGit](FoldGit-原生macOS的Git客户端与代码文档阅读器.md)——本篇是**编码 Agent 控制平面**（每线程独立 worktree，界面里 review diff、commit / push / 开 PR）；那篇是**人用的原生 macOS Git 客户端**（仓库分组、工作树、提交 / 目录双视角、Markdown 预览）。可对照"Agent 跑完顺手审"与"人专门开窗审"两种工作流。
 
 ## 参考来源
 

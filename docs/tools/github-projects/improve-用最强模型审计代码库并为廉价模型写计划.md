@@ -87,6 +87,7 @@ plans/        →  001-fix-n-plus-one.md       （自包含的规格文件）
 ## 相关笔记
 
 - 索引位置：[GitHub 项目收藏](README.md)。
+- **同为"审 AI 改动的 diff"，一个派 Agent、一个给人看**：[FoldGit](FoldGit-原生macOS的Git客户端与代码文档阅读器.md)——本篇让廉价 executor 在一次性 worktree 里改代码、由更强模型按 diff 审并打回；那篇是**人**在原生客户端里逐块暂存、逐版本读文档。可对照"模型审模型"与"人审模型"两条链路。
 
 ## 参考来源
 

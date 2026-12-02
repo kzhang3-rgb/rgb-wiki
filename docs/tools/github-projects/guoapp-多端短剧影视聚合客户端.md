@@ -80,6 +80,7 @@
 - **同为"多端短剧 / 影视客户端"，站源形态不同**：[HGhubX：从 HGhub 分叉出的跨平台短剧客户端](HGhubX-从HGhub分叉出的跨平台短剧客户端.md)——那是 **Tauri 2 多端短剧客户端**（PolyForm Noncommercial、禁商用；是 `Minireel/HGhub` 的 fork）；本篇是 **Flutter 多端 + 多站源**、站源为**编译期 Go provider**（无许可证）。可对照"多站源聚合"与"聚焦短剧"，以及许可状态差异。
 
 - **同为"红果短剧客户端"，形态与许可不同**：[hongguo-desktop-releases：红果短剧电脑版的发行与反馈仓库](hongguo-desktop-releases-红果短剧电脑版发行与反馈仓库.md)——那是**只发 Windows / Mac / TV 安装包的闭源发行仓库**（无许可证、无源码）；本篇是 **Flutter 多端 + 多站源的源码项目**（同样无许可证）。可对照"**单平台多端二进制发行**"与"**多端多源源码**"，以及许可状态差异。
+- **同为"Flutter 多端短剧客户端"，取流结构与许可不同**：[open-apex-drama：Flutter 写的红果第三方短剧客户端（Android / iOS / Windows / macOS）](open-apex-drama-Flutter多端第三方短剧客户端.md)——那是**聚焦红果单平台、经 `openhongguo` SDK 取流**的 Flutter 四端客户端（AGPL-3.0，源码公开且有测试与 CI）；本篇是**多站源聚合**（站源为编译期 Go provider、无许可证）。可对照"单平台深做 + 开源许可"与"多源聚合 + 许可真空"。
 
 ## 参考来源
 

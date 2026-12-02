@@ -62,6 +62,7 @@
 - [Linux-Router](Linux-Router-把Debian设备变成路由器的Web控制台.md)：同属"**软路由**"范畴，可对照"把设备变成路由器"与"在 OpenWrt 上配 OpenClash"两条路径。
 - [mistgate](mistgate-自建小规模VPN车队面板.md)、[Paolujichang](Paolujichang-记录跑路机场的社区众包名单仓库.md)、[vps-xray-reality](vps-xray-reality-Xray节点部署技能.md)：同属网络代理相关项目，**均按敏感类别只记结构**，可放在一起了解生态，**不作使用建议**。
 - [bgscan](bgscan-终端里的多协议IP扫描与隧道验证器.md)：同为网络代理相关工具——那是**终端里的多协议 IP 扫描 / 隧道验证 / Xray 出口测速**，本篇是 **OpenClash 的配置 / 规则 / 覆写资源**；**均按敏感类别只记结构，不作使用建议**。
+- **同为"OpenWrt / 软路由"敏感类别，交付物不同**：[gl-country：GL iNet 路由器改区域码的教程仓库](gl-country-GL-iNet路由器改区域码教程.md)——那是一份**单文件硬件改机教程**（直接改写 flash 区域码，无源码、无许可证）；本篇是**软件侧配置 / 规则 / 覆写资源**（CC BY-SA 4.0）。可对照"固件数据改写"与"配置资源分发"两类，本库对两者都只记元数据与结构。
 
 ## 参考来源
 

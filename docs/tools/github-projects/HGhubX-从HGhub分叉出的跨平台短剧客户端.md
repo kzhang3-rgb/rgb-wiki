@@ -67,6 +67,7 @@
 - **直接父仓库（本仓库是它的 fork）**：[HGhub：用插件接入内容源的通用视频播放器](HGhub-用插件接入内容源的通用视频播放器.md)——那是**通用插件式视频播放器**（父仓库，核验时 0 Release、只能从源码构建、插件是运行期 JS），本仓库是**从它分叉出的跨平台短剧客户端**（已有 3 个 Release、定位收敛到短剧、加了 iOS）。**两篇合看可对照"父仓库 / fork 分支"的分化**，以及许可（同为 PolyForm Noncommercial）、存储键与环境变量（`hghub_*` → `hghubx_*`）的承接关系。
 - **同为"短剧客户端"，端与侧重不同**：[hongguo-drama：红果短剧桌面版](hongguo-drama-红果短剧桌面版.md)——那是**围绕红果单一平台的 Electron 桌面客户端**（GPL-3.0，含下载 / NAS 落库 / 弹幕归档）；本篇是 **Tauri 2 跨平台短剧客户端**（PolyForm Noncommercial，覆盖含 iOS 的多端）。可对照"单一平台 + 下载归档"与"跨平台 + 播放"两种侧重。
 - **同为"多端短剧 / 影视客户端"，站源形态不同**：[guoapp：Flutter 写的多端短剧 / 影视聚合客户端](guoapp-多端短剧影视聚合客户端.md)——那是 **Flutter 多端 + 多站源（红果 / 韩小圈 / 鬼片…）**、站源为**编译期 Go provider**（无许可证）；本篇是 **Tauri 2 多端短剧客户端**（PolyForm Noncommercial）。可对照"多站源聚合"与"聚焦短剧"，以及许可状态差异。
+- **同为"跨平台短剧客户端"，栈与许可不同**：[open-apex-drama：Flutter 写的红果第三方短剧客户端（Android / iOS / Windows / macOS）](open-apex-drama-Flutter多端第三方短剧客户端.md)——那是 **Flutter + Dart 四端客户端**（AGPL-3.0、聚焦红果单平台）；本篇是 **Tauri 2（React + Rust）跨平台客户端**（PolyForm Noncommercial、README 含强地域限制声明）。可对照"Flutter / Tauri 两条跨平台栈"与"AGPL / 非商业"两种许可。
 
 ## 参考来源
 
