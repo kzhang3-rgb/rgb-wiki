@@ -69,6 +69,7 @@
 - **同为自托管个人 AI 助手**：[openclaw：自托管个人 AI 助手](openclaw-自托管个人AI助手.md)——本篇还内置**从 OpenClaw 等导入设置 / 记忆 / 技能**的迁移；可对照"**会学习的助手**"与"**网关式助手**"。
 - **同为桌面 / 个人 AI Agent，端形态不同**：[pinvou-agent：面向工作、设计与代码的开源桌面 AI Agent 工作台](pinvou-agent-开源桌面AI-Agent.md)——本篇以**服务 / 多渠道**为中心，那篇是**桌面工作台**；可对照"服务式"与"桌面式"。
 - **同属"把现有资源跑成一组 Agent"**：[dontbemichael：用现有订阅跑一屋子 Agent 的本地多 Agent 框架](dontbemichael-用现有订阅跑一屋子Agent的本地多Agent框架.md)——那篇是本地"AI 小办公室"，本篇是**单个自改进助手 + 子代理**；可对照"多会员"与"单助手"。
+- **同为“Agent 被别的产品调用”的形态**：[OpenAmika：MekaHime 的开源 AI 伴侣与 Live2D 实时语音陪伴](OpenAmika-MekaHime的开源AI伴侣与Live2D实时语音陪伴.md) —— OpenAmika 把 Hermes Agent 作为可选 helper 之一：独立程序、不内嵌，由 `launch.py` 可选自启、经本机 HTTP 8642 与 MCP bridge（ask / status / answer / stop）被角色语音伴侣调用，审批与引用校验后才指派任务。可对照“自托管 Agent 本体”与“把 Agent 当受控工具接入的产品”。
 
 ## 参考来源
 

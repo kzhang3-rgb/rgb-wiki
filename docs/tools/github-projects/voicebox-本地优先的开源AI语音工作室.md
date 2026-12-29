@@ -137,6 +137,7 @@ GPU 后端：macOS = MLX（Metal，README 称经神经引擎快 4–5 倍）· W
 - **同属"本地优先桌面 App"，能力面不同**：[Chaty：把本地开源模型用起来的私有桌面应用](Chaty-把本地开源模型用起来的私有桌面应用.md)——本篇专注于**本地语音（TTS / 克隆）**并对外提供 MCP，Chaty 是覆盖**聊天 / 编码 Agent / 文生图 / 文生乐 / 文档问答 / 语音**的本地模型工作台（语音只是其中一块）；可对照"**单点做深**"与"**一个壳覆盖多类本地模型**"。
 
 - **同为语音 I/O 栈，一个面向“给 Agent 发声”，一个面向“完整虚拟角色”**：[AIRI：自托管的 AI 虚拟角色与实时语音陪伴](AIRI-自托管的AI虚拟角色与实时语音陪伴.md) —— Voicebox 专注本地 TTS / Whisper 听写 / 克隆与 MCP 发声；AIRI 把多供应商 TTS（ElevenLabs / Azure / OpenAI 兼容 / 阿里云百炼 / 本地 Kokoro）、浏览器 / Discord 音频输入、客户端 ASR、talking detection 接到 Live2D / VRM 角色与聊天 / 游戏集成上。两者都强调实时语音，但 Voicebox 更像独立语音工作室，AIRI 是端到端角色应用，且 AIRI 的 TTS 可走云端。
+- **同为“本地语音 I/O”，一个做成独立工作室，一个嵌进完整角色**：[OpenAmika：MekaHime 的开源 AI 伴侣与 Live2D 实时语音陪伴](OpenAmika-MekaHime的开源AI伴侣与Live2D实时语音陪伴.md) —— OpenAmika 把 SenseVoiceSmall STT + Silero VAD + GPT-SoVITS TTS 接进 Live2D 角色语音回路（`[emotion]"sentences"` 逐句合成 + 表情 / 动作对齐），并带长期记忆与 helper；Voicebox 是专注本地 TTS / 听写 / 克隆并对外给 Agent 发声的独立桌面工作室。两者都做本地语音，但 OpenAmika 的大脑默认可走 OpenRouter 半本地，且角色素材不开源。
 
 ## 参考来源
 

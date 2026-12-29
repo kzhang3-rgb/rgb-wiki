@@ -123,6 +123,7 @@ python life_loop.py --send
 - **同属"把 AI 放进对话"，服务对象相反**：[Jev 聊天助手：先判断、再写字的聊天辅助决策应用](jev-chat-jarvis-先判断再写字的聊天辅助决策应用.md)——本篇是给**聊天机器人**挂记忆与生活层（跨会话记住"用户与对话"）；那篇是给**人**在回复时带上本地知识库 + 联系人档案 + 可选历史。一个服务"机器人记人"，一个服务"人怎么回"。
 
 - **同为给聊天角色补长期记忆，产品内建 vs 外挂插件**：[AIRI：自托管的 AI 虚拟角色与实时语音陪伴](AIRI-自托管的AI虚拟角色与实时语音陪伴.md) —— memory-brain 是挂在 AstrBot 上的插件集，把记忆分五类、五路混合检索并做遗忘 / 冲突治理，且用“只读人格 + 追加注入块 + 可关开关”保证不覆盖原人格；AIRI 把记忆放进角色应用本身（DuckDB WASM / pglite、每角色 / 跨角色共享、共享前 approval card、导入与跨设备同步 staged rollout 默认关），README 未展开检索与遗忘治理细节。可对照“独立记忆层外挂”与“记忆内建在角色运行时”两种边界。
+- **同为给 AI 角色补长期记忆，内建 vs 外挂**：[OpenAmika：MekaHime 的开源 AI 伴侣与 Live2D 实时语音陪伴](OpenAmika-MekaHime的开源AI伴侣与Live2D实时语音陪伴.md) —— OpenAmika 把记忆放在角色应用内部：`memory_f/` 证据存储（向量侧文件 + jobs / quarantine / receipts / ledger）+ `brain/memories/` 滚动转录 + bge-m3 embedder + reflection 主动开启下一轮，并可由 Setup 清除记忆；memory-brain 是给 AstrBot 挂的插件集（五类记忆 + 五路混合检索 + 遗忘治理）。两者都把“记得住”当成产品核心，可对照内建与外挂的边界。
 
 ## 参考来源
 

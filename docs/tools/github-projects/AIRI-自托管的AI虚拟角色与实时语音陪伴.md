@@ -73,6 +73,7 @@
 - [memory-brain：AstrBot 的记忆与生活层](memory-brain-AstrBot记忆与生活层.md) —— 如果重点在“伴侣怎么记得住”，可对照它给 AstrBot 做的插件式五类记忆、五路混合检索、遗忘与冲突治理；AIRI 是产品内建的 DuckDB WASM / pglite 记忆、跨角色共享 + approval card、导入与同步（README 未展开检索 / 遗忘细节，未审计源码）。一个偏外挂增强，一个偏内建产品层。
 - [Voicebox：本地优先的开源 AI 语音工作室](voicebox-本地优先的开源AI语音工作室.md) —— 两者都把语音 I/O 视为核心：Voicebox 专注本地 TTS / 听写 / 克隆并通过 MCP 给 Agent 发声；AIRI 把多供应商 TTS、浏览器 / Discord 音频输入、ASR、聊天与角色动作串成陪伴体验。可对照“专门语音工作室”和“语音作为虚拟角色的一部分”。
 - [cyber-xiaoya-live：Vidu 组件版数字人直播舞台与本地桥](cyber-xiaoya-live-免费开源的Vidu组件版数字人直播舞台与本地桥.md) —— 都涉及虚拟角色/数字人形象与音视频，但 AIRI 偏自托管陪伴与 Live2D/VRM，cyber-xiaoya-live 偏弹幕驱动直播与 Vidu 云端渲染，并强依赖第三方付费服务。
+- [OpenAmika：MekaHime 的开源 AI 伴侣与 Live2D 实时语音陪伴](OpenAmika-MekaHime的开源AI伴侣与Live2D实时语音陪伴.md) —— 同为“Live2D + 实时语音 + 长期记忆”的 AI 伴侣，但 AIRI 是跨 Web / 桌面 / 移动的 pnpm monorepo + 多供应商 TTS；OpenAmika 是 Windows / Linux 单机 Python 多进程（Flask-SocketIO Brain + FastAPI Speech + GPT-SoVITS + bge-m3），大脑默认 OpenRouter 半本地、可切 Ollama 全本地，并带 Hermes / nanoMuse helper 与智能家居。两者都有“模型 / 语音可走云端”的路径，也都需核对角色素材与依赖许可；OpenAmika 的代码 MIT 但角色 / 美术 / 声音 / 模型权重明确不开源（个人使用许可）。
 
 ## 参考来源
 

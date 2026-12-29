@@ -76,6 +76,7 @@
 - **相关对照**：[dsh-dafeiyu：桌面常驻的大鱼 DSH 伴侣，用原生窗口显示真实任务状态](dsh-dafeiyu-桌面常驻的大鱼DSH伴侣.md)——记录一个由 DeepSeek Harness（DSH）插件启动、随 DSH 一起退出的**桌面原生伴侣**：透明、无边框、始终置顶，用 DSH 会话事件显示思考 / 查找 / 修改 / 执行 / 验证 / 等待确认 / …。
 
 - **同为“会说话、会动的 AI 虚拟伴侣”，平台与运行时不同**：[AIRI：自托管的 AI 虚拟角色与实时语音陪伴](AIRI-自托管的AI虚拟角色与实时语音陪伴.md) —— TooDesktop 走 Windows 单平台 Electron + 自带本地模型清单（Qwen / sherpa-onnx / llama.cpp / MiniMax H3），和壁纸 / 演出 / 角色生成绑在一起；AIRI 是 Web + Electron 桌面 + 实验性移动端的 pnpm monorepo，以 `stage-ui` / `core-agent` / `pipelines-audio` 为共享层，强调 WebGPU / 实时语音 / Live2D / VRM 与 Discord / Minecraft / Telegram 等外部集成。两者都把“长期记忆 + 语音 + 角色”当作核心，但 AIRI 是跨端“虚拟角色运行时”，TooDesktop 是桌面主题化陪伴应用；AIRI 的 README 还画了 Hosted backend 与订阅功能，“自托管”边界需另查。
+- **同为“会说话、会动的桌面 AI 伴侣”，默认数据边界不同**：[OpenAmika：MekaHime 的开源 AI 伴侣与 Live2D 实时语音陪伴](OpenAmika-MekaHime的开源AI伴侣与Live2D实时语音陪伴.md) —— OpenAmika 是 Windows / Linux 的 Python 多进程栈（Flask-SocketIO Brain + FastAPI Speech + GPT-SoVITS + bge-m3 + Live2D），默认推荐 OpenRouter“半本地”、可切 Ollama 全本地，并带桌面宠物、Hermes / nanoMuse helper 与 Zigbee 智能家居；代码 MIT 但 Amika 角色 / 美术 / 声音 / 模型权重不开源（个人使用许可）。两者都把本地陪伴当卖点，采用前都要核清模型 / 素材许可与哪些数据会出本机。
 
 ## 参考来源
 
