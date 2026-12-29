@@ -71,6 +71,8 @@
 - **同属"把现有资源跑成一组 Agent"**：[dontbemichael：用现有订阅跑一屋子 Agent 的本地多 Agent 框架](dontbemichael-用现有订阅跑一屋子Agent的本地多Agent框架.md)——那篇是本地"AI 小办公室"，本篇是**单个自改进助手 + 子代理**；可对照"多会员"与"单助手"。
 - **同为“Agent 被别的产品调用”的形态**：[OpenAmika：MekaHime 的开源 AI 伴侣与 Live2D 实时语音陪伴](OpenAmika-MekaHime的开源AI伴侣与Live2D实时语音陪伴.md) —— OpenAmika 把 Hermes Agent 作为可选 helper 之一：独立程序、不内嵌，由 `launch.py` 可选自启、经本机 HTTP 8642 与 MCP bridge（ask / status / answer / stop）被角色语音伴侣调用，审批与引用校验后才指派任务。可对照“自托管 Agent 本体”与“把 Agent 当受控工具接入的产品”。
 
+- **可选的「共享记忆脑」外挂之一**：[gbrain：给 AI Agent 的共享 Markdown 记忆脑](gbrain-给AI-Agent的共享Markdown记忆脑.md)——Garry Tan 的「Garry's Opinionated OpenClaw/Hermes Agent Brain」，给 Hermes 等 Agent 提供共享、带引用的 Markdown 记忆，README 附 Hermes 的 MCP 集成文档；可对照「会成长的 Agent 本体」与「给 Agent 用的共享记忆层」。
+
 ## 参考来源
 
 - GitHub 仓库：<https://github.com/NousResearch/hermes-agent>

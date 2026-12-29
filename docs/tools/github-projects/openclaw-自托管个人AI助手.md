@@ -114,6 +114,8 @@ openclaw dashboard
 
 - **同为“自托管、你拥有数据”的个人 AI 助手，但一个载虚拟角色、一个接聊天渠道**：[AIRI：自托管的 AI 虚拟角色与实时语音陪伴](AIRI-自托管的AI虚拟角色与实时语音陪伴.md) —— OpenClaw 是本地 Gateway + 20 多个 IM 渠道 + 可替换 Agent / 模型插件，偏通用任务与团队部署；AIRI 把 Web / 桌面 / 移动 Stage、Live2D / VRM 表现、VAD / ASR / LLM / TTS、角色记忆和 Minecraft / Factorio 集成收进一个虚拟角色产品。两者都需要注意“自托管”不等于“推理本地化”（AIRI 的云端 LLM / TTS、分析上报以及 README 架构里的托管后端另见该篇）。
 
+- **可选的「记忆脑」外挂之一**：[gbrain：给 AI Agent 的共享 Markdown 记忆脑](gbrain-给AI-Agent的共享Markdown记忆脑.md)——Garry Tan 的「Garry's Opinionated OpenClaw/Hermes Agent Brain」，给 OpenClaw 等 Agent 提供共享、带引用的 Markdown 记忆（纯 Markdown 为真相 + 类型化图谱 + MCP/CLI）；可对照「助手本体」与「给助手用的共享记忆层」。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/openclaw/openclaw

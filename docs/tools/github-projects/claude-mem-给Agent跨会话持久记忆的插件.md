@@ -78,6 +78,8 @@
 - **都围绕"会话 / 上下文"**：[ccsessions：浏览与管理 Claude Code 会话的终端 UI](ccsessions-浏览与管理Claude-Code会话的终端UI.md)——那边是**查看/管理** Claude Code 会话的终端界面（看得见），本篇把会话活动**压缩成可注入的记忆**（用得上）；可对照"读会话"与"复用会话"。
 - **相关对照**：[graph-memory：给 Agent 的知识图谱记忆插件，用"摘要 + SPO 导航"接管上下文](graph-memory-给Agent的知识图谱记忆插件.md)——记录一个同时面向 DeepSeek Harness（DSH）与 OpenClaw 的**知识图谱记忆插件**：它不删 DSH 事件日志，而是接管"模型可见的历史面"——保留最近 N 轮、把旧历史归档，并自动召回带原文出处…。
 
+- **同为「给 Agent 跨会话记忆」，但一个被动查、一个自动记**：[gbrain：给 AI Agent 的共享 Markdown 记忆脑](gbrain-给AI-Agent的共享Markdown记忆脑.md)——那篇是 Garry Tan 的 agent brain：纯 Markdown 为真相、类型化图谱 + PGLite 索引，Agent 经 MCP/CLI 主动检索带引用段落；本篇是 hooks + observer 的自动会话压缩与索引注入；可对照「主动召回」与「自动记录」。
+
 ## 参考来源
 
 - GitHub 仓库：<https://github.com/thedotmack/claude-mem>

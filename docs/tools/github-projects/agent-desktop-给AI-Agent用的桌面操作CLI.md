@@ -79,6 +79,8 @@
 - **同为"让 Agent 操作真实设备"，对象从桌面换成手机**：[pinky](pinky-让任意MCP-Agent操作iPhone与安卓手机.md)——本篇用无障碍树 + ref 驱动桌面 App；那篇用 MCP 网关驱动 iPhone / Android 的截图、点按、输入、文件与 App 安装，并把付款 / 发送 / 删除扣在网关里等人批准。可对照"桌面自动化"与"手机自动化"在感知方式与安全边界上的差异。
 - **同为 computer-use，页内 vs 桌面**：[page-agent：活在网页里的 JavaScript GUI Agent](page-agent-活在网页里的JavaScript-GUI-Agent.md)——本篇用桌面无障碍树驱动 App，那篇注入网页内用 JavaScript 操作 Web UI；可对照「页外桌面驱动」与「页内脚本 Agent」的权限与注入面。
 
+- **同属 computer-use，驱动原语 vs 成品 Agent**：[freefall：语音与屏幕驱动的跨平台桌面 Agent](freefall-语音与屏幕驱动的跨平台桌面Agent.md)——那篇把**语音 + 持续读屏 + 键鼠执行**做成完整桌面产品（自带 planner / decision 模型 / safety gate、三端客户端与 MCP 服务）；本篇只是**无障碍树感知 + ref 动作的轻 CLI / C 库 / MCP**，内置无模型。可对照「**给 Agent 提供感知与动作原语**」与「**自己就是那个 Agent**」。
+
 ## 参考来源
 
 - 仓库主页：<https://github.com/vercel-labs/agent-desktop>

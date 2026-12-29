@@ -61,6 +61,9 @@
 - **同名异主对照**：[nvzhuang：拍片哥女装 AI 服装参考图集与虚拟试穿](nvzhuang-拍片哥女装AI服装参考图集.md)——那篇引用的是 `paipiange/ai-pose-gallery-zh`（另一个同名仓库，约 140 Star），与本篇 `anhao/ai-pose-gallery-zh`（9,372 Star）**owner 不同、不是同一仓库**；两库都以 ギア（@giaaibusi）的 1439 姿势 / 服装素材为上游，但一个是"服装图集 + 自建换装后端"，另一个是"三库镜像 + 生图工作台 + ComfyUI 插件"。
 - **姿势控制对照**：[qwen21-nsfw-pose-skill：Qwen-Image 2.1 的本地姿势出图配方技能](qwen21-nsfw-pose-skill-本地NSFW姿势出图配方技能.md)——那边是"用 3D 人偶 + 姿势库脚本控制本地出图"的配方化技能，本篇是"提供姿势参考图、并可选接本地 ComfyUI 出图"的图库，可对照"姿势控制"的两种组织方式。
 - **本地生图工具对照**：[qwen-image-local：在 8 GB 显卡上本地跑 Qwen-Image 的桌面工具](qwen-image-local-在8GB显卡上本地跑Qwen-Image的桌面工具.md)——本篇合成台可接"本地 ComfyUI"路线，那篇是能在小显存显卡上跑通这类开源图像模型的本地工具，"图库前端"与"本地引擎"互为上下游。
+- **同为"参考图鉴 + 生图工作台"，授权与主题不同**：[hanfu-pose：形与衣 · 汉服人物参考图库](hanfu-pose-汉服人物参考图库.md)——本篇是 ギア三库的中文本地化镜像，**MIT 只护代码、图片与数据归原作者**；hanfu-pose 是汉服主题的原创素材（**CC BY 4.0**）+ 服装 / 发型头饰 / 姿势三库 + 浏览器直连自填 API 的组合工作台。hanfu-pose 的 README 致谢了 `ban-ge/ai-pose-gallery-zh` 与 Shisei，与本篇 `anhao/ai-pose-gallery-zh` 同名不同主，勿混。
+
+- **同为 ギア图库系 + 生图工作台，镜像 vs 创作台**：[posewear：衣姿 PoseWear 视觉参考库与浏览器 AI 创作台](posewear-衣姿PoseWear-视觉参考库与浏览器AI创作台.md)——那篇是 `atuizz/posewear`：原生 JS 纯静态 + 无限画布 + 2–4 图对比 + BYO-Key 三协议 / 本机 ComfyUI / 只读 MCP，多上游图库聚合（同样 MIT 仅护代码、素材归原作者）；本篇是 `anhao/ai-pose-gallery-zh` 中文本地化镜像 + React 19 工作台 + ComfyUI 节点。两篇均以 ギア @giaaibusi 为上游，勿与 `paipiange/ai-pose-gallery-zh` 混淆。
 
 ## 参考来源
 

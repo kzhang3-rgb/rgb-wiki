@@ -62,6 +62,8 @@
 - [kanzo：为人和 Agent 做的自托管看板](kanzo-为人和Agent做的自托管看板.md)：同为"**单文件二进制 + MCP + 面向编码 Agent 的自托管基础设施**"，一个管**记忆与交接**（本篇），一个管**任务与协作**（看板）；可对照两者在"人机共用同一份状态"上的设计。
 - **相关对照**：[graph-memory：给 Agent 的知识图谱记忆插件，用"摘要 + SPO 导航"接管上下文](graph-memory-给Agent的知识图谱记忆插件.md)——记录一个同时面向 DeepSeek Harness（DSH）与 OpenClaw 的**知识图谱记忆插件**：它不删 DSH 事件日志，而是接管"模型可见的历史面"——保留最近 N 轮、把旧历史归档，并自动召回带原文出处…。
 
+- **同为「Markdown 为底、跨厂商共享」的记忆路线，机制不同**：[gbrain：给 AI Agent 的共享 Markdown 记忆脑](gbrain-给AI-Agent的共享Markdown记忆脑.md)——那篇是 Garry Tan 的 Agent 记忆层：磁盘纯 Markdown + `[[wikilinks]]` / frontmatter 组成类型化图谱、默认 PGLite（可换 Postgres+pgvector）、MCP/CLI 带引用取回，并自报基准（已发布版 69.4% vs 未发布 harness 94.4%）；本篇是 git-backed `.md` wiki + 单二进制、默认零 LLM 调用、强调 handoff 与衰减；可对照「Agent 之间共享知识」与「Agent 之间交接状态」。
+
 ## 参考来源
 
 - GitHub 仓库：<https://github.com/akitaonrails/ai-memory>

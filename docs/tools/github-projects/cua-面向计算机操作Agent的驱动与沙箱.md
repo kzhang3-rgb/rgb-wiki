@@ -63,6 +63,8 @@
 - **相关对照**：[agent-desktop：给 AI Agent 用的桌面操作 CLI](agent-desktop-给AI-Agent用的桌面操作CLI.md)——一句话值得记住的取舍：它让 AI Agent **不用截图、不做像素匹配**就能操作桌面 App——把操作系统的**无障碍树（accessibility tree）**读成 JSON，给**每个可操作元素一个 ref**…。
 - **相关对照**：[dsh-computer-use：文本优先的后台电脑控制插件](dsh-computer-use-文本优先的后台电脑控制插件.md)——一枚给 DeepSeek Harness（DSH）用的**文本优先**电脑控制插件：用 Playwright/CDP 驱动 Chromium、用无障碍树（AX）+ Vision OCR 驱动 macOS，**后台定位到正…。
 
+- **同为 computer-use，底座 vs 终端产品**：[freefall：语音与屏幕驱动的跨平台桌面 Agent](freefall-语音与屏幕驱动的跨平台桌面Agent.md)——那篇是面向终端用户的开源桌面 Agent 产品（Swift 菜单栏 App + Python brain + Rust 多端、语音 + 读屏、模型可换）；本篇是**面向开发者的驱动 + 跨 OS 沙箱 + 基准 + 小模型**基础设施。可对照「**给用户直接用的 Agent**」与「**给开发者造 Agent 的底座**」。
+
 ## 参考来源
 
 - GitHub 仓库：<https://github.com/trycua/cua>
