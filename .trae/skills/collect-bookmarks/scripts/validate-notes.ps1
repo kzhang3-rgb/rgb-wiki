@@ -1,5 +1,5 @@
 # validate-notes.ps1 - structure, local-link, and style validator
-# Scans every .md under a root (excluding .git, .trae, node_modules) and checks:
+# Scans every .md under a root (excluding .git, .trae, .tmp, node_modules) and checks:
 #   1) exactly one H1 heading `#`
 #   2) code fences (``` or ~~~) are properly opened and closed (CommonMark-aware)
 #   3) relative links outside fences/inline-code resolve with exact case within repo root,
@@ -222,7 +222,7 @@ $externalPrefix = '^(?:(?!(?i)file:)[A-Za-z][A-Za-z0-9+.\-]+:|//|#)'
 $forbiddenAbsPrefix = '^(?:/(?!/)|~|[A-Za-z]:[\\/]|(?i)file:)'
 
 $files = Get-ChildItem -LiteralPath $Root -Recurse -File -Filter *.md |
-    Where-Object { (Get-RelPath $_.FullName) -notmatch '(?:^|[\\/])(?:\.git|\.trae|node_modules)[\\/]' }
+    Where-Object { (Get-RelPath $_.FullName) -notmatch '(?:^|[\\/])(?:\.git|\.trae|\.tmp|node_modules)[\\/]' }
 
 $h1Errors = 0
 $fenceErrors = 0

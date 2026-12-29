@@ -59,7 +59,7 @@ description: Turn a 收藏 URL list into rgb-wiki notes with index rows, backlin
 ```
 
 ### 6. 跑校验脚本
-执行本技能目录下的校验脚本（自动排除 `.git`、`.trae`、`node_modules`）：
+执行本技能目录下的校验脚本（自动排除 `.git`、`.trae`、`.tmp`、`node_modules`）：
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\.trae\skills\collect-bookmarks\scripts\validate-notes.ps1
@@ -68,10 +68,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\.trae\skills\collect-bookm
 至少扫描到一个 Markdown 文件，且四项错误计数（`H1_ERRORS` / `FENCE_ERRORS` / `LINK_ERRORS` / `LATEX_ERRORS`）全为零才返回退出码 `0`；`FILES=0` 时先检查扫描根目录，其他错误按输出明细修复后复跑。
 
 ### 7. 清理并汇报
-- 临时抓取脚本与落盘文件统一写入 `$env:TEMP`（避免污染仓库工作区），完成后全部删除。
+- 临时抓取脚本、代码与落盘文件统一写入仓库根目录下的 `.tmp/`（本项目约定的临时目录，替代系统默认 `%TEMP%` / `$env:TEMP`，已由 `.gitignore` 忽略），完成后全部清理。
 - 汇报：新增 / 跳过 / 无法访问数量、各条目元数据与重点、⚠️ 风险标注、改动清单、校验结果，并**询问是否提交**。
 
 ## 边界与红线
+- **禁止运行收藏目标项目的代码和程序**：核验与整理仅通过读取公开文档、源码与元数据完成，严禁执行目标项目中的任何源码、脚本、构建/安装命令或可执行程序，并在笔记中如实标注未运行/未实测。
 - **敏感类别只记元数据与结构，不写安装 / 使用步骤**：DRM 规避、漏洞利用、系统配置改写、黑苹果、解锁显卡、虚拟定位、无许可证闭源二进制分发、越狱提示词、网课刷课脚本、OSINT/侦察、逆向工程、代理/机场/分流/软路由、非官方反代/协议逆向、账号自动化/签到刷量、RFID/NFC 读写克隆、越狱/侧载/JIT、网络扫描与隧道。
   - 命中时在笔记与索引中采用克制标注，例如：“仅作 XXX 的元数据与结构样本；本库只记元数据与结构、不写安装使用步骤”。
 - 只收官方一手入口；不提交密钥、密码、个人数据。
@@ -82,7 +83,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\.trae\skills\collect-bookm
 - 消息风格沿用仓库既有约定，例如 `collect: add N GitHub project notes and M paper note(s), cross-link related entries`。
 
 ## 环境坑（Windows / PowerShell）
-- 复杂多行逻辑写成 `.ps1`（放 `$env:TEMP`）再 `-File` 执行（`-Command` 不支持 heredoc，`$` 易被吞）。
+- 复杂多行逻辑写成 `.ps1`（放仓库根目录 `.tmp/`，若脚本或工具读取 `%TEMP%` / `$env:TEMP` 也统一指向 `.tmp/`）再 `-File` 执行（`-Command` 不支持 heredoc，`$` 易被吞）。
 - 读中文 Markdown 必须 `Get-Content -Encoding UTF8`。
 - 请求加 `-Headers @{'User-Agent'='Mozilla/5.0'}` 与 `-TimeoutSec`（文件清单给 60s）。
 - `Read` 工具单次 64 KB 上限 → 大 JSON/HTML 或超长索引（如 `docs/tools/github-projects/README.md`）用 `Grep`、分段 `offset`/`limit` 或 PowerShell 脚本摘要读取。
