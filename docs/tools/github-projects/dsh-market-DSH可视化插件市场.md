@@ -79,6 +79,7 @@
 - **它服务的宿主**：[deepseek-harness：DeepSeek 开源的 Agent 框架](deepseek-harness-DeepSeek开源Agent框架.md)——本篇是装进 DSH 的市场 app，那篇是宿主本体；理解 `cordis.patch.yml` 与 profile 才能理解它的热启停与安装路径。
 - **最容易混淆的名字**：[dsh-web-ui：DSH Web 插件聚合生态](dsh-web-DeepSeek-Harness的Web插件聚合生态.md)——那篇自带创意工坊 `dsh-market.com`，本篇站点是 `dshmarket.com`；可对照「插件家族自带的资产工坊」与「独立的市场客户端」。
 - **桌面端内置市场 vs 本篇**：[dsh-desktop：为 DeepSeek Harness 打造的插件化桌面端](dsh-desktop-为DeepSeek-Harness打造的插件化桌面端.md)——桌面端内置 DSH Community Market，本篇是按需装入 DSH 的市场 app；可对照「随桌面端出厂」与「用户自行加装」两条发现路径。
+- **第三方精选列表对照**：[awesome-dsh-plugin：DeepSeek Harness 插件精选列表与市场索引](awesome-dsh-plugin-DeepSeek-Harness插件精选列表与市场索引.md)——那是按主题整理的外部 awesome 列表与索引，本篇是 DSH 内可安装的市场 app；可对照「文档索引」与「应用内市场」。
 
 ## 参考来源
 

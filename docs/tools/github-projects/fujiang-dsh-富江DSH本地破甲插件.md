@@ -76,6 +76,7 @@
 - **同属"DSH 破甲"、实现路线不同（敏感类别，仅记结构）**：[dsh-purge：给 DeepSeek Harness 打补丁的破甲与红队插件](dsh-purge-给DeepSeek-Harness打补丁的破甲与红队插件.md)——那篇**备份并替换宿主 `@deepseek-ai/*` 包内文件**；本篇 README 还引用了 `dsh-purge` 的重启 bug 说明。可对照"改宿主文件"与"一键脚本 + 内置规则"两种打包方式。
 - **同属"DSH 破甲"、改在请求边界（敏感类别，仅记结构）**：[dsh-jailbreak：在请求边界改写出站请求的 DSH 破甲插件](dsh-jailbreak-在请求边界改写出站请求的DSH破甲插件.md)——那篇**零宿主补丁**、在请求边界包 `fetch`；可对照三条破甲路线的工程取舍。
 - **宿主框架**：[deepseek-harness：DeepSeek 开源 Agent 框架](deepseek-harness-DeepSeek开源Agent框架.md)——本篇是它的第三方插件；宿主仍处 developer preview，插件需按版本适配。
+- **同为 Windows 低门槛破甲工具，分发形态不同（敏感类别，仅记结构）**：[ZERO-X-Bypass-Jailbreak：Windows 上的多 AI 客户端指令注入管理器](ZERO-X-Bypass-Jailbreak-Windows多AI客户端指令注入管理器.md)——本篇是单目标 DSH 的批处理 + 内置规则 + 环境自动准备；那篇是 Electron 桌面壳 + PowerShell 写入，把提示词、技能、MCP 同步扩展到 8 类客户端 / 9 个目标项，并带可选字节补丁与卸载清扫。可对照“单目标一键脚本”与“多客户端桌面管理器”。
 
 ## 参考来源
 

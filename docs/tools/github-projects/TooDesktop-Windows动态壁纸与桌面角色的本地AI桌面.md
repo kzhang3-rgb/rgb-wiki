@@ -75,6 +75,8 @@
 - [VoiceStudio](VoiceStudio-全本地运行的AI语音工作室与ElevenLabs替代.md)：那份是**全本地 AI 语音（克隆 / 配音 / 听写）桌面 App**；本篇含**唤醒词 / 本地语音识别与合成 / 声音克隆**——可对照「专门语音工作室」与「桌面伴侣内嵌语音」两种做法。
 - **相关对照**：[dsh-dafeiyu：桌面常驻的大鱼 DSH 伴侣，用原生窗口显示真实任务状态](dsh-dafeiyu-桌面常驻的大鱼DSH伴侣.md)——记录一个由 DeepSeek Harness（DSH）插件启动、随 DSH 一起退出的**桌面原生伴侣**：透明、无边框、始终置顶，用 DSH 会话事件显示思考 / 查找 / 修改 / 执行 / 验证 / 等待确认 / …。
 
+- **同为“会说话、会动的 AI 虚拟伴侣”，平台与运行时不同**：[AIRI：自托管的 AI 虚拟角色与实时语音陪伴](AIRI-自托管的AI虚拟角色与实时语音陪伴.md) —— TooDesktop 走 Windows 单平台 Electron + 自带本地模型清单（Qwen / sherpa-onnx / llama.cpp / MiniMax H3），和壁纸 / 演出 / 角色生成绑在一起；AIRI 是 Web + Electron 桌面 + 实验性移动端的 pnpm monorepo，以 `stage-ui` / `core-agent` / `pipelines-audio` 为共享层，强调 WebGPU / 实时语音 / Live2D / VRM 与 Discord / Minecraft / Telegram 等外部集成。两者都把“长期记忆 + 语音 + 角色”当作核心，但 AIRI 是跨端“虚拟角色运行时”，TooDesktop 是桌面主题化陪伴应用；AIRI 的 README 还画了 Hosted backend 与订阅功能，“自托管”边界需另查。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/tootxxg-crypto/TooDesktop ；README 原始文件：https://raw.githubusercontent.com/tootxxg-crypto/TooDesktop/main/README.md

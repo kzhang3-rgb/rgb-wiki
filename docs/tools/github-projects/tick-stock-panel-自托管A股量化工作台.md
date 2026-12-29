@@ -102,6 +102,9 @@ docker compose up --build
 - **"数据缺失不填 0"的同类实践**：[US_Stock_Crash_Monitor](US_Stock_Crash_Monitor-美股风险监测面板.md)、[Vibe-Research](Vibe-Research-A股美股港股投研工作台.md)。
 - **同为"自托管 A 股量化系统"，技术栈与授权口径对照**：[InStock：抓数到自动交易的 A 股量化系统](InStock-A股量化选股与自动交易系统.md)——那是 **Python + MySQL + Web + TA-Lib** 的传统单机栈、**Apache-2.0 但依赖含"第三方商业控件评估版"**、且已 **7 个多月无提交**（15k Star）；本篇是 **Polars / DuckDB / Parquet + FastAPI + React** 的现代栈、README"严禁商用"与 MIT 冲突。两篇放在一起看"**技术选型**"与"**授权 / 维护口径**"很直观。
 
+- **上游数据服务**：[Financial-API：同花顺金融数据服务与多入口工具链](Financial-API-同花顺金融数据服务与多入口工具链.md) —— tick-stock-panel README 把 fuyao（同花顺 REST）列为数据源之一，这一篇就是该数据服务的官方自述仓库（REST / MCP / CLI / Python / Agent Skills / DSH 插件 + 本地 DuckDB 历史库）；可对照"数据服务层"与"消费数据的量化工作台"的分层。
+- **同为自托管工作台，但服务对象不同**：[PanWatch（盯盘侠）：自托管 AI 盯盘与多市场持仓助手](PanWatch-自托管AI盯盘与多市场持仓助手.md)——本篇聚焦 A 股选股/因子/回测与量化研究；PanWatch 覆盖 A/港/美股股票与场内 ETF 的持仓、提醒、定时 Agent、TradingAgents 分析与 MCP。可对照“量化研究台”与“个人盯盘/研究助手”，也对照 MIT 与 README 授权口径是否一致。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/shy3130/tick-stock-panel

@@ -126,6 +126,8 @@ codex mcp add vibe-research -- node "$(pwd)/orchestrator/src/mcp.ts"
 - **几乎相同的"数据缺口不得伪装成 0"**：[QuantOrb](QuantOrb-Solana持仓扫描与memecoin风险评分.md)——那是 Solana memecoin 的持仓扫描与风险评分服务，README 明写"**没有来源的数字一律写 N/A，绝不写 $0**"，与本篇"找不到出处的数字换成占位符、缺口不改写成 0"**几乎一模一样**；可对照"**如实暴露数据缺口**"这条纪律在投研工具里的两种落地。**注意两者许可与形态不同**（本篇 MIT 可自托管，那篇是专有许可的闭源服务，还有项目方自发行代币）。
 - **AI 助手生态**：[agents.md](agents.md-给编码助手用的AGENTS文件格式.md)（其 README 提到 Codex 会读用户全局 `AGENTS.md`）、[deepseek-harness](deepseek-harness-DeepSeek开源Agent框架.md)、[openclaw](openclaw-自托管个人AI助手.md)——可对照"给助手限定能力的边界"与"给助手提供工具"两种做法。
 - **同为 A 股投研 / 选股工具，形态不同**：[InStock：抓数到自动交易的 A 股量化系统](InStock-A股量化选股与自动交易系统.md)——那是以**规则化指标 + 形态 + 策略**为主、并延伸到自动交易的单机系统（Python + MySQL + Web）；本篇更偏"**研究过程可追溯的工作台**"。
+- **同为 A/港/美投研工作台，入口侧重不同**：[PanWatch（盯盘侠）：自托管 AI 盯盘与多市场持仓助手](PanWatch-自托管AI盯盘与多市场持仓助手.md)——本篇强调研究过程可追溯、数字出处机器校验；PanWatch 以持仓、提醒、模拟盘、定时 Agent 与 MCP 工具后端为入口。可对照“研究审计工作台”与“盯盘执行辅助工作台”。
+- **学习型量化资源对照**：[awesome-claude-trading：用 Claude 学量化交易的课程与策略工具库](awesome-claude-trading-用Claude学量化交易的课程与策略工具库.md)——那是 7 阶段学习地图 + 44 策略 + 13 回测 + Claude prompts 的教育仓库（未验证回测质量，含链上/加密内容），本篇是可追溯数据的投研工作台；可对照「课程/提示词」与「可审计研究工具」。
 
 ## 参考来源
 

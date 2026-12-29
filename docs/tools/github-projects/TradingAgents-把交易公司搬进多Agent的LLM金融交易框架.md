@@ -91,6 +91,8 @@
 
 - **同为"LLM + 多市场行情"的工具，形态不同**：[daily_stock_analysis：LLM 驱动的多市场股票智能分析系统](daily_stock_analysis-LLM驱动的多市场股票智能分析系统.md)——那是**每日出报告并推送到即时通讯**的分析流水线（首选用法是 fork 后跑 GitHub Actions，零成本定时）；本篇把交易公司组织成**多角色 Agent 协作**。可对照"**报告型交付**"与"**多 Agent 决策框架**"两种组织方式。
 - **相关对照**：[Kronos：把 K 线当成一种语言来预训练的金融基础模型](Kronos-金融市场语言的基础模型.md)——一句话概括：它是**面向金融 K 线（OHLCV）的首个开源基础模型**——先用专用 tokenizer 把连续多维行情量化成**分层离散 token**，再用 decoder-only 自回归 Transformer …。
+- **被嵌进上层工作台的产品样本**：[PanWatch（盯盘侠）：自托管 AI 盯盘与多市场持仓助手](PanWatch-自托管AI盯盘与多市场持仓助手.md)——它文档称锁定 TradingAgents v0.7.1，把四类分析师 → 多空辩论 → 风控 → 组合经理接到持仓、定时 Agent、模拟盘信号与 MCP 上；对照“研究框架本体”与“产品化集成”。
+- **学习资源/课程对照**：[awesome-claude-trading：用 Claude 学量化交易的课程与策略工具库](awesome-claude-trading-用Claude学量化交易的课程与策略工具库.md)——那是面向学习者的课程、策略、回测与 Claude prompts 集合（个人维护、回测未审计），本篇是可运行的多 Agent 研究框架；可对照「教程提示词」与「多角色交易框架」。
 
 ## 参考来源
 

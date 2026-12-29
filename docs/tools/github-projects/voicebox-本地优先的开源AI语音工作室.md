@@ -136,6 +136,8 @@ GPU 后端：macOS = MLX（Metal，README 称经神经引擎快 4–5 倍）· W
 - **本篇所装引擎的独立单篇（同组三篇）**：[Qwen3-TTS](Qwen3-TTS-阿里开源的端到端语音生成与克隆模型.md)（**Apache-2.0**，授权最宽松）· [VibeVoice](VibeVoice-微软开源语音AI的TTS下架与ASR演进.md)（**TTS 已下架**，引用其 TTS 段落时须注意）· [fish-speech](fish-speech-Fish-Audio的开源语音生成与克隆模型.md)（**FACL：营收门槛 + Hosted Service 需单独授权**）。想弄清"某个引擎能不能商用、还在不在维护"时，回这三篇看细节。
 - **同属"本地优先桌面 App"，能力面不同**：[Chaty：把本地开源模型用起来的私有桌面应用](Chaty-把本地开源模型用起来的私有桌面应用.md)——本篇专注于**本地语音（TTS / 克隆）**并对外提供 MCP，Chaty 是覆盖**聊天 / 编码 Agent / 文生图 / 文生乐 / 文档问答 / 语音**的本地模型工作台（语音只是其中一块）；可对照"**单点做深**"与"**一个壳覆盖多类本地模型**"。
 
+- **同为语音 I/O 栈，一个面向“给 Agent 发声”，一个面向“完整虚拟角色”**：[AIRI：自托管的 AI 虚拟角色与实时语音陪伴](AIRI-自托管的AI虚拟角色与实时语音陪伴.md) —— Voicebox 专注本地 TTS / Whisper 听写 / 克隆与 MCP 发声；AIRI 把多供应商 TTS（ElevenLabs / Azure / OpenAI 兼容 / 阿里云百炼 / 本地 Kokoro）、浏览器 / Discord 音频输入、客户端 ASR、talking detection 接到 Live2D / VRM 角色与聊天 / 游戏集成上。两者都强调实时语音，但 Voicebox 更像独立语音工作室，AIRI 是端到端角色应用，且 AIRI 的 TTS 可走云端。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/jamiepine/voicebox

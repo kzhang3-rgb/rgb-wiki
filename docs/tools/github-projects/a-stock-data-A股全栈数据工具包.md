@@ -87,6 +87,8 @@
 
 - **同样聚合 A 股多源，但目标不同**：[daily_stock_analysis：LLM 驱动的多市场股票智能分析系统](daily_stock_analysis-LLM驱动的多市场股票智能分析系统.md)——那是把取数 + LLM 分析 + 推送打包成**每日自动跑的成品**（行情源同样覆盖 AkShare / Tushare 等）；本篇是把多数据源封成**只取数的单文件 Skill**。可对照"**取数层**"与"**取数 + 分析 + 推送的整条流水线**"。
 
+- **同属 A 股取数，授权与服务形态不同**：[Financial-API：同花顺金融数据服务与多入口工具链](Financial-API-同花顺金融数据服务与多入口工具链.md) —— README 自述为同花顺官方提供和维护的数据服务，用同一套账号/Key 贯通 REST、MCP、CLI、Python、Agent Skills 与 DSH 插件，并带本地 DuckDB 历史库，覆盖 A 股、指数板块、基金、期货期权、港股新股与资讯；本篇则是把多源公开接口封成单文件 Skill 自采。可对照"官方授权 API + 多入口客户端"与"公开源自采封装"在稳定性、限流、授权与维护上的差别。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/simonlin1212/a-stock-data

@@ -57,6 +57,8 @@
 - **同属"不训练、直接往权重里写程序"这条路**：[qwenputer：把一台 32 位 RISC-V 计算机编译进语言模型权重](../tools/github-projects/qwenputer-把一台32位RISC-V计算机编译进语言模型权重.md)——那篇是**用编译器把一段确定性计算写成 transformer 层**（借用现成 Qwen 的 Gated DeltaNet 状态当 RAM），本篇是**让 LLM 逐行手写权重、并问该建什么结构**；两篇都在"**权重可以由人 / 编译器 / LLM 直接写，而不是只能训练**"这一前提下工作，可对照"**编译得到权重**"与"**手写得到权重**"两种做法。
 - **同方向、被本篇当作被质疑对象的原点论文**：[Attention Is All You Need：用纯自注意力取代循环与卷积的 Transformer](Attention-Is-All-You-Need-纯自注意力取代循环与卷积的Transformer.md)——本篇问题"WSP 还需要 Transformer 吗"的直接前提，就是那篇给出的架构；那篇讲"自注意力为什么在**梯度训练 + GPU** 下划算"，本篇恰好把这两个前提抽掉、看架构选择如何改变，**两篇对着读最能看清"架构选择依赖训练方式"**。
 - **同属"weights 可以直接被写 / 改写、而不只能被训练"，但设定相反**：[语言模型能改写自己的权重：无需梯度与训练，靠自身推理自我改进与自我修复](语言模型能改写自己的权重-无需梯度与训练靠自身推理自我改进与修复.md)——本篇问"LLM **手写（目标网络的）权重**时该建什么结构"（结论：稀疏事实表而非 Transformer）；那篇让**开放 27B 模型改写自己的权重**、以求自我改进与自我修复（仅 27B 做到，且只动很小的改动）。可对照"**手写他人 / 目标网络权重**"与"**改写自身权重**"两种设定；**注意**那篇所引"前作"是 Takehi 等的博客《Sparks of Weight-Space Programming》，与本篇（Ok & Lee）不是同一篇。
+- **这篇论文的代码仓库与后续循环分支**：[Weight-Space-Programming（effl-lab 官方代码、56 个文本定义的 ARC 模型与复现边界）](../tools/github-projects/Weight-Space-Programming-effl-lab官方代码与文本权重模型.md)；[LoopedWSP（MBZUAI-ORYX 的循环权重空间编程官方仓库）](../tools/github-projects/LoopedWSP-MBZUAI的循环权重空间编程官方仓库.md)——前者是本文官方代码，提供可读文本模型与隔离 harness（但无全套 analysis / plotting 代码与编辑后 LM checkpoints）；后者把手写权重扩展为单 block 循环 pass 处理更长的算法推理任务，结果均为作者自述，未独立复现。
+- **同月的两条 WSP 后续论文（2026-11 / 12）**：[权重空间编程写入上下文学习：用 16 个示例更新权重，让弱模型追平微调](权重空间编程写入上下文学习-用16个示例更新权重追平微调.md)（向已有模型写入 ICL 残差）；[Looped Weight-Space Programming：LLM 手写单 block 循环 Transformer 执行长算法推理](Looped权重空间编程-LLM手写单block循环Transformer执行长算法推理.md)（手写单 block 循环网络执行长算法）——两篇均非本文官方代码，但对读可看 WSP 路径如何从“手写小模型”扩到“写入已有模型”与“循环执行”。
 
 ## 参考来源
 

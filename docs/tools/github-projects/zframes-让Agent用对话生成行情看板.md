@@ -100,6 +100,8 @@ README 也交代了**支持范围**：Claude Code 是"已端到端测试"的一�
 - **skill 分发方式同类**：[dsh-plugins-store](dsh-plugins-store-DSH插件市场.md)、[agents.md](agents.md-给编码助手用的AGENTS文件格式.md)——本篇的 `npx skills add` 依赖 skills 标准，和 AGENTS.md 一样属于"给助手喂上下文/能力"的约定层。
 - **金融数据与看板类**：[Vibe-Research](Vibe-Research-A股美股港股投研工作台.md)（研报工作台）、[US_Stock_Crash_Monitor](US_Stock_Crash_Monitor-美股风险监测面板.md)（风险面板）、[global-stock-data](global-stock-data-美股与全球市场数据工具包.md)（美股取数）、[wealthfolio](wealthfolio-本地优先个人财务追踪器.md)——可对照"**取数**（数据源）与**呈现**（看板/面板）"的分工；zframes 的价值主要在呈现层与 AI 契约，取数依赖外部免费源。
 
+- **同做 Agent 行情看板，专用 vs 通用**：[Financial-API：同花顺金融数据服务与多入口工具链](Financial-API-同花顺金融数据服务与多入口工具链.md) —— 后者的 DSH 插件把同花顺取数、对话出图、案例游廊与可回访看板做进 DSH 工作台，数据源限其公开契约；zframes 是独立、面向多 provider 的看板生成框架。可对照"绑定宿主与数据源的专用工作台"与"独立通用生成框架"两条路线。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/zentryHQ/zframes

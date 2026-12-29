@@ -112,6 +112,8 @@ openclaw dashboard
 - **同为"个人 / 团队 AI 助手平台"，形态不同**：[rakazo：开源的 Grok Bot 替代](rakazo-开源的Grok-Bot替代可自选模型与沙箱.md)——那是**可自选模型 + 自选沙箱、多机器人群聊**的 Agent 平台（桌面 / 移动多端）；本篇是**自托管个人 AI 助手**。可对照"**多人群聊 Agent 平台**"与"**自托管个人助手**"两条路线。
 - **同为"自托管个人 AI 助手"但落点不同**：[hermes-agent](hermes-agent-会随你成长的Agent.md)——那是带内置学习循环（从经验造技能、用中自改、跨会话检索与用户建模）、一个 gateway 接多渠道的"会成长的助手"；本篇是常驻自托管的"网关式助手"，也是多款垂直应用 / 插件复用的宿主。
 
+- **同为“自托管、你拥有数据”的个人 AI 助手，但一个载虚拟角色、一个接聊天渠道**：[AIRI：自托管的 AI 虚拟角色与实时语音陪伴](AIRI-自托管的AI虚拟角色与实时语音陪伴.md) —— OpenClaw 是本地 Gateway + 20 多个 IM 渠道 + 可替换 Agent / 模型插件，偏通用任务与团队部署；AIRI 把 Web / 桌面 / 移动 Stage、Live2D / VRM 表现、VAD / ASR / LLM / TTS、角色记忆和 Minecraft / Factorio 集成收进一个虚拟角色产品。两者都需要注意“自托管”不等于“推理本地化”（AIRI 的云端 LLM / TTS、分析上报以及 README 架构里的托管后端另见该篇）。
+
 ## 参考来源
 
 - 项目仓库与 README：https://github.com/openclaw/openclaw
