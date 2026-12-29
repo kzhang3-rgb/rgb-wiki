@@ -7,6 +7,8 @@ description: Turn a 收藏 URL list into rgb-wiki notes with index rows, backlin
 
 把用户 `收藏：<URL 列表>`（兼容中英文冒号或空格分隔；可多条、可能缺 `https://` 或连写）落成 `rgb-wiki` 知识库中的单篇笔记、索引行与反向互链，并通过全库校验。**本技能为 `rgb-wiki` 仓库专用**，下文路径一律相对**仓库根目录**，不改变既有目录结构或模板。
 
+> 本技能只覆盖「收藏」流程的特有规则。未在此列出的通用编写、命名、链接、附件、隐私与维护细则，一律以仓库根目录 `CONTRIBUTING.md` 为准；遇到本技能未覆盖的边界情况先查阅 `CONTRIBUTING.md`，两者冲突时以 `CONTRIBUTING.md` 为准。
+
 ## 固定七步（按顺序执行，不跳步）
 
 ### 1. 规范化与本地预查重（先查重、再抓取）
