@@ -79,6 +79,7 @@ README 提供约 22 种语言版本（中 / 繁 / 日 / 韩 / 德 / 法 / 西 / 
 
 - **同属"编码 Agent 的用法 / 接线"**：[codex-with-chatgpt](codex-with-chatgpt-把ChatGPT当规划大脑接给Codex.md)：本篇是终端编码 Agent 本体，那篇把 ChatGPT 当规划大脑接给 Codex，可对照"Agent 本体"与"给它接外部大脑"两种用法。
 - **同为终端编码 Agent，模型取向不同**：[deepcode-cli：为 DeepSeek 优化的终端 AI 编码助手](deepcode-cli-为DeepSeek优化的终端AI编码助手.md)——本篇是**模型中立**（可接多家 provider），deepcode-cli 是**专为 DeepSeek 模型优化**（含推理强度控制与 Agent Skills）；可对照"**多模型通用**"与"**单模型专精**"两条路线。
+- **同为终端编码 Agent，扩展与权限取向不同**：[pi：极简可扩展的 Agent Harness 与终端编码 CLI](pi-极简可扩展的Agent-Harness与编码CLI.md)——opencode 是“多 provider + server/SDK 生态”，pi 强调“极简内核 + 扩展优先”（默认跳过 sub-agents 与 plan mode，且没有内置权限系统、需自行容器化）。
 
 ## 参考来源
 

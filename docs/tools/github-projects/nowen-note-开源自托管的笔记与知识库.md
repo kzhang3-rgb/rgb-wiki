@@ -61,6 +61,7 @@
 
 - **同属“笔记 / 知识库”生态，但形态不同**：[fileclass](fileclass-给Obsidian笔记加类型化属性的插件.md)——那是给 Obsidian frontmatter 加类型化 schema 与引导输入校验的插件；本篇是开源自托管的笔记与知识库服务。可对照“寄生在 Obsidian 上的属性插件”与“独立自托管知识库”两种做法。
 - **同为“开源自托管的笔记 / 知识库服务”，覆盖面不同**：[edgeever](edgeever-AI原生笔记与Obsidian替代方案.md)——那篇同样**整栈开源、可自托管**，但覆盖面更广（**同一套代码支持 Cloudflare Serverless 与 Docker**、多端同步、浏览器剪藏、原生 MCP / ACP，AGPL-3.0）；本篇更聚焦笔记与知识库本身。可对照两者在“**自托管形态**”与“**许可证（AGPL 强 copyleft）**”上的取舍。
+- **同为笔记管理，形态相反**：[minidoc：终端里的本地信息管理 TUI](minidoc-终端里的本地信息管理TUI.md)——那是单用户、纯终端、数据只存 `~/.minidoc` 的 2020 年 Go TUI 小工具；本篇是 Web / Docker 自托管、多端的知识库服务。可对照“单机终端工具”与“自托管服务”。
 
 ## 参考来源
 

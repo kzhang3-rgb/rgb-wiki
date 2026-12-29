@@ -5,6 +5,7 @@
 - 状态：草稿
 - 最近核验：2026-12-29（读 `main` 分支 `README.md`、ungh 文件清单（30 项）、Release 与 ungh / shields 元数据；**未安装到任何 Agent、未连接 Vault**）
 - 适用范围：任何支持 Agent Skills 规范的客户端（README 列举 Claude Code、Claude、ChatGPT/Codex、Antigravity、Cursor、GitHub Copilot、Grok Bot、Hermes、Kiro、Muse、OpenClaw、OpenCode 等）
+- 入库备注：旧地址 `https://github.com/kepano/obsidian-skills` 现重定向到规范仓库 `obsidianmd/obsidian-skills`（ungh 返回的 `repo` 字段已为规范名）；本库以规范名为准，旧地址仅作别名
 
 ## 核心结论
 

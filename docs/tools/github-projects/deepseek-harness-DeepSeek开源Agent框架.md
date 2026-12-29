@@ -109,6 +109,7 @@ pnpm dsh web
 - **相关对照**：[dsh-catgirl-plugin：省 token 的人格运行时插件](dsh-catgirl-plugin-省token的人格运行时插件.md)——记录一个把"猫娘人格"从 system prompt 挪到本地渲染层、再靠裁剪工具 schema 省 token 的 DSH 插件：**人格留在界面，智能留给模型**。
 - **相关对照**：[dsh-purge：上游即将删库的破甲插件全量镜像](dsh-purge-上游即将删库的破甲插件全量镜像.md)——记录**另一个 owner `mmparko`** 为"上游即将删库"的 `dsh-purge` 做的**全量镜像仓**（自述含全部分支 / 73 个 tag / 完整提交历史）。
 - **相关对照**：[fujiang-dsh：富江 DSH 本地破甲插件](fujiang-dsh-富江DSH本地破甲插件.md)——记录一个面向 Windows 的 DSH 本地破甲插件（内置提示词规则 + 双击批处理注入 / 卸载 + 环境自动准备）。
+- **相关对照**：[pi：极简可扩展的 Agent Harness 与终端编码 CLI](pi-极简可扩展的Agent-Harness与编码CLI.md)——同为可扩展的 Agent harness/框架：本篇是宿主框架 + 插件系统，pi 是编码 CLI + TUI + SDK 的 monorepo；两者都靠扩展包扩展能力，pi 没有内置权限系统、默认跳过 sub-agents 与 plan mode。
 
 ## 参考来源
 
